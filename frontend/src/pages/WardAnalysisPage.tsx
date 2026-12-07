@@ -12,10 +12,11 @@ import {
   Bar,
   BarChart,
   CartesianGrid,
+  ComposedChart,
   Legend,
+  Line,
   ResponsiveContainer,
   Scatter,
-  ScatterChart,
   Tooltip,
   XAxis,
   YAxis,
@@ -27,6 +28,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { Select } from "@/components/ui/select";
 import { WardMultiSelect } from "@/components/ui/WardMultiSelect";
 import {
   Table,
@@ -48,12 +50,14 @@ interface WardAnalysisPageProps {
   cityId: number | null;
   globalStartDate: string;
   globalEndDate: string;
+  focusedWardId?: number | null;
 }
 
 export function WardAnalysisPage({
   cityId,
   globalStartDate,
   globalEndDate,
+  focusedWardId,
 }: WardAnalysisPageProps) {
   const [wards, setWards] = useState<WardSummaryOut[]>([]);
   const [hotspots, setHotspots] = useState<HotspotsResponse | null>(null);
@@ -66,6 +70,7 @@ export function WardAnalysisPage({
   const [maxLstFilter, setMaxLstFilter] = useState("");
   const [thresholdFilter, setThresholdFilter] = useState("");
   const [wardSearch, setWardSearch] = useState("");
+  const [sortBy, setSortBy] = useState<"rank" | "priority" | "density">("rank");
 
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -97,10 +102,17 @@ export function WardAnalysisPage({
         if (wardList.length >= 2) {
           setSelectedCompareIds((prev) => {
             const validPrev = prev.filter((id) => wardList.some((w) => w.ward_id === id));
-            if (validPrev.length >= 2) return validPrev;
             const sorted = [...wardList].sort(
               (a, b) => (b.latest_average_lst ?? 0) - (a.latest_average_lst ?? 0)
             );
+            const hasFocus = focusedWardId && wardList.some((w) => w.ward_id === focusedWardId);
+            if (hasFocus) {
+              const partner = sorted.find((w) => w.ward_id !== focusedWardId)?.ward_id;
+              const base = validPrev.filter((id) => id !== focusedWardId);
+              const next = [focusedWardId, ...(base.length > 0 ? base : partner ? [partner] : [])];
+              return next.slice(0, 5);
+            }
+            if (validPrev.length >= 2) return validPrev;
             return [sorted[0].ward_id, sorted[sorted.length - 1].ward_id];
           });
         }
@@ -116,7 +128,7 @@ export function WardAnalysisPage({
     return () => {
       active = false;
     };
-  }, [cityId, obsDateFilter, minLstFilter, maxLstFilter, thresholdFilter, globalStartDate, globalEndDate]);
+  }, [cityId, obsDateFilter, minLstFilter, maxLstFilter, thresholdFilter, globalStartDate, globalEndDate, focusedWardId]);
 
   useEffect(() => {
     if (selectedCompareIds.length < 2) {
@@ -149,13 +161,31 @@ export function WardAnalysisPage({
   const filteredHotspotRows = useMemo(() => {
     const rows = hotspots?.all_wards_ranked ?? [];
     const q = wardSearch.trim().toLowerCase();
-    if (!q) return rows;
-    return rows.filter(
-      (r) =>
-        r.ward_name.toLowerCase().includes(q) ||
-        (r.ward_code && r.ward_code.toLowerCase().includes(q))
-    );
-  }, [hotspots?.all_wards_ranked, wardSearch]);
+    const filtered = q
+      ? rows.filter(
+          (r) =>
+            r.ward_name.toLowerCase().includes(q) ||
+            (r.ward_code && r.ward_code.toLowerCase().includes(q))
+        )
+      : [...rows];
+    if (sortBy === "priority") {
+      filtered.sort((a, b) => b.priority_score - a.priority_score);
+    } else if (sortBy === "density") {
+      filtered.sort((a, b) => (b.population_density ?? -1) - (a.population_density ?? -1));
+    }
+    return filtered;
+  }, [hotspots?.all_wards_ranked, wardSearch, sortBy]);
+
+  const scatterWithTrend = useMemo(() => {
+    const rel = correlation?.relationship;
+    if (!rel) return [];
+    const slope = rel.slope_lst_per_1pct_veg;
+    const intercept = rel.intercept_lst;
+    return rel.scatter_points.map((pt) => ({
+      ...pt,
+      trend_lst: Number((slope * pt.vegetation_percentage + intercept).toFixed(2)),
+    }));
+  }, [correlation]);
 
   if (!cityId) {
     return (
@@ -234,6 +264,16 @@ export function WardAnalysisPage({
                   />
                 </div>
               )}
+              <Select
+                aria-label="Sort hotspot table"
+                value={sortBy}
+                onChange={(e) => setSortBy(e.target.value as "rank" | "priority" | "density")}
+                className="h-8 text-xs"
+              >
+                <option value="rank">Sort: Temp Rank</option>
+                <option value="priority">Sort: Priority Score</option>
+                <option value="density">Sort: Pop. Density</option>
+              </Select>
               <Input
                 type="date"
                 aria-label="Filter hotspot date"
@@ -309,7 +349,12 @@ export function WardAnalysisPage({
                       </TableCell>
                       <TableCell>
                         <p className="font-medium text-slate-900">{item.ward_name}</p>
-                        <p className="text-[11px] text-slate-500">{item.land_use_type ?? item.ward_code ?? "—"}</p>
+                        <p className="text-[11px] text-slate-500">
+                          {item.land_use_type ?? item.ward_code ?? "—"}
+                          {item.population_density != null
+                            ? ` · ${item.population_density.toLocaleString()}/km²`
+                            : ""}
+                        </p>
                       </TableCell>
                       <TableCell className="font-semibold">
                         {formatTemperature(item.average_lst)}
@@ -410,22 +455,26 @@ export function WardAnalysisPage({
                   <BarChart data={comparison.wards}>
                     <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                     <XAxis dataKey="ward_name" tick={{ fontSize: 11 }} />
-                    <YAxis tick={{ fontSize: 11 }} />
+                    <YAxis yAxisId="temp" unit="°C" tick={{ fontSize: 11 }} />
+                    <YAxis yAxisId="veg" orientation="right" unit="%" domain={[0, 100]} tick={{ fontSize: 11 }} />
                     <Tooltip />
                     <Legend />
                     <Bar
+                      yAxisId="temp"
                       dataKey="latest_average_lst"
                       name="Mean LST (°C)"
                       fill="#f97316"
                       radius={[4, 4, 0, 0]}
                     />
                     <Bar
+                      yAxisId="temp"
                       dataKey="latest_maximum_lst"
                       name="Max LST (°C)"
                       fill="#dc2626"
                       radius={[4, 4, 0, 0]}
                     />
                     <Bar
+                      yAxisId="veg"
                       dataKey="latest_vegetation_percentage"
                       name="Vegetation (%)"
                       fill="#10b981"
@@ -454,7 +503,7 @@ export function WardAnalysisPage({
           </CardHeader>
           <CardContent className="h-80">
             <ResponsiveContainer width="100%" height="100%">
-              <ScatterChart margin={{ top: 10, right: 20, bottom: 10, left: 0 }}>
+              <ComposedChart data={scatterWithTrend} margin={{ top: 10, right: 20, bottom: 10, left: 0 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                 <XAxis
                   type="number"
@@ -473,12 +522,22 @@ export function WardAnalysisPage({
                 />
                 <ZAxis type="category" dataKey="ward_name" name="Ward" />
                 <Tooltip cursor={{ strokeDasharray: "3 3" }} />
+                <Legend />
                 <Scatter
                   name="Wards"
-                  data={correlation?.relationship.scatter_points ?? []}
+                  dataKey="average_lst"
                   fill="#0284c7"
                 />
-              </ScatterChart>
+                <Line
+                  type="linear"
+                  dataKey="trend_lst"
+                  name="Linear Cooling Trend"
+                  stroke="#dc2626"
+                  strokeWidth={2}
+                  strokeDasharray="5 4"
+                  dot={false}
+                />
+              </ComposedChart>
             </ResponsiveContainer>
           </CardContent>
         </Card>

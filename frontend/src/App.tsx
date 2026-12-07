@@ -18,6 +18,7 @@ export function App() {
 
   const [cities, setCities] = useState<CityOut[]>([]);
   const [selectedCityId, setSelectedCityId] = useState<number | null>(null);
+  const [focusedWardId, setFocusedWardId] = useState<number | null>(null);
   const [startDate, setStartDate] = useState("");
   const [endDate, setEndDate] = useState("");
   const [dataVersion, setDataVersion] = useState(0);
@@ -89,6 +90,10 @@ export function App() {
             error={dashboardError}
             onGoToSettings={() => setActivePage("settings")}
             onGoToDataManagement={() => setActivePage("data-management")}
+            onInspectWardOnMap={(wardId) => {
+              setFocusedWardId(wardId);
+              setActivePage("heatmap");
+            }}
             onResetDates={() => {
               setStartDate("");
               setEndDate("");
@@ -101,6 +106,15 @@ export function App() {
             cityId={selectedCityId}
             globalStartDate={startDate}
             globalEndDate={endDate}
+            initialWardId={focusedWardId}
+            onCompareWard={(wardId) => {
+              setFocusedWardId(wardId);
+              setActivePage("wards");
+            }}
+            onAskAiAboutWard={(wardId) => {
+              setFocusedWardId(wardId);
+              setActivePage("ai-analyst");
+            }}
           />
         );
       case "data-management":
@@ -117,6 +131,7 @@ export function App() {
             cityId={selectedCityId}
             globalStartDate={startDate}
             globalEndDate={endDate}
+            focusedWardId={focusedWardId}
           />
         );
       case "historical":
@@ -131,6 +146,7 @@ export function App() {
         return (
           <AIAnalystPage
             city={cities.find((c) => c.city_id === selectedCityId) ?? null}
+            focusedWardId={focusedWardId}
           />
         );
       case "reports":
@@ -159,7 +175,10 @@ export function App() {
         <Topbar
           cities={cities}
           selectedCityId={selectedCityId}
-          onSelectCity={setSelectedCityId}
+          onSelectCity={(cid) => {
+            setSelectedCityId(cid);
+            setFocusedWardId(null);
+          }}
           startDate={startDate}
           endDate={endDate}
           onChangeStartDate={setStartDate}

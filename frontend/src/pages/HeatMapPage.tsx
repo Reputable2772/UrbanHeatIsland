@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import {
+  Bot,
   Flame,
+  GitCompare,
   Info,
   Layers,
   MapPin,
@@ -30,6 +32,9 @@ interface HeatMapPageProps {
   cityId: number | null;
   globalStartDate: string;
   globalEndDate: string;
+  initialWardId?: number | null;
+  onCompareWard?: (wardId: number) => void;
+  onAskAiAboutWard?: (wardId: number) => void;
 }
 
 const LAYER_OPTIONS: Array<{ id: MapLayerMode; label: string }> = [
@@ -40,7 +45,14 @@ const LAYER_OPTIONS: Array<{ id: MapLayerMode; label: string }> = [
   { id: "hotspots", label: "Hotspots" },
 ];
 
-export function HeatMapPage({ cityId, globalStartDate, globalEndDate }: HeatMapPageProps) {
+export function HeatMapPage({
+  cityId,
+  globalStartDate,
+  globalEndDate,
+  initialWardId,
+  onCompareWard,
+  onAskAiAboutWard,
+}: HeatMapPageProps) {
   const [heatmap, setHeatmap] = useState<HeatmapResponse | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -57,12 +69,12 @@ export function HeatMapPage({ cityId, globalStartDate, globalEndDate }: HeatMapP
   const [wardLoading, setWardLoading] = useState(false);
 
   useEffect(() => {
-    setSelectedWardId(null);
+    setSelectedWardId(initialWardId ?? null);
     setWardDetail(null);
     setFilterWardId(null);
     setSelectedDate("");
     setSelectedYear("");
-  }, [cityId]);
+  }, [cityId, initialWardId]);
 
   useEffect(() => {
     if (!cityId) {
@@ -437,6 +449,35 @@ export function HeatMapPage({ cityId, globalStartDate, globalEndDate }: HeatMapP
                     <b>Source:</b> {wardDetail.latest_observation.data_source}
                   </p>
                 </div>
+
+                {(onCompareWard || onAskAiAboutWard) && (
+                  <div className="flex flex-wrap gap-2">
+                    {onCompareWard && (
+                      <Button
+                        type="button"
+                        size="sm"
+                        variant="outline"
+                        className="flex-1 text-xs"
+                        onClick={() => onCompareWard(wardDetail.ward_id)}
+                      >
+                        <GitCompare className="h-3.5 w-3.5 text-sky-600" />
+                        Compare Ward
+                      </Button>
+                    )}
+                    {onAskAiAboutWard && (
+                      <Button
+                        type="button"
+                        size="sm"
+                        variant="secondary"
+                        className="flex-1 text-xs"
+                        onClick={() => onAskAiAboutWard(wardDetail.ward_id)}
+                      >
+                        <Bot className="h-3.5 w-3.5 text-emerald-600" />
+                        Ask AI
+                      </Button>
+                    )}
+                  </div>
+                )}
 
                 {wardDetail.latest_observation.hotspot_status && (
                   <div className="flex items-start gap-2 rounded-lg border border-orange-200 bg-orange-50 p-3 text-[11px] text-orange-900">

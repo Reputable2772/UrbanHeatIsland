@@ -47,6 +47,7 @@ interface OverviewPageProps {
   error: string | null;
   onGoToSettings: () => void;
   onGoToDataManagement?: () => void;
+  onInspectWardOnMap?: (wardId: number) => void;
   onResetDates?: () => void;
 }
 
@@ -63,6 +64,7 @@ export function OverviewPage({
   error,
   onGoToSettings,
   onGoToDataManagement,
+  onInspectWardOnMap,
   onResetDates,
 }: OverviewPageProps) {
   const [wardQuery, setWardQuery] = useState("");
@@ -475,7 +477,7 @@ export function OverviewPage({
               <CardTitle>Ward Temperature Ranking</CardTitle>
               <CardDescription>
                 Ordered from highest to lowest mean LST ({filteredRanking.length} of{" "}
-                {dashboard.ward_ranking.length} wards)
+                {dashboard.ward_ranking.length} wards · click a row to inspect on map)
               </CardDescription>
             </div>
             {dashboard.ward_ranking.length > 16 && (
@@ -507,7 +509,11 @@ export function OverviewPage({
                 </TableHeader>
                 <TableBody>
                   {filteredRanking.map((ward, idx) => (
-                    <TableRow key={ward.ward_id}>
+                    <TableRow
+                      key={ward.ward_id}
+                      onClick={() => onInspectWardOnMap?.(ward.ward_id)}
+                      className={onInspectWardOnMap ? "cursor-pointer hover:bg-emerald-50/60" : undefined}
+                    >
                       <TableCell className="font-medium text-slate-500">#{idx + 1}</TableCell>
                       <TableCell className="font-medium text-slate-900">{ward.ward_name}</TableCell>
                       <TableCell className="font-semibold">{formatTemperature(ward.average_lst)}</TableCell>

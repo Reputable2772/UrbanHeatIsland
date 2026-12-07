@@ -264,6 +264,7 @@ export interface HotspotWardItem {
   ward_code: string | null;
   ward_name: string;
   land_use_type: string | null;
+  population_density?: number | null;
   observation_date: string;
   average_lst: number;
   maximum_lst: number;

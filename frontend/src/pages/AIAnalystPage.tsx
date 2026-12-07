@@ -17,6 +17,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Select } from "@/components/ui/select";
+import { SimpleMarkdown } from "@/components/ui/SimpleMarkdown";
 import type {
   AIAnalyzeResponse,
   AIConversationTurn,
@@ -27,6 +28,7 @@ import type {
 
 interface AIAnalystPageProps {
   city: CityOut | null;
+  focusedWardId?: number | null;
 }
 
 const SUGGESTED_QUESTIONS = [
@@ -37,7 +39,7 @@ const SUGGESTED_QUESTIONS = [
   "Suggest a tailored environmental cooling strategy for the hottest ward.",
 ];
 
-export function AIAnalystPage({ city }: AIAnalystPageProps) {
+export function AIAnalystPage({ city, focusedWardId }: AIAnalystPageProps) {
   const [sessionId, setSessionId] = useState<string>(() => {
     const existing = localStorage.getItem("urbanheat_ai_session");
     if (existing) return existing;
@@ -72,8 +74,13 @@ export function AIAnalystPage({ city }: AIAnalystPageProps) {
       setWards([]);
       return;
     }
-    apiClient.getCityWards(city.city_id).then(setWards).catch(() => setWards([]));
-  }, [city]);
+    apiClient.getCityWards(city.city_id).then((list) => {
+      setWards(list);
+      if (focusedWardId && list.some((w) => w.ward_id === focusedWardId)) {
+        setSelectedWardId(focusedWardId);
+      }
+    }).catch(() => setWards([]));
+  }, [city, focusedWardId]);
 
   useEffect(() => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
@@ -247,7 +254,7 @@ export function AIAnalystPage({ city }: AIAnalystPageProps) {
 
                     <div className="flex justify-start">
                       <div className="max-w-[92%] space-y-2 rounded-2xl rounded-bl-sm border border-slate-200 bg-white px-4 py-3 text-xs text-slate-800 shadow-sm">
-                        <div className="whitespace-pre-wrap leading-relaxed">{turn.ai_response}</div>
+                        <SimpleMarkdown content={turn.ai_response} />
 
                         {turn.tools_used && turn.tools_used.length > 0 && (
                           <div className="border-t border-slate-100 pt-2">
@@ -361,6 +368,21 @@ export function AIAnalystPage({ city }: AIAnalystPageProps) {
 
               {analysis && (
                 <div className="space-y-2.5 text-xs">
+                  {analysis.ai_narrative ? (
+                    <div className="rounded-lg border border-emerald-200 bg-emerald-50/70 p-3 text-slate-800">
+                      <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-emerald-800">
+                        LLM Environmental Synthesis
+                      </p>
+                      <SimpleMarkdown content={analysis.ai_narrative} />
+                    </div>
+                  ) : (
+                    analysis.ai_narrative_status &&
+                    analysis.ai_narrative_status !== "generated" && (
+                      <p className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-[11px] text-slate-500">
+                        LLM narrative unavailable ({analysis.ai_narrative_status}); showing deterministic analytical priorities below.
+                      </p>
+                    )
+                  )}
                   {analysis.vegetation_correlation && (
                     <p className="rounded-lg border border-sky-100 bg-sky-50 p-2.5 text-sky-900">
                       {analysis.vegetation_correlation}
