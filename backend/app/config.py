@@ -22,7 +22,7 @@ class Settings(BaseSettings):
 
     # Google Gemini API (Primary AI Engine)
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-2.5-flash"
+    gemini_model: str = "gemini-3.5-flash"
 
     # Optional OpenAI / OpenAI-compatible fallback (e.g., Ollama at http://localhost:11434/v1)
     openai_api_key: str = ""
@@ -71,7 +71,7 @@ class Settings(BaseSettings):
     @property
     def active_llm_model(self) -> str:
         if self.gemini_configured:
-            return self.gemini_model.strip() or "gemini-2.5-flash"
+            return self.gemini_model.strip() or "gemini-3.5-flash"
         return self.openai_model
 
     @property

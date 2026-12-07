@@ -349,15 +349,35 @@ def _gemini_post(
     payload: dict[str, Any],
     http_client: Optional[Any] = None,
 ) -> dict[str, Any]:
-    url = f"{_GEMINI_API_BASE}/{model}:generateContent?key={api_key}"
     if http_client is not None:
+        url = f"{_GEMINI_API_BASE}/{model}:generateContent?key={api_key}"
         resp = http_client.post(url, json=payload)
-    else:
-        with httpx.Client(timeout=60.0) as client:
-            resp = client.post(url, json=payload)
-    if resp.status_code >= 400:
-        raise RuntimeError(f"Gemini API HTTP {resp.status_code}: {resp.text[:400]}")
-    return resp.json()
+        if resp.status_code >= 400:
+            raise RuntimeError(f"Gemini API HTTP {resp.status_code}: {resp.text[:400]}")
+        return resp.json()
+
+    candidates: list[str] = []
+    for candidate in (model, "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.1-flash-lite"):
+        if candidate and candidate not in candidates:
+            candidates.append(candidate)
+
+    last_error = ""
+    with httpx.Client(timeout=25.0) as client:
+        for idx, m in enumerate(candidates):
+            url = f"{_GEMINI_API_BASE}/{m}:generateContent?key={api_key}"
+            req_payload = payload
+            resp = client.post(url, json=req_payload)
+            if resp.status_code == 400 and isinstance(req_payload.get("generationConfig"), dict) and "thinkingConfig" in req_payload["generationConfig"]:
+                stripped_gen = {k: v for k, v in req_payload["generationConfig"].items() if k != "thinkingConfig"}
+                req_payload = {**req_payload, "generationConfig": stripped_gen}
+                resp = client.post(url, json=req_payload)
+            if resp.status_code < 400:
+                return resp.json()
+            last_error = f"Gemini API HTTP {resp.status_code}: {resp.text[:400]}"
+            if resp.status_code not in (404, 503) or idx == len(candidates) - 1:
+                raise RuntimeError(last_error)
+
+    raise RuntimeError(last_error or "Gemini API request failed")
 
 
 def _parse_json_object(raw_text: str) -> Optional[dict[str, Any]]:
@@ -400,6 +420,7 @@ def _call_llm_json(
                 "generationConfig": {
                     "temperature": 0.2,
                     "responseMimeType": "application/json",
+                    "thinkingConfig": {"thinkingLevel": "MINIMAL"},
                 },
             }
             data = _gemini_post(
@@ -471,7 +492,10 @@ def _run_gemini_tool_loop(
         payload: dict[str, Any] = {
             "systemInstruction": {"parts": [{"text": f"{SYSTEM_PROMPT}\n\n{context_header}"}]},
             "contents": contents,
-            "generationConfig": {"temperature": 0.2},
+            "generationConfig": {
+                "temperature": 0.2,
+                "thinkingConfig": {"thinkingLevel": "MINIMAL"},
+            },
         }
         if round_idx < (MAX_TOOL_ROUNDS - 1):
             payload["tools"] = gemini_tools
@@ -503,14 +527,13 @@ def _run_gemini_tool_loop(
                 if fn_name not in tools_used:
                     tools_used.append(fn_name)
                 tool_evidence.append({"tool": fn_name, "arguments": fn_args, "output": result})
-                fn_response_parts.append(
-                    {
-                        "functionResponse": {
-                            "name": fn_name,
-                            "response": {"result": json.loads(json.dumps(_compact_tool_result(result), default=str))},
-                        }
-                    }
-                )
+                fn_resp_obj: dict[str, Any] = {
+                    "name": fn_name,
+                    "response": {"result": json.loads(json.dumps(_compact_tool_result(result), default=str))},
+                }
+                if fc.get("id"):
+                    fn_resp_obj["id"] = fc["id"]
+                fn_response_parts.append({"functionResponse": fn_resp_obj})
             contents.append({"role": "user", "parts": fn_response_parts})
             continue
 
