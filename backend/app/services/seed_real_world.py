@@ -24,16 +24,6 @@ REAL_WORLD_CITIES: list[dict[str, str]] = [
         ),
     },
     {
-        "slug": "mumbai",
-        "city_name": "Mumbai",
-        "state": "Maharashtra",
-        "country": "India",
-        "description": (
-            "Real-world BMC ward boundaries (DataMeet) with cloud-masked USGS Landsat 8/9 "
-            "Collection 2 Level-2 surface temperature (ST_B10) and NDVI/vegetation metrics (2023–2025)."
-        ),
-    },
-    {
         "slug": "bengaluru",
         "city_name": "Bengaluru",
         "state": "Karnataka",

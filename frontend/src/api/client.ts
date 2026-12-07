@@ -67,6 +67,11 @@ export const apiClient = {
       body: JSON.stringify(payload),
     }),
 
+  deleteCity: (cityId: number): Promise<{ deleted: boolean; city_id: number; city_name: string }> =>
+    fetchJson<{ deleted: boolean; city_id: number; city_name: string }>(`/cities/${cityId}`, {
+      method: "DELETE",
+    }),
+
   getDashboard: (
     cityId: number,
     params?: { startDate?: string; endDate?: string }

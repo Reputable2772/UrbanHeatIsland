@@ -156,3 +156,71 @@ def test_satellite_connectors_scientifically_accurate():
         assert connectors["usgs-landsat"]["provides_lst"] is True
     finally:
         app.dependency_overrides.clear()
+
+
+def test_mumbai_manual_upload_and_delete_workflow():
+    from app.config import ROOT_DIR
+
+    client = _make_test_client()
+    try:
+        # 1. Default seeding must exclude Mumbai (Pune + Bengaluru only)
+        default_seed = client.post("/api/datasets/seed-default")
+        assert default_seed.status_code == 200
+        cities = client.get("/api/cities").json()
+        city_names = {c["city_name"] for c in cities}
+        assert "Pune" in city_names and "Bengaluru" in city_names
+        assert "Mumbai" not in city_names
+
+        # 2. Register Mumbai via API
+        create_res = client.post(
+            "/api/cities",
+            json={
+                "city_name": "Mumbai",
+                "state": "Maharashtra",
+                "country": "India",
+                "is_demonstration": False,
+            },
+        )
+        assert create_res.status_code == 201
+        mumbai_id = create_res.json()["city_id"]
+
+        # 3. Upload real_world_data/mumbai/mumbai_wards.geojson
+        gj_path = ROOT_DIR / "real_world_data" / "mumbai" / "mumbai_wards.geojson"
+        gj_res = client.post(
+            "/api/datasets/upload-geojson",
+            data={"city_id": str(mumbai_id)},
+            files={"file": ("mumbai_wards.geojson", gj_path.read_bytes(), "application/geo+json")},
+        )
+        assert gj_res.status_code == 200
+        assert gj_res.json()["valid_rows"] == 24
+
+        # 4. Preview & upload mumbai_environmental_observations.csv
+        csv_path = ROOT_DIR / "real_world_data" / "mumbai" / "mumbai_environmental_observations.csv"
+        csv_bytes = csv_path.read_bytes()
+        prev_res = client.post(
+            "/api/datasets/preview",
+            files={"file": ("mumbai_environmental_observations.csv", csv_bytes, "text/csv")},
+        )
+        assert prev_res.status_code == 200
+        assert prev_res.json()["suggested_mapping"]["ward_name"] == "ward_name"
+
+        up_res = client.post(
+            "/api/datasets/upload",
+            data={"city_id": str(mumbai_id), "data_source": "CSV Environmental Dataset"},
+            files={"file": ("mumbai_environmental_observations.csv", csv_bytes, "text/csv")},
+        )
+        assert up_res.status_code == 200
+        assert up_res.json()["valid_rows"] == 96
+        assert up_res.json()["inserted_rows"] == 96
+
+        wards = client.get(f"/api/cities/{mumbai_id}/wards").json()
+        assert len(wards) == 24
+        assert any(w["ward_name"] == "Ward A - Colaba / Fort" and w["population_density"] for w in wards)
+
+        # 5. Clean city deletion works for presentation rehearsal
+        del_res = client.delete(f"/api/cities/{mumbai_id}")
+        assert del_res.status_code == 200
+        assert del_res.json()["deleted"] is True
+        assert all(c["city_id"] != mumbai_id for c in client.get("/api/cities").json())
+    finally:
+        app.dependency_overrides.clear()

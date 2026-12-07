@@ -1,12 +1,14 @@
 import { useEffect, useState } from "react";
 import {
   AlertCircle,
+  Bot,
   CheckCircle2,
   Database,
   FileSpreadsheet,
   Map as MapIcon,
   Plus,
   RefreshCw,
+  Trash2,
   Upload,
 } from "lucide-react";
 
@@ -29,12 +31,14 @@ import type {
   DatasetPreviewResponse,
   DatasetUploadOut,
   DatasetUploadResult,
+  NavPageId,
 } from "@/types/api";
 
 interface DataManagementPageProps {
   cities: CityOut[];
   selectedCityId: number | null;
-  onDataUpdated: () => Promise<void>;
+  onDataUpdated: (focusCityId?: number) => Promise<void>;
+  onNavigate?: (page: NavPageId) => void;
 }
 
 const REQUIRED_CSV_FIELDS = [
@@ -51,6 +55,7 @@ export function DataManagementPage({
   cities,
   selectedCityId,
   onDataUpdated,
+  onNavigate,
 }: DataManagementPageProps) {
   const [targetCityId, setTargetCityId] = useState<number | "">(selectedCityId ?? "");
   const [uploads, setUploads] = useState<DatasetUploadOut[]>([]);
@@ -131,9 +136,28 @@ export function DataManagementPage({
       setNewCityCountry("");
       setTargetCityId(created.city_id);
       setActionMsg(`Created city '${created.city_name}'. Upload ward GeoJSON boundaries next.`);
-      await onDataUpdated();
+      await onDataUpdated(created.city_id);
     } catch (err) {
       setActionErr(err instanceof Error ? err.message : "Failed to create city");
+    }
+  };
+
+  const handleDeleteCity = async () => {
+    if (!targetCityId) return;
+    const city = cities.find((c) => c.city_id === Number(targetCityId));
+    if (!city) return;
+    setActionErr(null);
+    setActionMsg(null);
+    try {
+      const res = await apiClient.deleteCity(city.city_id);
+      setTargetCityId("");
+      setGeojsonResult(null);
+      setCsvResult(null);
+      setActionMsg(`Deleted city '${res.city_name}' and its associated wards/observations.`);
+      await onDataUpdated();
+      await refreshLists();
+    } catch (err) {
+      setActionErr(err instanceof Error ? err.message : "Failed to delete city");
     }
   };
 
@@ -264,18 +288,32 @@ export function DataManagementPage({
             <CardDescription>Select an existing city before uploading GeoJSON or CSV files</CardDescription>
           </CardHeader>
           <CardContent className="space-y-3">
-            <Select
-              value={targetCityId}
-              onChange={(e) => setTargetCityId(e.target.value ? Number(e.target.value) : "")}
-              className="w-full"
-            >
-              <option value="">-- Select Target City --</option>
-              {cities.map((c) => (
-                <option key={c.city_id} value={c.city_id}>
-                  {c.city_name} ({c.ward_count} wards)
-                </option>
-              ))}
-            </Select>
+            <div className="flex items-center gap-2">
+              <Select
+                value={targetCityId}
+                onChange={(e) => setTargetCityId(e.target.value ? Number(e.target.value) : "")}
+                className="w-full"
+              >
+                <option value="">-- Select Target City --</option>
+                {cities.map((c) => (
+                  <option key={c.city_id} value={c.city_id}>
+                    {c.city_name} ({c.ward_count} wards · {c.observation_count} observations)
+                  </option>
+                ))}
+              </Select>
+              {targetCityId !== "" && (
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  onClick={handleDeleteCity}
+                  title="Remove selected city"
+                  className="shrink-0 text-red-600 hover:bg-red-50 hover:text-red-700"
+                >
+                  <Trash2 className="h-3.5 w-3.5" />
+                </Button>
+              )}
+            </div>
           </CardContent>
         </Card>
 
@@ -455,6 +493,23 @@ export function DataManagementPage({
             </div>
 
             {csvResult && <ValidationResultBox result={csvResult} />}
+            {csvResult && csvResult.inserted_rows > 0 && onNavigate && (
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-emerald-200 bg-emerald-50/80 p-3">
+                <span className="font-medium text-emerald-900">
+                  Data ready! Run AI analysis or explore the city heat map.
+                </span>
+                <div className="flex flex-wrap gap-2">
+                  <Button type="button" size="sm" onClick={() => onNavigate("ai-analyst")}>
+                    <Bot className="h-3.5 w-3.5" />
+                    Analyze with AI Advisor
+                  </Button>
+                  <Button type="button" size="sm" variant="outline" onClick={() => onNavigate("heatmap")}>
+                    <MapIcon className="h-3.5 w-3.5" />
+                    View Heat Map
+                  </Button>
+                </div>
+              </div>
+            )}
           </CardContent>
         </Card>
       </div>

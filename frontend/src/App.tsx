@@ -32,7 +32,7 @@ export function App() {
 
   const [systemStatus, setSystemStatus] = useState<SystemStatusResponse | null>(null);
 
-  const loadCitiesAndStatus = useCallback(async () => {
+  const loadCitiesAndStatus = useCallback(async (focusCityId?: number) => {
     try {
       const [cityList, sys] = await Promise.all([
         apiClient.getCities(),
@@ -41,6 +41,7 @@ export function App() {
       setCities(cityList);
       setSystemStatus(sys);
       setSelectedCityId((prev) => {
+        if (focusCityId && cityList.some((c) => c.city_id === focusCityId)) return focusCityId;
         if (prev && cityList.some((c) => c.city_id === prev)) return prev;
         return cityList.length > 0 ? cityList[0].city_id : null;
       });
@@ -127,6 +128,7 @@ export function App() {
             cities={cities}
             selectedCityId={selectedCityId}
             onDataUpdated={loadCitiesAndStatus}
+            onNavigate={setActivePage}
           />
         );
       case "wards":
