@@ -362,19 +362,25 @@ def _gemini_post(
             candidates.append(candidate)
 
     last_error = ""
-    with httpx.Client(timeout=25.0) as client:
+    with httpx.Client(timeout=20.0) as client:
         for idx, m in enumerate(candidates):
             url = f"{_GEMINI_API_BASE}/{m}:generateContent?key={api_key}"
             req_payload = payload
-            resp = client.post(url, json=req_payload)
-            if resp.status_code == 400 and isinstance(req_payload.get("generationConfig"), dict) and "thinkingConfig" in req_payload["generationConfig"]:
-                stripped_gen = {k: v for k, v in req_payload["generationConfig"].items() if k != "thinkingConfig"}
-                req_payload = {**req_payload, "generationConfig": stripped_gen}
+            try:
                 resp = client.post(url, json=req_payload)
+                if resp.status_code == 400 and isinstance(req_payload.get("generationConfig"), dict) and "thinkingConfig" in req_payload["generationConfig"]:
+                    stripped_gen = {k: v for k, v in req_payload["generationConfig"].items() if k != "thinkingConfig"}
+                    req_payload = {**req_payload, "generationConfig": stripped_gen}
+                    resp = client.post(url, json=req_payload)
+            except httpx.TimeoutException as exc:
+                last_error = f"Gemini API timed out for model {m}: {exc}"
+                if idx == len(candidates) - 1:
+                    raise RuntimeError(last_error) from exc
+                continue
             if resp.status_code < 400:
                 return resp.json()
             last_error = f"Gemini API HTTP {resp.status_code}: {resp.text[:400]}"
-            if resp.status_code not in (404, 503) or idx == len(candidates) - 1:
+            if resp.status_code not in (404, 429, 503) or idx == len(candidates) - 1:
                 raise RuntimeError(last_error)
 
     raise RuntimeError(last_error or "Gemini API request failed")
