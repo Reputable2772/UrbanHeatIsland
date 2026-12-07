@@ -14,6 +14,12 @@
       devShells = forAllSystems (system:
         let
           pkgs = import nixpkgs { inherit system; };
+          startBackend = pkgs.writeShellScriptBin "start-backend" ''
+            exec uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000 "$@"
+          '';
+          startFrontend = pkgs.writeShellScriptBin "start-frontend" ''
+            exec npm --prefix frontend run dev -- "$@"
+          '';
           pythonEnv = pkgs.python313.withPackages (ps: with ps; [
             fastapi
             uvicorn
@@ -44,10 +50,14 @@
               pkgs.nodejs_22
               pkgs.sqlite
               pkgs.curl
+              startBackend
+              startFrontend
             ];
 
             shellHook = ''
               export PYTHONPATH="$PWD/backend''${PYTHONPATH:+:$PYTHONPATH}"
+              alias start-backend="uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000"
+              alias start-frontend="npm --prefix frontend run dev"
             '';
           };
         });
