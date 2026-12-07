@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { CalendarRange, TrendingUp } from "lucide-react";
+import { CalendarRange, Sparkles, TrendingUp } from "lucide-react";
 import {
   Bar,
   BarChart,
@@ -27,7 +27,7 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { formatPercent, formatTemperature } from "@/lib/utils";
-import type { HistoricalAnalysisResponse, WardSummaryOut } from "@/types/api";
+import type { ExplainTrendsResponse, HistoricalAnalysisResponse, WardSummaryOut } from "@/types/api";
 
 interface HistoricalTrendsPageProps {
   cityId: number | null;
@@ -45,6 +45,7 @@ export function HistoricalTrendsPage({
   const [granularity, setGranularity] = useState<"monthly" | "yearly">("monthly");
 
   const [history, setHistory] = useState<HistoricalAnalysisResponse | null>(null);
+  const [trendInsight, setTrendInsight] = useState<ExplainTrendsResponse | null>(null);
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
@@ -82,6 +83,20 @@ export function HistoricalTrendsPage({
       })
       .finally(() => {
         if (active) setLoading(false);
+      });
+
+    apiClient
+      .explainTrends({
+        city_id: cityId,
+        ward_ids: selectedWardIds.length > 0 ? selectedWardIds : undefined,
+        start_date: startDate || undefined,
+        end_date: endDate || undefined,
+      })
+      .then((res) => {
+        if (active) setTrendInsight(res);
+      })
+      .catch(() => {
+        if (active) setTrendInsight(null);
       });
     return () => {
       active = false;
@@ -207,6 +222,30 @@ export function HistoricalTrendsPage({
         </Card>
       ) : (
         <>
+          {trendInsight && trendInsight.has_data && (
+            <Card className="border-emerald-200 bg-gradient-to-r from-emerald-50/70 via-white to-sky-50/70">
+              <CardContent className="space-y-1.5 p-4 text-xs">
+                <div className="flex flex-wrap items-center gap-2 font-semibold text-emerald-950">
+                  <Sparkles className="h-4 w-4 text-emerald-600" />
+                  <span>{trendInsight.headline}</span>
+                </div>
+                <p className="leading-relaxed text-slate-700">{trendInsight.explanation}</p>
+                {trendInsight.key_shifts && trendInsight.key_shifts.length > 0 && (
+                  <div className="flex flex-wrap gap-2 pt-1">
+                    {trendInsight.key_shifts.map((shift, i) => (
+                      <span
+                        key={i}
+                        className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-[11px] text-slate-700"
+                      >
+                        {shift}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </CardContent>
+            </Card>
+          )}
+
           {/* Multi-ward or Aggregate Charts */}
           <div className="grid gap-6 lg:grid-cols-2">
             <Card>

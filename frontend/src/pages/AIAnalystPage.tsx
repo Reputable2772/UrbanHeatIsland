@@ -5,6 +5,7 @@ import {
   ChevronDown,
   ChevronUp,
   Loader2,
+  MapPin,
   Send,
   Sparkles,
   Trash2,
@@ -12,6 +13,7 @@ import {
 } from "lucide-react";
 
 import { apiClient } from "@/api/client";
+import { CityAIBriefingCard } from "@/components/ai/CityAIBriefingCard";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -37,6 +39,7 @@ interface AIAnalystPageProps {
   focusedWardId?: number | null;
   pendingQuestion?: PendingAIQuestion | null;
   onConsumePendingQuestion?: () => void;
+  onInspectWardOnMap?: (wardId: number) => void;
 }
 
 const SUGGESTED_QUESTIONS = [
@@ -52,6 +55,7 @@ export function AIAnalystPage({
   focusedWardId,
   pendingQuestion,
   onConsumePendingQuestion,
+  onInspectWardOnMap,
 }: AIAnalystPageProps) {
   const [sessionId, setSessionId] = useState<string>(() => {
     const existing = localStorage.getItem("urbanheat_ai_session");
@@ -229,16 +233,25 @@ export function AIAnalystPage({
           <CardContent className="flex items-start gap-3 p-4 text-xs text-amber-900">
             <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
             <div>
-              <p className="font-semibold">LLM Provider Required for Conversational Chat</p>
+              <p className="font-semibold">Gemini API Key Required for Live Conversational Advisor</p>
               <p className="mt-0.5">
-                Set <code className="rounded bg-amber-100 px-1 py-0.5">OPENAI_API_KEY</code> or{" "}
-                <code className="rounded bg-amber-100 px-1 py-0.5">OPENAI_BASE_URL</code> (e.g. Ollama) in{" "}
-                <code className="rounded bg-amber-100 px-1 py-0.5">.env</code> and restart the backend server to enable live natural-language Q&amp;A. Meanwhile, you can inspect deterministic data-grounded mitigation priorities on the right.
+                Add <code className="rounded bg-amber-100 px-1 py-0.5">GEMINI_API_KEY</code> in{" "}
+                <code className="rounded bg-amber-100 px-1 py-0.5">.env</code> to unlock live Google Gemini synthesis and multi-turn Q&amp;A. Verified analytical briefs and deterministic cooling priorities remain active below.
               </p>
             </div>
           </CardContent>
         </Card>
       )}
+
+      <CityAIBriefingCard
+        cityId={city.city_id}
+        compact
+        onInspectWard={onInspectWardOnMap}
+        onAskAi={(q, wId) => {
+          if (wId) setSelectedWardId(wId);
+          void handleSend(q, wId ?? null);
+        }}
+      />
 
       <div className="grid gap-6 lg:grid-cols-3">
         {/* Main Conversational Chat */}
@@ -326,6 +339,23 @@ export function AIAnalystPage({
                                 {JSON.stringify(turn.tool_evidence, null, 2)}
                               </pre>
                             )}
+                          </div>
+                        )}
+
+                        {turn.referenced_wards && turn.referenced_wards.length > 0 && onInspectWardOnMap && (
+                          <div className="flex flex-wrap items-center gap-1.5 pt-1">
+                            <span className="text-[10px] font-medium text-slate-400">Jump to map:</span>
+                            {turn.referenced_wards.map((rw) => (
+                              <button
+                                key={rw.ward_id}
+                                type="button"
+                                onClick={() => onInspectWardOnMap(rw.ward_id)}
+                                className="inline-flex items-center gap-1 rounded-full border border-sky-200 bg-sky-50 px-2 py-0.5 text-[10px] font-medium text-sky-800 hover:bg-sky-100"
+                              >
+                                <MapPin className="h-2.5 w-2.5" />
+                                {rw.ward_name}
+                              </button>
+                            ))}
                           </div>
                         )}
                       </div>

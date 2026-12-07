@@ -414,12 +414,106 @@ export interface AIConversationTurn {
   user_question: string;
   ai_response: string;
   tools_used: string[];
+  referenced_wards?: Array<{
+    ward_id: number;
+    ward_name: string;
+  }>;
+  provider?: string;
+  model?: string;
   tool_evidence?: Array<{
     tool: string;
     arguments: Record<string, unknown>;
     output: Record<string, unknown>;
   }>;
   created_at: string | null;
+}
+
+export interface CityBriefingResponse {
+  city_id: number;
+  city_name: string;
+  has_data: boolean;
+  ai_powered: boolean;
+  provider: string;
+  model: string;
+  headline: string;
+  situation_summary: string;
+  key_findings: Array<{
+    title: string;
+    detail: string;
+    severity: "critical" | "warning" | "info";
+    ward_id?: number | null;
+  }>;
+  priority_actions: Array<{
+    title: string;
+    detail: string;
+    target_ward: string;
+  }>;
+  suggested_questions: string[];
+  top_hotspots: Array<{
+    ward_id: number;
+    ward_name: string;
+    average_lst: number;
+    vegetation_percentage: number;
+    population_density?: number | null;
+    priority_score: number;
+  }>;
+  cooling_slope_per_10pct_veg?: number | null;
+  pearson_r_vegetation_lst?: number | null;
+}
+
+export interface WardPrescriptionResponse {
+  ward_id: number;
+  city_id: number;
+  ward_name: string;
+  ai_powered: boolean;
+  provider: string;
+  model: string;
+  diagnosis: string;
+  primary_drivers: string[];
+  interventions: Array<{
+    title: string;
+    detail: string;
+    priority: string;
+  }>;
+  follow_up_prompts: string[];
+}
+
+export interface CanopySimulationResponse {
+  city_id: number;
+  vegetation_increase_pct: number;
+  pearson_r_vegetation_lst: number | null;
+  r_squared_vegetation_lst: number | null;
+  slope_lst_per_1pct_veg: number;
+  estimated_lst_change_per_10pct_veg: number | null;
+  scenarios: Array<{
+    ward_id: number;
+    ward_name: string;
+    population_density?: number | null;
+    current_vegetation_pct: number;
+    projected_vegetation_pct: number;
+    current_lst: number;
+    projected_lst: number;
+    estimated_cooling_celsius: number;
+  }>;
+  ai_powered: boolean;
+  ai_strategy: {
+    strategy_summary: string;
+    highest_leverage_ward: string;
+    implementation_steps: string[];
+  } | null;
+  methodology_note: string;
+  error?: string;
+}
+
+export interface ExplainTrendsResponse {
+  city_id: number;
+  has_data: boolean;
+  ai_powered: boolean;
+  provider?: string;
+  model?: string;
+  headline: string;
+  explanation: string;
+  key_shifts?: string[];
 }
 
 export interface AIRecommendationItem {

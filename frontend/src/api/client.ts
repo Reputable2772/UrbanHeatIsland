@@ -2,12 +2,15 @@ import type {
   AIAnalyzeResponse,
   AIConversationTurn,
   AIStatusResponse,
+  CanopySimulationResponse,
+  CityBriefingResponse,
   CityOut,
   CompareWardsResponse,
   DashboardResponse,
   DatasetPreviewResponse,
   DatasetUploadOut,
   DatasetUploadResult,
+  ExplainTrendsResponse,
   HeatmapResponse,
   HistoricalAnalysisResponse,
   HotspotsResponse,
@@ -16,6 +19,7 @@ import type {
   SystemStatusResponse,
   VegetationCorrelationResponse,
   WardDetailResponse,
+  WardPrescriptionResponse,
   WardSummaryOut,
 } from "@/types/api";
 
@@ -263,6 +267,37 @@ export const apiClient = {
 
   runAiAnalyze: (payload: { city_id: number; ward_id?: number | null }): Promise<AIAnalyzeResponse> =>
     fetchJson<AIAnalyzeResponse>("/ai/analyze", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
+
+  getAiBriefing: (cityId: number, refresh = false): Promise<CityBriefingResponse> =>
+    fetchJson<CityBriefingResponse>(`/ai/briefing/${cityId}${refresh ? "?refresh=true" : ""}`),
+
+  getWardPrescription: (wardId: number, refresh = false): Promise<WardPrescriptionResponse> =>
+    fetchJson<WardPrescriptionResponse>(
+      `/ai/ward-prescription/${wardId}${refresh ? "?refresh=true" : ""}`,
+      { method: "POST" }
+    ),
+
+  simulateCanopy: (payload: {
+    city_id: number;
+    vegetation_increase_pct: number;
+    ward_ids?: number[];
+    include_ai_strategy?: boolean;
+  }): Promise<CanopySimulationResponse> =>
+    fetchJson<CanopySimulationResponse>("/ai/simulate-canopy", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
+
+  explainTrends: (payload: {
+    city_id: number;
+    ward_ids?: number[];
+    start_date?: string;
+    end_date?: string;
+  }): Promise<ExplainTrendsResponse> =>
+    fetchJson<ExplainTrendsResponse>("/ai/explain-trends", {
       method: "POST",
       body: JSON.stringify(payload),
     }),

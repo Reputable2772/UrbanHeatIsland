@@ -7,6 +7,7 @@ import {
   Layers,
   MapPin,
   RotateCcw,
+  Sparkles,
   Thermometer,
   Trees,
 } from "lucide-react";
@@ -27,7 +28,12 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select } from "@/components/ui/select";
 import { formatPercent, formatTemperature, heatCategoryBadgeClasses } from "@/lib/utils";
-import type { HeatmapResponse, WardDetailResponse, WardSummaryOut } from "@/types/api";
+import type {
+  HeatmapResponse,
+  WardDetailResponse,
+  WardPrescriptionResponse,
+  WardSummaryOut,
+} from "@/types/api";
 
 interface HeatMapPageProps {
   cityId: number | null;
@@ -67,6 +73,8 @@ export function HeatMapPage({
   const [selectedWardId, setSelectedWardId] = useState<number | null>(initialWardId ?? null);
   const [wardDetail, setWardDetail] = useState<WardDetailResponse | null>(null);
   const [wardLoading, setWardLoading] = useState(false);
+  const [wardPrescription, setWardPrescription] = useState<WardPrescriptionResponse | null>(null);
+  const [rxLoading, setRxLoading] = useState(false);
 
   useEffect(() => {
     setSelectedWardId(initialWardId ?? null);
@@ -134,10 +142,12 @@ export function HeatMapPage({
   useEffect(() => {
     if (!selectedWardId) {
       setWardDetail(null);
+      setWardPrescription(null);
       return;
     }
     let active = true;
     setWardLoading(true);
+    setRxLoading(true);
     apiClient
       .getWardDetail(selectedWardId)
       .then((res) => {
@@ -151,6 +161,19 @@ export function HeatMapPage({
       .finally(() => {
         if (active) setWardLoading(false);
       });
+
+    apiClient
+      .getWardPrescription(selectedWardId)
+      .then((rx) => {
+        if (active) setWardPrescription(rx);
+      })
+      .catch(() => {
+        if (active) setWardPrescription(null);
+      })
+      .finally(() => {
+        if (active) setRxLoading(false);
+      });
+
     return () => {
       active = false;
     };
@@ -576,6 +599,46 @@ export function HeatMapPage({
                     </span>
                   </div>
                 )}
+
+                {/* Inline AI Ward Diagnosis & Prescription */}
+                <div className="space-y-2 rounded-lg border border-emerald-200 bg-emerald-50/60 p-3 text-xs">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="flex items-center gap-1.5 font-semibold text-emerald-950">
+                      <Sparkles className="h-3.5 w-3.5 text-emerald-600" />
+                      AI Ward Cooling Prescription
+                    </span>
+                    <span className="rounded bg-white px-1.5 py-0.5 text-[10px] font-medium text-emerald-700">
+                      {wardPrescription?.ai_powered ? wardPrescription.provider : "Data Grounded"}
+                    </span>
+                  </div>
+                  {rxLoading ? (
+                    <div className="h-12 animate-pulse rounded bg-emerald-100/70" />
+                  ) : wardPrescription ? (
+                    <div className="space-y-2 text-[11px] text-slate-700">
+                      <p className="leading-relaxed text-slate-800">{wardPrescription.diagnosis}</p>
+                      {wardPrescription.interventions.slice(0, 2).map((item, idx) => (
+                        <div key={idx} className="rounded border border-emerald-100 bg-white p-2">
+                          <div className="flex items-center justify-between gap-1 font-semibold text-slate-900">
+                            <span>{item.title}</span>
+                            <span className="text-[10px] text-emerald-700">{item.priority}</span>
+                          </div>
+                          <p className="mt-0.5 text-slate-600">{item.detail}</p>
+                        </div>
+                      ))}
+                      {onAskAi && wardPrescription.follow_up_prompts.length > 0 && (
+                        <button
+                          type="button"
+                          onClick={() =>
+                            onAskAi(wardPrescription.follow_up_prompts[0], wardDetail.ward_id)
+                          }
+                          className="text-[11px] font-medium text-emerald-700 hover:underline"
+                        >
+                          &rarr; {wardPrescription.follow_up_prompts[0]}
+                        </button>
+                      )}
+                    </div>
+                  ) : null}
+                </div>
 
                 <div>
                   <p className="mb-2 text-xs font-semibold text-slate-800">

@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Bell, Flame, MapPin, Menu, UserCheck } from "lucide-react";
+import { Bell, Bot, Flame, MapPin, Menu, Sparkles, UserCheck } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { Select } from "@/components/ui/select";
 import type { CityOut, SystemNotification } from "@/types/api";
 
@@ -9,6 +10,7 @@ interface TopbarProps {
   onSelectCity: (cityId: number) => void;
   notifications: SystemNotification[];
   onOpenMobileNav: () => void;
+  onOpenCopilot: () => void;
 }
 
 export function Topbar({
@@ -17,6 +19,7 @@ export function Topbar({
   onSelectCity,
   notifications,
   onOpenMobileNav,
+  onOpenCopilot,
 }: TopbarProps) {
   const [showNotifications, setShowNotifications] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
@@ -64,8 +67,19 @@ export function Topbar({
           </div>
         </div>
 
-        {/* Right: Notifications + Profile */}
+        {/* Right: AI Copilot + Notifications + Profile */}
         <div className="flex flex-wrap items-center gap-2.5">
+          <Button
+            type="button"
+            size="sm"
+            onClick={onOpenCopilot}
+            className="h-9 gap-1.5 bg-emerald-600 text-xs font-medium text-white shadow-sm hover:bg-emerald-700"
+          >
+            <Bot className="h-3.5 w-3.5" />
+            <span>Ask Gemini</span>
+            <Sparkles className="h-3 w-3 opacity-85" />
+          </Button>
+
           {/* Notifications */}
           <div className="relative">
             <button

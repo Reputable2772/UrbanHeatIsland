@@ -27,7 +27,7 @@ import {
   YAxis,
 } from "recharts";
 
-import { AIQuickAdvisor } from "@/components/ai/AIQuickAdvisor";
+import { CityAIBriefingCard } from "@/components/ai/CityAIBriefingCard";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import {
@@ -206,7 +206,11 @@ export function OverviewPage({
         </div>
       </div>
 
-      {onAskAi && <AIQuickAdvisor cityName={city.city_name} onAskAi={onAskAi} />}
+      <CityAIBriefingCard
+        cityId={city.city_id}
+        onAskAi={onAskAi}
+        onInspectWard={onInspectWardOnMap}
+      />
 
       {/* 7 Required KPI Cards */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

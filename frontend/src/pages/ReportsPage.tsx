@@ -31,7 +31,7 @@ export function ReportsPage({ city }: ReportsPageProps) {
   const [startDate, setStartDate] = useState("");
   const [endDate, setEndDate] = useState("");
   const [customTitle, setCustomTitle] = useState("");
-  const [includeAiNarrative, setIncludeAiNarrative] = useState(false);
+  const [includeAiNarrative, setIncludeAiNarrative] = useState(true);
 
   const [generating, setGenerating] = useState(false);
   const [latestReport, setLatestReport] = useState<ReportOut | null>(null);

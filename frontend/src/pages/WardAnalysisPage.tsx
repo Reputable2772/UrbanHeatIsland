@@ -24,6 +24,7 @@ import {
 } from "recharts";
 
 import { apiClient } from "@/api/client";
+import { CanopyCoolingSimulator } from "@/components/ai/CanopyCoolingSimulator";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -578,6 +579,8 @@ export function WardAnalysisPage({
           </CardContent>
         </Card>
       </div>
+
+      <CanopyCoolingSimulator cityId={cityId} selectedWardIds={selectedCompareIds} />
     </div>
   );
 }

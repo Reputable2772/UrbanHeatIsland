@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { apiClient } from "@/api/client";
+import { AICopilotDrawer } from "@/components/ai/AICopilotDrawer";
 import { Sidebar } from "@/components/layout/Sidebar";
 import { Topbar } from "@/components/layout/Topbar";
 import { AIAnalystPage } from "@/pages/AIAnalystPage";
@@ -15,6 +16,7 @@ import type { CityOut, DashboardResponse, NavPageId, SystemStatusResponse } from
 export function App() {
   const [activePage, setActivePage] = useState<NavPageId>("ai-analyst");
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
+  const [copilotOpen, setCopilotOpen] = useState(false);
 
   const [cities, setCities] = useState<CityOut[]>([]);
   const [selectedCityId, setSelectedCityId] = useState<number | null>(null);
@@ -151,6 +153,10 @@ export function App() {
             focusedWardId={focusedWardId}
             pendingQuestion={pendingAiQuestion}
             onConsumePendingQuestion={() => setPendingAiQuestion(null)}
+            onInspectWardOnMap={(wardId) => {
+              setFocusedWardId(wardId);
+              setActivePage("heatmap");
+            }}
           />
         );
       case "reports":
@@ -183,10 +189,23 @@ export function App() {
           }}
           notifications={systemStatus?.notifications ?? []}
           onOpenMobileNav={() => setMobileNavOpen(true)}
+          onOpenCopilot={() => setCopilotOpen(true)}
         />
 
         <main className="mx-auto w-full max-w-7xl flex-1 p-4 sm:p-6 lg:p-8">{renderPage()}</main>
       </div>
+
+      <AICopilotDrawer
+        open={copilotOpen}
+        onClose={() => setCopilotOpen(false)}
+        city={cities.find((c) => c.city_id === selectedCityId) ?? null}
+        focusedWardId={focusedWardId}
+        onOpenFullAdvisor={() => setActivePage("ai-analyst")}
+        onInspectWard={(wardId) => {
+          setFocusedWardId(wardId);
+          setActivePage("heatmap");
+        }}
+      />
     </div>
   );
 }
