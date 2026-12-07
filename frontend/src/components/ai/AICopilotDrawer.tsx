@@ -12,6 +12,7 @@ interface AICopilotDrawerProps {
   onClose: () => void;
   city: CityOut | null;
   focusedWardId?: number | null;
+  devMode?: boolean;
   onOpenFullAdvisor: () => void;
   onInspectWard: (wardId: number) => void;
 }
@@ -21,6 +22,7 @@ export function AICopilotDrawer({
   onClose,
   city,
   focusedWardId,
+  devMode = false,
   onOpenFullAdvisor,
   onInspectWard,
 }: AICopilotDrawerProps) {
@@ -162,7 +164,7 @@ export function AICopilotDrawer({
                 </div>
                 <div className="rounded-2xl rounded-bl-sm border border-slate-200 bg-white p-3.5 text-xs text-slate-800 shadow-sm">
                   <SimpleMarkdown content={turn.ai_response} />
-                  {turn.tools_used && turn.tools_used.length > 0 && (
+                  {devMode && turn.tools_used && turn.tools_used.length > 0 && (
                     <div className="mt-2 flex flex-wrap items-center gap-1 border-t border-slate-100 pt-2">
                       <Wrench className="h-3 w-3 text-slate-400" />
                       {turn.tools_used.map((t) => (

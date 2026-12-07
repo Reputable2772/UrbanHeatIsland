@@ -11,6 +11,8 @@ interface TopbarProps {
   notifications: SystemNotification[];
   onOpenMobileNav: () => void;
   onOpenCopilot: () => void;
+  devMode: boolean;
+  onToggleDevMode: () => void;
 }
 
 export function Topbar({
@@ -20,6 +22,8 @@ export function Topbar({
   notifications,
   onOpenMobileNav,
   onOpenCopilot,
+  devMode,
+  onToggleDevMode,
 }: TopbarProps) {
   const [showNotifications, setShowNotifications] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
@@ -148,14 +152,38 @@ export function Topbar({
               </div>
             </button>
             {showProfile && (
-              <div className="absolute right-0 mt-2 w-60 rounded-xl border border-slate-200 bg-white p-3 text-xs shadow-lg z-40">
+              <div className="absolute right-0 mt-2 w-64 rounded-xl border border-slate-200 bg-white p-3 text-xs shadow-lg z-40">
                 <p className="font-semibold text-slate-900">Municipal Environmental Desk</p>
-                <p className="mt-1 text-slate-500">
-                  Role: Climate &amp; Urban Heat Planner
-                </p>
-                <p className="mt-2 border-t border-slate-100 pt-2 text-[11px] text-slate-500">
-                  API Docs available at <code className="text-slate-700">/docs</code> on backend.
-                </p>
+                <p className="mt-1 text-slate-500">Role: Climate &amp; Urban Heat Planner</p>
+
+                <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2.5">
+                  <div>
+                    <p className="font-medium text-slate-800">Developer Mode</p>
+                    <p className="text-[10px] text-slate-500">Show Settings &amp; diagnostics</p>
+                  </div>
+                  <button
+                    type="button"
+                    role="switch"
+                    aria-checked={devMode}
+                    aria-label="Toggle Developer Mode"
+                    onClick={onToggleDevMode}
+                    className={`relative inline-flex h-5 w-9 shrink-0 cursor-pointer items-center rounded-full transition-colors ${
+                      devMode ? "bg-emerald-600" : "bg-slate-200"
+                    }`}
+                  >
+                    <span
+                      className={`inline-block h-3.5 w-3.5 transform rounded-full bg-white shadow transition-transform ${
+                        devMode ? "translate-x-4" : "translate-x-1"
+                      }`}
+                    />
+                  </button>
+                </div>
+
+                {devMode && (
+                  <p className="mt-2 border-t border-slate-100 pt-2 text-[11px] text-slate-500">
+                    API Docs available at <code className="text-slate-700">/docs</code> on backend.
+                  </p>
+                )}
               </div>
             )}
           </div>

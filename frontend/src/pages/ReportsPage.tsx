@@ -207,7 +207,7 @@ export function ReportsPage({ city }: ReportsPageProps) {
                   onChange={(e) => setIncludeAiNarrative(e.target.checked)}
                 />
                 <span>
-                  Include LLM-written AI narrative in Section 8 (unchecked = instant ~1.5s PDF with analytical insights; check to run Ollama/OpenAI summary)
+                  Include AI executive synthesis in Section 8
                 </span>
               </label>
 

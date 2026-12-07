@@ -45,6 +45,7 @@ interface OverviewPageProps {
   dashboard: DashboardResponse | null;
   loading: boolean;
   error: string | null;
+  devMode?: boolean;
   onGoToSettings: () => void;
   onGoToDataManagement?: () => void;
   onInspectWardOnMap?: (wardId: number) => void;
@@ -62,6 +63,7 @@ export function OverviewPage({
   dashboard,
   loading,
   error,
+  devMode = false,
   onGoToSettings,
   onGoToDataManagement,
   onInspectWardOnMap,
@@ -144,13 +146,15 @@ export function OverviewPage({
                   Open Data Management
                 </button>
               ) : null}
-              <button
-                type="button"
-                onClick={onGoToSettings}
-                className="rounded-lg border border-sky-300 bg-white px-3.5 py-2 text-xs font-medium text-sky-800 hover:bg-sky-50"
-              >
-                Inspect System Status
-              </button>
+              {devMode && (
+                <button
+                  type="button"
+                  onClick={onGoToSettings}
+                  className="rounded-lg border border-sky-300 bg-white px-3.5 py-2 text-xs font-medium text-sky-800 hover:bg-sky-50"
+                >
+                  Inspect System Status
+                </button>
+              )}
             </div>
           </CardContent>
         </Card>

@@ -28,7 +28,7 @@ const NAV_ITEMS: NavItem[] = [
   { id: "historical", label: "Historical Trends", icon: TrendingUp },
   { id: "reports", label: "Reports", icon: FileText },
   { id: "data-management", label: "Data Management", icon: Database },
-  { id: "settings", label: "Settings", icon: Settings },
+  { id: "settings", label: "Settings", icon: Settings, phaseBadge: "Dev" },
 ];
 
 interface SidebarProps {
@@ -36,9 +36,17 @@ interface SidebarProps {
   onNavigate: (page: NavPageId) => void;
   mobileOpen: boolean;
   onCloseMobile: () => void;
+  devMode: boolean;
 }
 
-export function Sidebar({ activePage, onNavigate, mobileOpen, onCloseMobile }: SidebarProps) {
+export function Sidebar({
+  activePage,
+  onNavigate,
+  mobileOpen,
+  onCloseMobile,
+  devMode,
+}: SidebarProps) {
+  const visibleItems = NAV_ITEMS.filter((item) => item.id !== "settings" || devMode);
   const navList = (
     <div className="flex h-full flex-col bg-white">
       <div className="flex h-16 items-center justify-between border-b border-slate-200 px-5">
@@ -65,7 +73,7 @@ export function Sidebar({ activePage, onNavigate, mobileOpen, onCloseMobile }: S
         <p className="px-3 pb-2 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
           Analytics Modules
         </p>
-        {NAV_ITEMS.map((item) => {
+        {visibleItems.map((item) => {
           const Icon = item.icon;
           const isActive = activePage === item.id;
           return (

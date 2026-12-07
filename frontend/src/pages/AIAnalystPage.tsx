@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import {
-  AlertTriangle,
   Bot,
   ChevronDown,
   ChevronUp,
@@ -40,6 +39,7 @@ interface AIAnalystPageProps {
   pendingQuestion?: PendingAIQuestion | null;
   onConsumePendingQuestion?: () => void;
   onInspectWardOnMap?: (wardId: number) => void;
+  devMode?: boolean;
 }
 
 const SUGGESTED_QUESTIONS = [
@@ -56,6 +56,7 @@ export function AIAnalystPage({
   pendingQuestion,
   onConsumePendingQuestion,
   onInspectWardOnMap,
+  devMode = false,
 }: AIAnalystPageProps) {
   const [sessionId, setSessionId] = useState<string>(() => {
     const existing = localStorage.getItem("urbanheat_ai_session");
@@ -192,17 +193,17 @@ export function AIAnalystPage({
             <h1 className="text-2xl font-bold tracking-tight text-slate-900">
               AI Urban Advisor
             </h1>
-            <Badge variant={aiStatus?.configured ? "default" : "warning"}>
-              {aiStatus?.configured
-                ? `${aiStatus.provider ?? "LLM"} Ready (${aiStatus.model})`
-                : "LLM Provider Not Configured"}
-            </Badge>
+            {aiStatus?.configured && (
+              <Badge variant="default">
+                {aiStatus.provider ?? "Google Gemini"} ({aiStatus.model})
+              </Badge>
+            )}
             <Badge variant="secondary">
               {city.city_name}
             </Badge>
           </div>
           <p className="mt-1 text-sm text-slate-500">
-            Ask unrestricted natural-language questions. The assistant dynamically invokes verified backend analytical tools—never arbitrary SQL.
+            Ask natural-language questions about heat hotspots, vegetation cooling, and tailored mitigation strategies.
           </p>
         </div>
 
@@ -227,21 +228,6 @@ export function AIAnalystPage({
           </Button>
         </div>
       </div>
-
-      {!aiStatus?.configured && (
-        <Card className="border-amber-200 bg-amber-50/80">
-          <CardContent className="flex items-start gap-3 p-4 text-xs text-amber-900">
-            <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
-            <div>
-              <p className="font-semibold">Gemini API Key Required for Live Conversational Advisor</p>
-              <p className="mt-0.5">
-                Add <code className="rounded bg-amber-100 px-1 py-0.5">GEMINI_API_KEY</code> in{" "}
-                <code className="rounded bg-amber-100 px-1 py-0.5">.env</code> to unlock live Google Gemini synthesis and multi-turn Q&amp;A. Verified analytical briefs and deterministic cooling priorities remain active below.
-              </p>
-            </div>
-          </CardContent>
-        </Card>
-      )}
 
       <CityAIBriefingCard
         cityId={city.city_id}
@@ -302,7 +288,7 @@ export function AIAnalystPage({
                       <div className="max-w-[92%] space-y-2 rounded-2xl rounded-bl-sm border border-slate-200 bg-white px-4 py-3 text-xs text-slate-800 shadow-sm">
                         <SimpleMarkdown content={turn.ai_response} />
 
-                        {turn.tools_used && turn.tools_used.length > 0 && (
+                        {devMode && turn.tools_used && turn.tools_used.length > 0 && (
                           <div className="border-t border-slate-100 pt-2">
                             <div className="flex flex-wrap items-center gap-1.5">
                               <span className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wide text-slate-400">
@@ -431,20 +417,13 @@ export function AIAnalystPage({
 
               {analysis && (
                 <div className="space-y-2.5 text-xs">
-                  {analysis.ai_narrative ? (
+                  {analysis.ai_narrative && (
                     <div className="rounded-lg border border-emerald-200 bg-emerald-50/70 p-3 text-slate-800">
                       <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-emerald-800">
-                        LLM Environmental Synthesis
+                        AI Environmental Synthesis
                       </p>
                       <SimpleMarkdown content={analysis.ai_narrative} />
                     </div>
-                  ) : (
-                    analysis.ai_narrative_status &&
-                    analysis.ai_narrative_status !== "generated" && (
-                      <p className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-[11px] text-slate-500">
-                        LLM narrative unavailable ({analysis.ai_narrative_status}); showing deterministic analytical priorities below.
-                      </p>
-                    )
                   )}
                   {analysis.vegetation_correlation && (
                     <p className="rounded-lg border border-sky-100 bg-sky-50 p-2.5 text-sky-900">
@@ -483,20 +462,22 @@ export function AIAnalystPage({
             </CardContent>
           </Card>
 
-          <Card>
-            <CardHeader>
-              <CardTitle className="text-xs uppercase tracking-wider text-slate-500">
-                Available Backend Analytical Tools
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="flex flex-wrap gap-1.5">
-              {(aiStatus?.tools_available ?? []).map((t) => (
-                <Badge key={t} variant="outline" className="text-[10px]">
-                  {t}()
-                </Badge>
-              ))}
-            </CardContent>
-          </Card>
+          {devMode && (
+            <Card>
+              <CardHeader>
+                <CardTitle className="text-xs uppercase tracking-wider text-slate-500">
+                  Available Backend Analytical Tools
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="flex flex-wrap gap-1.5">
+                {(aiStatus?.tools_available ?? []).map((t) => (
+                  <Badge key={t} variant="outline" className="text-[10px]">
+                    {t}()
+                  </Badge>
+                ))}
+              </CardContent>
+            </Card>
+          )}
         </div>
       </div>
     </div>

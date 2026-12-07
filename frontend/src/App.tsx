@@ -17,6 +17,9 @@ export function App() {
   const [activePage, setActivePage] = useState<NavPageId>("ai-analyst");
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [copilotOpen, setCopilotOpen] = useState(false);
+  const [devMode, setDevMode] = useState<boolean>(
+    () => localStorage.getItem("urbanheat_dev_mode") === "true"
+  );
 
   const [cities, setCities] = useState<CityOut[]>([]);
   const [selectedCityId, setSelectedCityId] = useState<number | null>(null);
@@ -83,6 +86,21 @@ export function App() {
     };
   }, [selectedCityId, dataVersion]);
 
+  const toggleDevMode = () => {
+    setDevMode((prev) => {
+      const next = !prev;
+      localStorage.setItem("urbanheat_dev_mode", String(next));
+      if (!next && activePage === "settings") {
+        setActivePage("ai-analyst");
+      }
+      return next;
+    });
+  };
+
+  const visibleNotifications = (systemStatus?.notifications ?? []).filter(
+    (n) => devMode || (n.id !== "llm-missing" && n.id !== "sqlite-mode")
+  );
+
   const handleAskAi = (prompt: string, wardId?: number | null) => {
     if (wardId !== undefined) {
       setFocusedWardId(wardId);
@@ -99,6 +117,7 @@ export function App() {
             dashboard={dashboard}
             loading={dashboardLoading}
             error={dashboardError}
+            devMode={devMode}
             onGoToSettings={() => setActivePage("settings")}
             onGoToDataManagement={() => setActivePage("data-management")}
             onInspectWardOnMap={(wardId) => {
@@ -157,6 +176,7 @@ export function App() {
               setFocusedWardId(wardId);
               setActivePage("heatmap");
             }}
+            devMode={devMode}
           />
         );
       case "reports":
@@ -166,7 +186,21 @@ export function App() {
           />
         );
       case "settings":
-        return <SettingsPage status={systemStatus} />;
+        return devMode ? (
+          <SettingsPage status={systemStatus} />
+        ) : (
+          <AIAnalystPage
+            city={cities.find((c) => c.city_id === selectedCityId) ?? null}
+            focusedWardId={focusedWardId}
+            pendingQuestion={pendingAiQuestion}
+            onConsumePendingQuestion={() => setPendingAiQuestion(null)}
+            onInspectWardOnMap={(wardId) => {
+              setFocusedWardId(wardId);
+              setActivePage("heatmap");
+            }}
+            devMode={false}
+          />
+        );
     }
   };
 
@@ -177,6 +211,7 @@ export function App() {
         onNavigate={setActivePage}
         mobileOpen={mobileNavOpen}
         onCloseMobile={() => setMobileNavOpen(false)}
+        devMode={devMode}
       />
 
       <div className="flex min-w-0 flex-1 flex-col">
@@ -187,9 +222,11 @@ export function App() {
             setSelectedCityId(cid);
             setFocusedWardId(null);
           }}
-          notifications={systemStatus?.notifications ?? []}
+          notifications={visibleNotifications}
           onOpenMobileNav={() => setMobileNavOpen(true)}
           onOpenCopilot={() => setCopilotOpen(true)}
+          devMode={devMode}
+          onToggleDevMode={toggleDevMode}
         />
 
         <main className="mx-auto w-full max-w-7xl flex-1 p-4 sm:p-6 lg:p-8">{renderPage()}</main>
@@ -200,6 +237,7 @@ export function App() {
         onClose={() => setCopilotOpen(false)}
         city={cities.find((c) => c.city_id === selectedCityId) ?? null}
         focusedWardId={focusedWardId}
+        devMode={devMode}
         onOpenFullAdvisor={() => setActivePage("ai-analyst")}
         onInspectWard={(wardId) => {
           setFocusedWardId(wardId);
