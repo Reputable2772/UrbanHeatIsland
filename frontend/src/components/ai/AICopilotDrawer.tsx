@@ -90,7 +90,7 @@ export function AICopilotDrawer({
               <Bot className="h-4 w-4" />
             </div>
             <div>
-              <p className="text-sm font-semibold text-slate-900">Gemini Heat Copilot</p>
+              <p className="text-sm font-semibold text-slate-900">UrbanHeat AI Copilot</p>
               <p className="text-[11px] text-slate-500">
                 {city ? `Active: ${city.city_name}` : "No city selected"}
               </p>
@@ -200,7 +200,7 @@ export function AICopilotDrawer({
           {sending && (
             <div className="flex items-center gap-2 rounded-lg border border-slate-200 bg-white p-3 text-xs text-slate-600">
               <Loader2 className="h-4 w-4 animate-spin text-emerald-600" />
-              <span>Running analytical tools with Gemini...</span>
+              <span>Analyzing environmental metrics...</span>
             </div>
           )}
           {error && (
@@ -220,7 +220,7 @@ export function AICopilotDrawer({
           <Input
             value={question}
             onChange={(e) => setQuestion(e.target.value)}
-            placeholder={city ? `Ask Gemini about ${city.city_name}...` : "Select a city first..."}
+            placeholder={city ? `Ask AI about ${city.city_name}...` : "Select a city first..."}
             disabled={!city || sending}
             className="text-xs"
           />

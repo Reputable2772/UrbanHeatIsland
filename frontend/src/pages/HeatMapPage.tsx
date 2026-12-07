@@ -608,7 +608,7 @@ export function HeatMapPage({
                       AI Ward Cooling Prescription
                     </span>
                     <span className="rounded bg-white px-1.5 py-0.5 text-[10px] font-medium text-emerald-700">
-                      {wardPrescription?.ai_powered ? wardPrescription.provider : "Data Grounded"}
+                      {wardPrescription?.ai_powered ? "AI Diagnosis" : "Data Grounded"}
                     </span>
                   </div>
                   {rxLoading ? (

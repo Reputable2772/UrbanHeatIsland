@@ -68,7 +68,7 @@ export function CityAIBriefingCard({
               <CardTitle className="text-base">{briefing.headline}</CardTitle>
               <Badge variant={briefing.ai_powered ? "default" : "secondary"} className="text-[10px]">
                 <Sparkles className="mr-1 h-2.5 w-2.5" />
-                {briefing.ai_powered ? `${briefing.provider} Synthesis` : "Verified Metrics Brief"}
+                {briefing.ai_powered ? "AI Synthesis" : "Verified Metrics Brief"}
               </Badge>
             </div>
             <CardDescription className="mt-1.5 text-xs leading-relaxed text-slate-700">
@@ -131,7 +131,7 @@ export function CityAIBriefingCard({
                         className="ml-auto inline-flex items-center gap-1 text-[11px] font-medium text-emerald-700 hover:underline"
                       >
                         <Bot className="h-3 w-3" />
-                        Ask Gemini
+                        Ask AI
                       </button>
                     )}
                   </div>

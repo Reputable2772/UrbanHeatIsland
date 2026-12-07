@@ -80,7 +80,7 @@ export function Topbar({
             className="h-9 gap-1.5 bg-emerald-600 text-xs font-medium text-white shadow-sm hover:bg-emerald-700"
           >
             <Bot className="h-3.5 w-3.5" />
-            <span>Ask Gemini</span>
+            <span>Ask AI</span>
             <Sparkles className="h-3 w-3 opacity-85" />
           </Button>
 

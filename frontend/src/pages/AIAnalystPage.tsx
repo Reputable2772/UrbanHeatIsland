@@ -193,11 +193,6 @@ export function AIAnalystPage({
             <h1 className="text-2xl font-bold tracking-tight text-slate-900">
               AI Urban Advisor
             </h1>
-            {aiStatus?.configured && (
-              <Badge variant="default">
-                {aiStatus.provider ?? "Google Gemini"}
-              </Badge>
-            )}
             <Badge variant="secondary">
               {city.city_name}
             </Badge>

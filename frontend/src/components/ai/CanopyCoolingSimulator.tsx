@@ -75,7 +75,7 @@ export function CanopyCoolingSimulator({ cityId, selectedWardIds }: CanopyCoolin
             onClick={() => void runSimulation(increasePct, true)}
           >
             {aiLoading ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Sparkles className="h-3.5 w-3.5" />}
-            Generate Gemini Rollout Strategy
+            Generate AI Rollout Strategy
           </Button>
         </div>
       </CardHeader>
@@ -143,7 +143,7 @@ export function CanopyCoolingSimulator({ cityId, selectedWardIds }: CanopyCoolin
             <div className="flex flex-wrap items-center gap-2">
               <Sparkles className="h-4 w-4 text-emerald-600" />
               <span className="font-semibold text-emerald-950">
-                Gemini Phased Cooling Strategy &middot; Highest Leverage: {sim.ai_strategy.highest_leverage_ward}
+                AI Phased Cooling Strategy &middot; Highest Leverage: {sim.ai_strategy.highest_leverage_ward}
               </span>
             </div>
             <p className="mt-1.5 leading-relaxed text-slate-700">{sim.ai_strategy.strategy_summary}</p>
