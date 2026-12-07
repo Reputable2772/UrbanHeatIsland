@@ -1,97 +1,97 @@
 ward_code,ward_name,observation_date,average_lst,maximum_lst,minimum_lst,ndvi,vegetation_percentage,data_source,satellite_sensor,is_demonstration
-1,Ward A,2023-02-24,35.05,44.55,26.83,0.131,35.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-2,Ward B,2023-02-24,39.65,44.77,28.46,0.127,11.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-3,Ward C,2023-02-24,38.67,42.48,30.91,0.125,9.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-4,Ward D,2023-02-24,34.99,42.13,27.66,0.183,34.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-5,Ward E,2023-02-24,38.32,44.12,28.03,0.178,33.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-8,Ward F/N,2023-02-24,38.83,49.89,29.01,0.243,55.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-6,Ward F/S,2023-02-24,38.95,46.44,30.46,0.22,51.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-9,Ward G/N,2023-02-24,38.02,47.31,28.79,0.2,39.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-7,Ward G/S,2023-02-24,36.34,43.45,27.75,0.187,41.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-18,Ward H/E,2023-02-24,39.63,47.38,30.01,0.212,46.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-23,Ward H/W,2023-02-24,35.99,43.2,28.15,0.21,50.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-19,Ward K/E,2023-02-24,40.56,51.5,32.59,0.231,55.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-14,Ward K/W,2023-02-24,36.42,45.31,27.06,0.264,63.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-24,Ward L,2023-02-24,41.45,48.57,30.61,0.219,46.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-16,Ward M/E,2023-02-24,38.48,50.09,27.98,0.306,69.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-17,Ward M/W,2023-02-24,38.61,48.22,29.52,0.268,62.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-10,Ward N,2023-02-24,37.07,49.48,27.54,0.37,79.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-21,Ward P/N,2023-02-24,36.12,47.19,26.48,0.326,76.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-20,Ward P/S,2023-02-24,37.33,48.27,27.49,0.34,79.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-11,Ward R/C,2023-02-24,35.2,47.64,26.46,0.395,88.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-15,Ward R/N,2023-02-24,36.0,44.85,28.14,0.391,85.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-22,Ward R/S,2023-02-24,38.01,49.56,26.48,0.319,77.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-12,Ward S,2023-02-24,37.8,50.13,27.89,0.352,76.01,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-13,Ward T,2023-02-24,35.96,47.97,26.27,0.343,79.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
-1,Ward A,2023-04-21,39.96,52.93,30.31,0.225,57.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-2,Ward B,2023-04-21,45.91,51.5,32.36,0.202,42.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-3,Ward C,2023-04-21,44.94,49.49,35.47,0.186,28.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-4,Ward D,2023-04-21,40.36,48.32,30.49,0.266,59.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-5,Ward E,2023-04-21,43.5,51.01,31.75,0.277,68.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-8,Ward F/N,2023-04-21,42.62,52.81,32.62,0.327,74.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-6,Ward F/S,2023-04-21,43.97,51.98,32.3,0.313,76.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-9,Ward G/N,2023-04-21,42.16,49.73,32.57,0.278,66.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-7,Ward G/S,2023-04-21,41.63,49.93,31.02,0.264,66.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-18,Ward H/E,2023-04-21,43.29,50.92,33.05,0.286,67.96,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-23,Ward H/W,2023-04-21,41.26,50.42,31.72,0.283,76.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-19,Ward K/E,2023-04-21,44.14,52.91,36.62,0.305,74.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-14,Ward K/W,2023-04-21,41.13,51.79,31.02,0.335,80.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-24,Ward L,2023-04-21,44.66,51.79,34.53,0.283,70.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-16,Ward M/E,2023-04-21,42.47,55.03,31.45,0.372,76.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-17,Ward M/W,2023-04-21,42.71,52.79,32.65,0.327,73.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-10,Ward N,2023-04-21,41.38,57.13,31.97,0.424,88.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-21,Ward P/N,2023-04-21,40.62,52.51,30.91,0.391,83.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-20,Ward P/S,2023-04-21,41.42,54.28,31.05,0.43,89.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-11,Ward R/C,2023-04-21,39.33,52.98,31.16,0.464,91.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-15,Ward R/N,2023-04-21,40.43,51.16,31.47,0.477,94.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-22,Ward R/S,2023-04-21,42.3,54.88,31.34,0.403,90.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-12,Ward S,2023-04-21,42.87,56.01,32.47,0.422,87.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-13,Ward T,2023-04-21,39.82,54.71,31.23,0.429,83.96,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
-1,Ward A,2024-02-19,33.98,43.27,27.55,0.159,42.51,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-2,Ward B,2024-02-19,38.26,43.17,29.17,0.148,17.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-3,Ward C,2024-02-19,37.44,40.92,30.81,0.147,13.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-4,Ward D,2024-02-19,34.25,40.86,27.7,0.225,47.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-5,Ward E,2024-02-19,36.55,42.79,28.05,0.205,44.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-8,Ward F/N,2024-02-19,36.47,44.6,28.99,0.263,62.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-6,Ward F/S,2024-02-19,37.21,44.4,29.31,0.251,63.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-9,Ward G/N,2024-02-19,36.47,43.56,28.8,0.236,52.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-7,Ward G/S,2024-02-19,35.34,41.91,27.82,0.227,57.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-18,Ward H/E,2024-02-19,37.2,43.95,29.13,0.251,59.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-23,Ward H/W,2024-02-19,35.61,44.95,28.93,0.254,66.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-19,Ward K/E,2024-02-19,38.1,47.17,31.23,0.258,65.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-14,Ward K/W,2024-02-19,35.77,44.51,27.63,0.311,73.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-24,Ward L,2024-02-19,38.58,44.94,30.2,0.23,52.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-16,Ward M/E,2024-02-19,37.51,50.2,28.3,0.341,71.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-17,Ward M/W,2024-02-19,36.72,46.22,28.78,0.272,63.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-10,Ward N,2024-02-19,36.27,48.16,28.36,0.387,81.93,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-21,Ward P/N,2024-02-19,35.36,45.44,27.76,0.382,79.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-20,Ward P/S,2024-02-19,36.19,47.89,29.26,0.392,85.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-11,Ward R/C,2024-02-19,34.24,45.85,27.92,0.466,89.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-15,Ward R/N,2024-02-19,35.32,45.13,29.25,0.425,90.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-22,Ward R/S,2024-02-19,36.7,50.8,27.97,0.369,83.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-12,Ward S,2024-02-19,37.05,49.96,28.53,0.366,79.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-13,Ward T,2024-02-19,34.39,47.47,27.1,0.378,80.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
-1,Ward A,2025-03-25,38.37,49.87,30.18,0.191,48.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-2,Ward B,2025-03-25,43.79,49.38,32.61,0.154,20.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-3,Ward C,2025-03-25,42.76,47.24,34.49,0.15,16.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-4,Ward D,2025-03-25,38.65,46.03,30.39,0.226,49.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-5,Ward E,2025-03-25,41.34,48.3,31.55,0.224,51.28,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-8,Ward F/N,2025-03-25,40.13,48.49,31.34,0.28,65.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-6,Ward F/S,2025-03-25,41.64,49.69,32.07,0.258,64.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-9,Ward G/N,2025-03-25,39.59,46.19,31.28,0.234,52.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-7,Ward G/S,2025-03-25,39.28,47.53,30.53,0.216,51.22,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-18,Ward H/E,2025-03-25,40.17,46.09,31.78,0.243,57.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-23,Ward H/W,2025-03-25,38.5,46.65,31.69,0.242,64.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-19,Ward K/E,2025-03-25,41.12,49.95,34.86,0.249,63.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-14,Ward K/W,2025-03-25,38.26,46.15,30.08,0.284,71.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-24,Ward L,2025-03-25,42.06,48.66,32.4,0.233,53.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-16,Ward M/E,2025-03-25,40.75,51.58,32.63,0.318,72.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-17,Ward M/W,2025-03-25,40.18,48.68,30.85,0.283,66.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-10,Ward N,2025-03-25,40.2,52.05,32.06,0.368,82.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-21,Ward P/N,2025-03-25,38.11,48.5,30.44,0.33,77.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-20,Ward P/S,2025-03-25,38.96,50.44,30.64,0.356,83.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-11,Ward R/C,2025-03-25,37.1,47.3,30.73,0.404,89.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-15,Ward R/N,2025-03-25,37.98,47.02,31.52,0.407,90.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-22,Ward R/S,2025-03-25,39.56,52.71,31.18,0.332,82.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-12,Ward S,2025-03-25,40.55,53.25,31.11,0.369,81.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
-13,Ward T,2025-03-25,38.2,52.5,29.9,0.362,81.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+A,Ward A - Colaba / Fort,2023-02-24,35.05,44.55,26.83,0.131,35.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+B,Ward B - Dongri / Masjid,2023-02-24,39.65,44.77,28.46,0.127,11.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+C,Ward C - Kalbadevi / Marine Lines,2023-02-24,38.67,42.48,30.91,0.125,9.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+D,Ward D - Malabar Hill / Grant Road,2023-02-24,34.99,42.13,27.66,0.183,34.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+E,Ward E - Byculla / Mazgaon,2023-02-24,38.32,44.12,28.03,0.178,33.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+F/N,Ward F/N - Matunga / Sion / Wadala,2023-02-24,38.83,49.89,29.01,0.243,55.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+F/S,Ward F/S - Parel / Sewri,2023-02-24,38.95,46.44,30.46,0.22,51.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+G/N,Ward G/N - Dadar / Mahim / Dharavi,2023-02-24,38.02,47.31,28.79,0.2,39.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+G/S,Ward G/S - Worli / Lower Parel,2023-02-24,36.34,43.45,27.75,0.187,41.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+H/E,Ward H/E - Bandra East / BKC,2023-02-24,39.63,47.38,30.01,0.212,46.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+H/W,Ward H/W - Bandra West / Khar West,2023-02-24,35.99,43.2,28.15,0.21,50.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+K/E,Ward K/E - Andheri East / Marol,2023-02-24,40.56,51.5,32.59,0.231,55.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+K/W,Ward K/W - Andheri West / Juhu,2023-02-24,36.42,45.31,27.06,0.264,63.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+L,Ward L - Kurla / Saki Naka,2023-02-24,41.45,48.57,30.61,0.219,46.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+M/E,Ward M/E - Govandi / Mankhurd,2023-02-24,38.48,50.09,27.98,0.306,69.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+M/W,Ward M/W - Chembur / Tilak Nagar,2023-02-24,38.61,48.22,29.52,0.268,62.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+N,Ward N - Ghatkopar / Vidyavihar,2023-02-24,37.07,49.48,27.54,0.37,79.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+P/N,Ward P/N - Malad / Madh,2023-02-24,36.12,47.19,26.48,0.326,76.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+P/S,Ward P/S - Goregaon,2023-02-24,37.33,48.27,27.49,0.34,79.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+R/C,Ward R/C - Borivali,2023-02-24,35.2,47.64,26.46,0.395,88.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+R/N,Ward R/N - Dahisar,2023-02-24,36.0,44.85,28.14,0.391,85.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+R/S,Ward R/S - Kandivali,2023-02-24,38.01,49.56,26.48,0.319,77.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+S,Ward S - Bhandup / Powai / Vikhroli,2023-02-24,37.8,50.13,27.89,0.352,76.01,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+T,Ward T - Mulund,2023-02-24,35.96,47.97,26.27,0.343,79.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_148047_20230224_02_T1),false
+A,Ward A - Colaba / Fort,2023-04-21,39.96,52.93,30.31,0.225,57.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+B,Ward B - Dongri / Masjid,2023-04-21,45.91,51.5,32.36,0.202,42.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+C,Ward C - Kalbadevi / Marine Lines,2023-04-21,44.94,49.49,35.47,0.186,28.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+D,Ward D - Malabar Hill / Grant Road,2023-04-21,40.36,48.32,30.49,0.266,59.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+E,Ward E - Byculla / Mazgaon,2023-04-21,43.5,51.01,31.75,0.277,68.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+F/N,Ward F/N - Matunga / Sion / Wadala,2023-04-21,42.62,52.81,32.62,0.327,74.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+F/S,Ward F/S - Parel / Sewri,2023-04-21,43.97,51.98,32.3,0.313,76.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+G/N,Ward G/N - Dadar / Mahim / Dharavi,2023-04-21,42.16,49.73,32.57,0.278,66.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+G/S,Ward G/S - Worli / Lower Parel,2023-04-21,41.63,49.93,31.02,0.264,66.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+H/E,Ward H/E - Bandra East / BKC,2023-04-21,43.29,50.92,33.05,0.286,67.96,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+H/W,Ward H/W - Bandra West / Khar West,2023-04-21,41.26,50.42,31.72,0.283,76.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+K/E,Ward K/E - Andheri East / Marol,2023-04-21,44.14,52.91,36.62,0.305,74.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+K/W,Ward K/W - Andheri West / Juhu,2023-04-21,41.13,51.79,31.02,0.335,80.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+L,Ward L - Kurla / Saki Naka,2023-04-21,44.66,51.79,34.53,0.283,70.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+M/E,Ward M/E - Govandi / Mankhurd,2023-04-21,42.47,55.03,31.45,0.372,76.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+M/W,Ward M/W - Chembur / Tilak Nagar,2023-04-21,42.71,52.79,32.65,0.327,73.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+N,Ward N - Ghatkopar / Vidyavihar,2023-04-21,41.38,57.13,31.97,0.424,88.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+P/N,Ward P/N - Malad / Madh,2023-04-21,40.62,52.51,30.91,0.391,83.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+P/S,Ward P/S - Goregaon,2023-04-21,41.42,54.28,31.05,0.43,89.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+R/C,Ward R/C - Borivali,2023-04-21,39.33,52.98,31.16,0.464,91.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+R/N,Ward R/N - Dahisar,2023-04-21,40.43,51.16,31.47,0.477,94.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+R/S,Ward R/S - Kandivali,2023-04-21,42.3,54.88,31.34,0.403,90.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+S,Ward S - Bhandup / Powai / Vikhroli,2023-04-21,42.87,56.01,32.47,0.422,87.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+T,Ward T - Mulund,2023-04-21,39.82,54.71,31.23,0.429,83.96,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20230421_02_T1),false
+A,Ward A - Colaba / Fort,2024-02-19,33.98,43.27,27.55,0.159,42.51,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+B,Ward B - Dongri / Masjid,2024-02-19,38.26,43.17,29.17,0.148,17.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+C,Ward C - Kalbadevi / Marine Lines,2024-02-19,37.44,40.92,30.81,0.147,13.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+D,Ward D - Malabar Hill / Grant Road,2024-02-19,34.25,40.86,27.7,0.225,47.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+E,Ward E - Byculla / Mazgaon,2024-02-19,36.55,42.79,28.05,0.205,44.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+F/N,Ward F/N - Matunga / Sion / Wadala,2024-02-19,36.47,44.6,28.99,0.263,62.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+F/S,Ward F/S - Parel / Sewri,2024-02-19,37.21,44.4,29.31,0.251,63.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+G/N,Ward G/N - Dadar / Mahim / Dharavi,2024-02-19,36.47,43.56,28.8,0.236,52.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+G/S,Ward G/S - Worli / Lower Parel,2024-02-19,35.34,41.91,27.82,0.227,57.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+H/E,Ward H/E - Bandra East / BKC,2024-02-19,37.2,43.95,29.13,0.251,59.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+H/W,Ward H/W - Bandra West / Khar West,2024-02-19,35.61,44.95,28.93,0.254,66.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+K/E,Ward K/E - Andheri East / Marol,2024-02-19,38.1,47.17,31.23,0.258,65.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+K/W,Ward K/W - Andheri West / Juhu,2024-02-19,35.77,44.51,27.63,0.311,73.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+L,Ward L - Kurla / Saki Naka,2024-02-19,38.58,44.94,30.2,0.23,52.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+M/E,Ward M/E - Govandi / Mankhurd,2024-02-19,37.51,50.2,28.3,0.341,71.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+M/W,Ward M/W - Chembur / Tilak Nagar,2024-02-19,36.72,46.22,28.78,0.272,63.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+N,Ward N - Ghatkopar / Vidyavihar,2024-02-19,36.27,48.16,28.36,0.387,81.93,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+P/N,Ward P/N - Malad / Madh,2024-02-19,35.36,45.44,27.76,0.382,79.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+P/S,Ward P/S - Goregaon,2024-02-19,36.19,47.89,29.26,0.392,85.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+R/C,Ward R/C - Borivali,2024-02-19,34.24,45.85,27.92,0.466,89.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+R/N,Ward R/N - Dahisar,2024-02-19,35.32,45.13,29.25,0.425,90.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+R/S,Ward R/S - Kandivali,2024-02-19,36.7,50.8,27.97,0.369,83.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+S,Ward S - Bhandup / Powai / Vikhroli,2024-02-19,37.05,49.96,28.53,0.366,79.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+T,Ward T - Mulund,2024-02-19,34.39,47.47,27.1,0.378,80.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20240219_02_T1),false
+A,Ward A - Colaba / Fort,2025-03-25,38.37,49.87,30.18,0.191,48.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+B,Ward B - Dongri / Masjid,2025-03-25,43.79,49.38,32.61,0.154,20.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+C,Ward C - Kalbadevi / Marine Lines,2025-03-25,42.76,47.24,34.49,0.15,16.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+D,Ward D - Malabar Hill / Grant Road,2025-03-25,38.65,46.03,30.39,0.226,49.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+E,Ward E - Byculla / Mazgaon,2025-03-25,41.34,48.3,31.55,0.224,51.28,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+F/N,Ward F/N - Matunga / Sion / Wadala,2025-03-25,40.13,48.49,31.34,0.28,65.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+F/S,Ward F/S - Parel / Sewri,2025-03-25,41.64,49.69,32.07,0.258,64.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+G/N,Ward G/N - Dadar / Mahim / Dharavi,2025-03-25,39.59,46.19,31.28,0.234,52.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+G/S,Ward G/S - Worli / Lower Parel,2025-03-25,39.28,47.53,30.53,0.216,51.22,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+H/E,Ward H/E - Bandra East / BKC,2025-03-25,40.17,46.09,31.78,0.243,57.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+H/W,Ward H/W - Bandra West / Khar West,2025-03-25,38.5,46.65,31.69,0.242,64.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+K/E,Ward K/E - Andheri East / Marol,2025-03-25,41.12,49.95,34.86,0.249,63.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+K/W,Ward K/W - Andheri West / Juhu,2025-03-25,38.26,46.15,30.08,0.284,71.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+L,Ward L - Kurla / Saki Naka,2025-03-25,42.06,48.66,32.4,0.233,53.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+M/E,Ward M/E - Govandi / Mankhurd,2025-03-25,40.75,51.58,32.63,0.318,72.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+M/W,Ward M/W - Chembur / Tilak Nagar,2025-03-25,40.18,48.68,30.85,0.283,66.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+N,Ward N - Ghatkopar / Vidyavihar,2025-03-25,40.2,52.05,32.06,0.368,82.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+P/N,Ward P/N - Malad / Madh,2025-03-25,38.11,48.5,30.44,0.33,77.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+P/S,Ward P/S - Goregaon,2025-03-25,38.96,50.44,30.64,0.356,83.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+R/C,Ward R/C - Borivali,2025-03-25,37.1,47.3,30.73,0.404,89.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+R/N,Ward R/N - Dahisar,2025-03-25,37.98,47.02,31.52,0.407,90.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+R/S,Ward R/S - Kandivali,2025-03-25,39.56,52.71,31.18,0.332,82.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+S,Ward S - Bhandup / Powai / Vikhroli,2025-03-25,40.55,53.25,31.11,0.369,81.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
+T,Ward T - Mulund,2025-03-25,38.2,52.5,29.9,0.362,81.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_148047_20250325_02_T1),false
