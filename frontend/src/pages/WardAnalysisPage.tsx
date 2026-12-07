@@ -24,7 +24,6 @@ import {
 } from "recharts";
 
 import { apiClient } from "@/api/client";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -48,15 +47,11 @@ import type {
 
 interface WardAnalysisPageProps {
   cityId: number | null;
-  globalStartDate: string;
-  globalEndDate: string;
   focusedWardId?: number | null;
 }
 
 export function WardAnalysisPage({
   cityId,
-  globalStartDate,
-  globalEndDate,
   focusedWardId,
 }: WardAnalysisPageProps) {
   const [wards, setWards] = useState<WardSummaryOut[]>([]);
@@ -89,10 +84,7 @@ export function WardAnalysisPage({
         maxLst: maxLstFilter ? Number(maxLstFilter) : undefined,
         threshold: thresholdFilter ? Number(thresholdFilter) : undefined,
       }),
-      apiClient.getVegetationCorrelation(cityId, {
-        startDate: globalStartDate || undefined,
-        endDate: globalEndDate || undefined,
-      }),
+      apiClient.getVegetationCorrelation(cityId),
     ])
       .then(([wardList, hotspotData, corrData]) => {
         if (!active) return;
@@ -128,7 +120,7 @@ export function WardAnalysisPage({
     return () => {
       active = false;
     };
-  }, [cityId, obsDateFilter, minLstFilter, maxLstFilter, thresholdFilter, globalStartDate, globalEndDate, focusedWardId]);
+  }, [cityId, obsDateFilter, minLstFilter, maxLstFilter, thresholdFilter, focusedWardId]);
 
   useEffect(() => {
     if (selectedCompareIds.length < 2) {
@@ -137,10 +129,7 @@ export function WardAnalysisPage({
     }
     let active = true;
     apiClient
-      .compareWards(selectedCompareIds, {
-        startDate: globalStartDate || undefined,
-        endDate: globalEndDate || undefined,
-      })
+      .compareWards(selectedCompareIds)
       .then((res) => {
         if (active) setComparison(res);
       })
@@ -150,7 +139,7 @@ export function WardAnalysisPage({
     return () => {
       active = false;
     };
-  }, [selectedCompareIds, globalStartDate, globalEndDate]);
+  }, [selectedCompareIds]);
 
   const toggleCompareWard = (wardId: number) => {
     setSelectedCompareIds((prev) =>
@@ -201,16 +190,9 @@ export function WardAnalysisPage({
     <div className="space-y-6">
       <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <div className="flex flex-wrap items-center gap-2">
-            <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-              Ward Analysis &amp; Heat Hotspot Prioritization
-            </h1>
-            {hotspots && (
-              <Badge variant={hotspots.is_demonstration ? "warning" : "info"}>
-                {hotspots.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"}
-              </Badge>
-            )}
-          </div>
+          <h1 className="text-2xl font-bold tracking-tight text-slate-900">
+            Ward Analysis &amp; Heat Hotspot Prioritization
+          </h1>
           <p className="mt-1 text-sm text-slate-500">
             Rank heat hotspots, compare wards side-by-side, and quantify the vegetation–LST cooling relationship.
           </p>

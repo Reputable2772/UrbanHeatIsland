@@ -20,29 +20,22 @@ import type { CityOut, ReportOut, WardSummaryOut } from "@/types/api";
 
 interface ReportsPageProps {
   city: CityOut | null;
-  globalStartDate: string;
-  globalEndDate: string;
 }
 
-export function ReportsPage({ city, globalStartDate, globalEndDate }: ReportsPageProps) {
+export function ReportsPage({ city }: ReportsPageProps) {
   const [wards, setWards] = useState<WardSummaryOut[]>([]);
   const [reports, setReports] = useState<ReportOut[]>([]);
 
   const [reportType, setReportType] = useState<"city" | "single_ward" | "multi_ward">("city");
   const [selectedWardIds, setSelectedWardIds] = useState<number[]>([]);
-  const [startDate, setStartDate] = useState(globalStartDate);
-  const [endDate, setEndDate] = useState(globalEndDate);
+  const [startDate, setStartDate] = useState("");
+  const [endDate, setEndDate] = useState("");
   const [customTitle, setCustomTitle] = useState("");
   const [includeAiNarrative, setIncludeAiNarrative] = useState(false);
 
   const [generating, setGenerating] = useState(false);
   const [latestReport, setLatestReport] = useState<ReportOut | null>(null);
   const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    setStartDate(globalStartDate);
-    setEndDate(globalEndDate);
-  }, [globalStartDate, globalEndDate]);
 
   const loadData = async (cityId: number) => {
     const [wardList, reportList] = await Promise.all([
@@ -122,7 +115,7 @@ export function ReportsPage({ city, globalStartDate, globalEndDate }: ReportsPag
           <h1 className="text-2xl font-bold tracking-tight text-slate-900">
             Automated Environmental Reports
           </h1>
-          <Badge variant={city.is_demonstration ? "warning" : "info"}>{city.city_name}</Badge>
+          <Badge variant="secondary">{city.city_name}</Badge>
         </div>
         <p className="mt-1 text-sm text-slate-500">
           Compile comprehensive 10-section PDF briefs with embedded choropleth maps, charts, hotspot tables, and mitigation plans.

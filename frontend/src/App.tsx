@@ -19,8 +19,6 @@ export function App() {
   const [cities, setCities] = useState<CityOut[]>([]);
   const [selectedCityId, setSelectedCityId] = useState<number | null>(null);
   const [focusedWardId, setFocusedWardId] = useState<number | null>(null);
-  const [startDate, setStartDate] = useState("");
-  const [endDate, setEndDate] = useState("");
   const [dataVersion, setDataVersion] = useState(0);
 
   const [dashboard, setDashboard] = useState<DashboardResponse | null>(null);
@@ -60,10 +58,7 @@ export function App() {
     setDashboardLoading(true);
     setDashboardError(null);
     apiClient
-      .getDashboard(selectedCityId, {
-        startDate: startDate || undefined,
-        endDate: endDate || undefined,
-      })
+      .getDashboard(selectedCityId)
       .then((res) => {
         if (!active) return;
         setDashboard(res);
@@ -78,7 +73,7 @@ export function App() {
     return () => {
       active = false;
     };
-  }, [selectedCityId, startDate, endDate, dataVersion]);
+  }, [selectedCityId, dataVersion]);
 
   const renderPage = () => {
     switch (activePage) {
@@ -94,18 +89,12 @@ export function App() {
               setFocusedWardId(wardId);
               setActivePage("heatmap");
             }}
-            onResetDates={() => {
-              setStartDate("");
-              setEndDate("");
-            }}
           />
         );
       case "heatmap":
         return (
           <HeatMapPage
             cityId={selectedCityId}
-            globalStartDate={startDate}
-            globalEndDate={endDate}
             initialWardId={focusedWardId}
             onCompareWard={(wardId) => {
               setFocusedWardId(wardId);
@@ -129,8 +118,6 @@ export function App() {
         return (
           <WardAnalysisPage
             cityId={selectedCityId}
-            globalStartDate={startDate}
-            globalEndDate={endDate}
             focusedWardId={focusedWardId}
           />
         );
@@ -138,8 +125,6 @@ export function App() {
         return (
           <HistoricalTrendsPage
             cityId={selectedCityId}
-            globalStartDate={startDate}
-            globalEndDate={endDate}
           />
         );
       case "ai-analyst":
@@ -153,8 +138,6 @@ export function App() {
         return (
           <ReportsPage
             city={cities.find((c) => c.city_id === selectedCityId) ?? null}
-            globalStartDate={startDate}
-            globalEndDate={endDate}
           />
         );
       case "settings":
@@ -178,14 +161,6 @@ export function App() {
           onSelectCity={(cid) => {
             setSelectedCityId(cid);
             setFocusedWardId(null);
-          }}
-          startDate={startDate}
-          endDate={endDate}
-          onChangeStartDate={setStartDate}
-          onChangeEndDate={setEndDate}
-          onResetDates={() => {
-            setStartDate("");
-            setEndDate("");
           }}
           notifications={systemStatus?.notifications ?? []}
           onOpenMobileNav={() => setMobileNavOpen(true)}

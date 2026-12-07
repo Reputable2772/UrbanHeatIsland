@@ -78,9 +78,8 @@ export function DataManagementPage({
   const [csvFile, setCsvFile] = useState<File | null>(null);
   const [csvPreview, setCsvPreview] = useState<DatasetPreviewResponse | null>(null);
   const [columnMapping, setColumnMapping] = useState<Record<string, string>>({});
-  const [csvSource, setCsvSource] = useState("Uploaded Satellite/Field CSV");
+  const [csvSource, setCsvSource] = useState("Uploaded Field / CSV");
   const [csvSensor, setCsvSensor] = useState("Landsat 8/9 + Sentinel-2");
-  const [csvIsDemo, setCsvIsDemo] = useState(false);
   const [csvResult, setCsvResult] = useState<DatasetUploadResult | null>(null);
   const [csvBusy, setCsvBusy] = useState(false);
 
@@ -204,7 +203,7 @@ export function DataManagementPage({
         file: csvFile,
         dataSource: csvSource,
         satelliteSensor: csvSensor,
-        isDemonstration: csvIsDemo,
+        isDemonstration: false,
         dryRun,
         columnMapping,
       });
@@ -284,7 +283,7 @@ export function DataManagementPage({
               <option value="">-- Select Target City --</option>
               {cities.map((c) => (
                 <option key={c.city_id} value={c.city_id}>
-                  {c.city_name} ({c.ward_count} wards · {c.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"})
+                  {c.city_name} ({c.ward_count} wards)
                 </option>
               ))}
             </Select>
@@ -400,15 +399,6 @@ export function DataManagementPage({
               </div>
             </div>
 
-            <label className="flex items-center gap-2 text-slate-700">
-              <input
-                type="checkbox"
-                checked={csvIsDemo}
-                onChange={(e) => setCsvIsDemo(e.target.checked)}
-              />
-              Mark uploaded records as synthetic / demonstration data
-            </label>
-
             {csvPreview && (
               <div className="space-y-3 rounded-lg border border-slate-200 bg-slate-50 p-3">
                 <div className="flex items-center justify-between">
@@ -498,8 +488,8 @@ export function DataManagementPage({
       {/* Dataset History Table */}
       <Card>
         <CardHeader>
-          <CardTitle>Imported Datasets &amp; Provenance Log</CardTitle>
-          <CardDescription>Audit trail of uploaded GeoJSON boundaries and CSV observation imports</CardDescription>
+          <CardTitle>Imported Datasets</CardTitle>
+          <CardDescription>Uploaded GeoJSON boundaries and CSV observation imports</CardDescription>
         </CardHeader>
         <CardContent>
           <Table>
@@ -508,7 +498,6 @@ export function DataManagementPage({
                 <TableHead>File</TableHead>
                 <TableHead>Type</TableHead>
                 <TableHead>Source</TableHead>
-                <TableHead>Provenance</TableHead>
                 <TableHead>Records</TableHead>
                 <TableHead>Validation</TableHead>
               </TableRow>
@@ -516,7 +505,7 @@ export function DataManagementPage({
             <TableBody>
               {uploads.length === 0 ? (
                 <TableRow>
-                  <TableCell colSpan={6} className="text-center text-xs text-slate-500">
+                  <TableCell colSpan={5} className="text-center text-xs text-slate-500">
                     No dataset uploads logged yet.
                   </TableCell>
                 </TableRow>
@@ -526,11 +515,6 @@ export function DataManagementPage({
                     <TableCell className="font-medium text-slate-900">{u.filename}</TableCell>
                     <TableCell className="uppercase text-xs">{u.file_type}</TableCell>
                     <TableCell className="text-xs">{u.data_source}</TableCell>
-                    <TableCell>
-                      <Badge variant={u.is_demonstration ? "warning" : "info"}>
-                        {u.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"}
-                      </Badge>
-                    </TableCell>
                     <TableCell>{u.record_count}</TableCell>
                     <TableCell>
                       <Badge variant={u.validation_status === "valid" ? "default" : "warning"}>

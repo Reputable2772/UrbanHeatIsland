@@ -160,7 +160,7 @@ export function AIAnalystPage({ city, focusedWardId }: AIAnalystPageProps) {
                 ? `${aiStatus.provider ?? "LLM"} Ready (${aiStatus.model})`
                 : "LLM Provider Not Configured"}
             </Badge>
-            <Badge variant={city.is_demonstration ? "warning" : "info"}>
+            <Badge variant="secondary">
               {city.city_name}
             </Badge>
           </div>

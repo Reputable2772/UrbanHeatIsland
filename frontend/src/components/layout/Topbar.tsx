@@ -1,8 +1,5 @@
 import { useState } from "react";
-import { Bell, Calendar, Flame, MapPin, Menu, RotateCcw, UserCheck } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { Bell, Flame, MapPin, Menu, UserCheck } from "lucide-react";
 import { Select } from "@/components/ui/select";
 import type { CityOut, SystemNotification } from "@/types/api";
 
@@ -10,11 +7,6 @@ interface TopbarProps {
   cities: CityOut[];
   selectedCityId: number | null;
   onSelectCity: (cityId: number) => void;
-  startDate: string;
-  endDate: string;
-  onChangeStartDate: (val: string) => void;
-  onChangeEndDate: (val: string) => void;
-  onResetDates: () => void;
   notifications: SystemNotification[];
   onOpenMobileNav: () => void;
 }
@@ -23,18 +15,11 @@ export function Topbar({
   cities,
   selectedCityId,
   onSelectCity,
-  startDate,
-  endDate,
-  onChangeStartDate,
-  onChangeEndDate,
-  onResetDates,
   notifications,
   onOpenMobileNav,
 }: TopbarProps) {
   const [showNotifications, setShowNotifications] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
-
-  const activeCity = cities.find((c) => c.city_id === selectedCityId);
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
@@ -76,47 +61,11 @@ export function Topbar({
                 ))
               )}
             </Select>
-            {activeCity && (
-              <Badge variant={activeCity.is_demonstration ? "warning" : "info"}>
-                {activeCity.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"}
-              </Badge>
-            )}
           </div>
         </div>
 
-        {/* Right: Date Filters + Notifications + Profile */}
+        {/* Right: Notifications + Profile */}
         <div className="flex flex-wrap items-center gap-2.5">
-          <div className="flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50/70 px-2.5 py-1">
-            <Calendar className="h-3.5 w-3.5 text-slate-500" />
-            <Input
-              type="date"
-              aria-label="Start date"
-              value={startDate}
-              onChange={(e) => onChangeStartDate(e.target.value)}
-              className="h-7 w-[130px] border-0 bg-transparent px-1 text-xs shadow-none focus:ring-0"
-            />
-            <span className="text-xs text-slate-400">to</span>
-            <Input
-              type="date"
-              aria-label="End date"
-              value={endDate}
-              onChange={(e) => onChangeEndDate(e.target.value)}
-              className="h-7 w-[130px] border-0 bg-transparent px-1 text-xs shadow-none focus:ring-0"
-            />
-            {(startDate || endDate) && (
-              <Button
-                type="button"
-                variant="ghost"
-                size="sm"
-                onClick={onResetDates}
-                className="h-6 px-1.5 text-xs"
-                title="Clear date filter"
-              >
-                <RotateCcw className="h-3 w-3" />
-              </Button>
-            )}
-          </div>
-
           {/* Notifications */}
           <div className="relative">
             <button

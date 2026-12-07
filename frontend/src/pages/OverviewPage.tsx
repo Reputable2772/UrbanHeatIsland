@@ -27,7 +27,6 @@ import {
   YAxis,
 } from "recharts";
 
-import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import {
@@ -48,7 +47,6 @@ interface OverviewPageProps {
   onGoToSettings: () => void;
   onGoToDataManagement?: () => void;
   onInspectWardOnMap?: (wardId: number) => void;
-  onResetDates?: () => void;
 }
 
 const HOTSPOT_COLORS: Record<string, string> = {
@@ -65,7 +63,6 @@ export function OverviewPage({
   onGoToSettings,
   onGoToDataManagement,
   onInspectWardOnMap,
-  onResetDates,
 }: OverviewPageProps) {
   const [wardQuery, setWardQuery] = useState("");
 
@@ -110,7 +107,6 @@ export function OverviewPage({
   }
 
   if (!dashboard || !dashboard.has_data) {
-    const isFilteredOut = Boolean(dashboard && dashboard.city.observation_count > 0);
     return (
       <div className="space-y-6">
         <div>
@@ -128,27 +124,15 @@ export function OverviewPage({
               <Info className="mt-0.5 h-5 w-5 shrink-0 text-sky-700" />
               <div>
                 <h2 className="text-sm font-semibold text-slate-900">
-                  {isFilteredOut
-                    ? "No Observations Match the Selected Date Filter"
-                    : "No Environmental Datasets Loaded Yet"}
+                  No Environmental Datasets Loaded Yet
                 </h2>
                 <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-600">
-                  {isFilteredOut && dashboard
-                    ? `${dashboard.city.city_name} has ${dashboard.city.observation_count} stored observations (latest observation date: ${dashboard.city.latest_observation_date ?? "—"}), but none fall within ${dashboard.date_filter_start ?? "earliest"} to ${dashboard.date_filter_end ?? "latest"}. Clear the top-bar date filter to inspect all records.`
-                    : "Upload ward GeoJSON boundaries and CSV observations in Data Management, or reload the default real-world cities."}
+                  Upload ward GeoJSON boundaries and CSV observations in Data Management, or reload the default real-world cities.
                 </p>
               </div>
             </div>
             <div className="flex shrink-0 flex-wrap gap-2">
-              {isFilteredOut && onResetDates ? (
-                <button
-                  type="button"
-                  onClick={onResetDates}
-                  className="rounded-lg bg-emerald-600 px-3.5 py-2 text-xs font-medium text-white hover:bg-emerald-700"
-                >
-                  Reset Date Filter
-                </button>
-              ) : onGoToDataManagement ? (
+              {onGoToDataManagement ? (
                 <button
                   type="button"
                   onClick={onGoToDataManagement}
@@ -202,19 +186,14 @@ export function OverviewPage({
 
   return (
     <div className="space-y-6">
-      {/* Page Title & Provenance Banner */}
+      {/* Page Title */}
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <div className="flex flex-wrap items-center gap-2">
-            <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-              {city.city_name} – Overview
-            </h1>
-            <Badge variant={city.is_demonstration ? "warning" : "info"}>
-              {city.is_demonstration ? "Synthetic Demonstration Dataset" : "Uploaded Satellite/Field Data"}
-            </Badge>
-          </div>
+          <h1 className="text-2xl font-bold tracking-tight text-slate-900">
+            {city.city_name} – Overview
+          </h1>
           <p className="mt-1 text-sm text-slate-500">
-            {city.state}, {city.country} &middot; Sources: {dashboard.data_provenance.join(", ")}
+            {city.state}, {city.country}
           </p>
         </div>
         <div className="rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs text-slate-600 shadow-sm">

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { AlertCircle, CalendarRange, TrendingUp } from "lucide-react";
+import { CalendarRange, TrendingUp } from "lucide-react";
 import {
   Bar,
   BarChart,
@@ -14,7 +14,6 @@ import {
 } from "recharts";
 
 import { apiClient } from "@/api/client";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -32,30 +31,21 @@ import type { HistoricalAnalysisResponse, WardSummaryOut } from "@/types/api";
 
 interface HistoricalTrendsPageProps {
   cityId: number | null;
-  globalStartDate: string;
-  globalEndDate: string;
 }
 
 const LINE_PALETTE = ["#dc2626", "#0284c7", "#10b981", "#f59e0b", "#7c3aed"];
 
 export function HistoricalTrendsPage({
   cityId,
-  globalStartDate,
-  globalEndDate,
 }: HistoricalTrendsPageProps) {
   const [wards, setWards] = useState<WardSummaryOut[]>([]);
   const [selectedWardIds, setSelectedWardIds] = useState<number[]>([]);
-  const [startDate, setStartDate] = useState(globalStartDate);
-  const [endDate, setEndDate] = useState(globalEndDate);
+  const [startDate, setStartDate] = useState("");
+  const [endDate, setEndDate] = useState("");
   const [granularity, setGranularity] = useState<"monthly" | "yearly">("monthly");
 
   const [history, setHistory] = useState<HistoricalAnalysisResponse | null>(null);
   const [loading, setLoading] = useState(false);
-
-  useEffect(() => {
-    setStartDate(globalStartDate);
-    setEndDate(globalEndDate);
-  }, [globalStartDate, globalEndDate]);
 
   useEffect(() => {
     if (!cityId) return;
@@ -122,7 +112,7 @@ export function HistoricalTrendsPage({
             Historical Temperature &amp; Vegetation Trends
           </h1>
           <p className="mt-1 text-sm text-slate-500">
-            Compare monthly and yearly observations across wards. Missing periods are flagged explicitly and never fabricated.
+            Compare monthly and yearly observations across wards.
           </p>
         </div>
 
@@ -206,26 +196,6 @@ export function HistoricalTrendsPage({
           />
         </CardContent>
       </Card>
-
-      {/* Missing Observation Periods Warning */}
-      {history && history.missing_months.length > 0 && (
-        <Card className="border-amber-200 bg-amber-50/70">
-          <CardContent className="flex items-start gap-2.5 p-4 text-xs text-amber-900">
-            <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
-            <div>
-              <p className="font-semibold">Missing Observation Periods Detected</p>
-              <p className="mt-0.5">{history.missing_periods_note}</p>
-              <div className="mt-2 flex flex-wrap gap-1.5">
-                {history.missing_months.map((m) => (
-                  <Badge key={m} variant="warning">
-                    {m}
-                  </Badge>
-                ))}
-              </div>
-            </div>
-          </CardContent>
-        </Card>
-      )}
 
       {loading ? (
         <div className="h-80 animate-pulse rounded-xl bg-slate-200/70" />

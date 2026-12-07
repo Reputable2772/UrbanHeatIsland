@@ -21,7 +21,6 @@ import {
 
 import { apiClient } from "@/api/client";
 import { UrbanHeatMap, type MapLayerMode } from "@/components/map/UrbanHeatMap";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select } from "@/components/ui/select";
@@ -30,8 +29,6 @@ import type { HeatmapResponse, WardDetailResponse } from "@/types/api";
 
 interface HeatMapPageProps {
   cityId: number | null;
-  globalStartDate: string;
-  globalEndDate: string;
   initialWardId?: number | null;
   onCompareWard?: (wardId: number) => void;
   onAskAiAboutWard?: (wardId: number) => void;
@@ -47,8 +44,6 @@ const LAYER_OPTIONS: Array<{ id: MapLayerMode; label: string }> = [
 
 export function HeatMapPage({
   cityId,
-  globalStartDate,
-  globalEndDate,
   initialWardId,
   onCompareWard,
   onAskAiAboutWard,
@@ -90,8 +85,6 @@ export function HeatMapPage({
         year: !selectedDate && selectedYear ? selectedYear : undefined,
         wardId: filterWardId,
         hotspotOnly,
-        startDate: !selectedDate && !selectedYear ? globalStartDate || undefined : undefined,
-        endDate: !selectedDate && !selectedYear ? globalEndDate || undefined : undefined,
       })
       .then((res) => {
         if (!active) return;
@@ -107,7 +100,7 @@ export function HeatMapPage({
     return () => {
       active = false;
     };
-  }, [cityId, selectedDate, selectedYear, filterWardId, hotspotOnly, globalStartDate, globalEndDate]);
+  }, [cityId, selectedDate, selectedYear, filterWardId, hotspotOnly]);
 
   useEffect(() => {
     if (!selectedWardId) {
@@ -161,16 +154,9 @@ export function HeatMapPage({
     <div className="space-y-5">
       <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <div className="flex flex-wrap items-center gap-2">
-            <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-              Interactive Geographical Heat Map
-            </h1>
-            {heatmap?.city && (
-              <Badge variant={heatmap.city.is_demonstration ? "warning" : "info"}>
-                {heatmap.city.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"}
-              </Badge>
-            )}
-          </div>
+          <h1 className="text-2xl font-bold tracking-tight text-slate-900">
+            Interactive Geographical Heat Map
+          </h1>
           <p className="mt-1 text-sm text-slate-500">
             Click any ward polygon to inspect Land Surface Temperature, NDVI, vegetation, and historical trends.
           </p>
