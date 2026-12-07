@@ -181,3 +181,100 @@ def test_ai_tool_calling_loop_and_context_retention():
         assert len(hist.json()) == 2
     finally:
         app.dependency_overrides.clear()
+
+
+class _FakeGeminiHTTPClient:
+    """Simulates Gemini v1beta generateContent function calling + JSON synthesis."""
+
+    def __init__(self):
+        self.requests = []
+
+    def post(self, url, json):
+        self.requests.append((url, json))
+        contents = json.get("contents", [])
+        last = contents[-1]
+        last_parts = last.get("parts", [])
+        has_fn_response = any("functionResponse" in p for p in last_parts)
+
+        if not has_fn_response:
+            return SimpleNamespace(
+                status_code=200,
+                text="",
+                json=lambda: {
+                    "candidates": [
+                        {
+                            "content": {
+                                "role": "model",
+                                "parts": [{"functionCall": {"name": "identify_hotspots", "args": {}}}],
+                            }
+                        }
+                    ]
+                },
+            )
+
+        fn_resp = last_parts[0]["functionResponse"]["response"]["result"]
+        top_ward = fn_resp["hotspots"][0]["ward_name"]
+        return SimpleNamespace(
+            status_code=200,
+            text="",
+            json=lambda: {
+                "candidates": [
+                    {
+                        "content": {
+                            "role": "model",
+                            "parts": [{"text": f"Gemini analysis confirms {top_ward} is the top hotspot."}],
+                        }
+                    }
+                ]
+            },
+        )
+
+
+def test_gemini_tool_loop_and_ai_core_endpoints(monkeypatch):
+    client, SessionLocal = _make_test_db()
+    try:
+        seed_res = client.post("/api/datasets/seed-default?city_slug=pune")
+        city_id = seed_res.json()["city_id"]
+        wards = client.get(f"/api/cities/{city_id}/wards").json()
+        ward_id = wards[0]["ward_id"]
+
+        # 1. Verify Gemini function-calling driver + referenced_wards
+        monkeypatch.setenv("GEMINI_API_KEY", "test-gemini-key")
+        db = SessionLocal()
+        res = run_ai_chat(
+            db=db,
+            session_id="sess-gemini-1",
+            user_question="Which ward is hottest right now?",
+            city_id=city_id,
+            gemini_http_client=_FakeGeminiHTTPClient(),
+        )
+        assert res["provider"] == "Google Gemini"
+        assert "identify_hotspots" in res["tools_used"]
+        assert len(res["referenced_wards"]) >= 1
+        assert "Gemini analysis confirms" in res["ai_response"]
+        db.close()
+
+        # 2. Verify AI-core endpoints work reliably (even without external network / unkeyed)
+        monkeypatch.setenv("GEMINI_API_KEY", "")
+        brief = client.get(f"/api/ai/briefing/{city_id}")
+        assert brief.status_code == 200
+        assert brief.json()["has_data"] is True
+        assert len(brief.json()["key_findings"]) >= 1
+
+        rx = client.post(f"/api/ai/ward-prescription/{ward_id}")
+        assert rx.status_code == 200
+        assert len(rx.json()["interventions"]) >= 1
+
+        sim = client.post(
+            "/api/ai/simulate-canopy",
+            json={"city_id": city_id, "vegetation_increase_pct": 10.0, "include_ai_strategy": False},
+        )
+        assert sim.status_code == 200
+        assert len(sim.json()["scenarios"]) >= 1
+        assert sim.json()["scenarios"][0]["projected_lst"] <= sim.json()["scenarios"][0]["current_lst"]
+
+        trends = client.post("/api/ai/explain-trends", json={"city_id": city_id})
+        assert trends.status_code == 200
+        assert trends.json()["has_data"] is True
+    finally:
+        app.dependency_overrides.clear()

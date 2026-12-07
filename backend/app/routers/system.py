@@ -29,13 +29,12 @@ def get_system_status(db: Session = Depends(get_db)):
 
     credentials = [
         CredentialStatus(
-            service=settings.llm_provider_label,
-            configured=settings.openai_configured,
-            role="AI Environmental Analyst (function-calling & report narrative)",
-            notes=f"Model configured: {settings.openai_model}"
-            + (f" via {settings.openai_base_url}" if settings.openai_base_url else "")
-            if settings.openai_configured
-            else "Set OPENAI_API_KEY or OPENAI_BASE_URL (e.g. Ollama) in .env.",
+            service=settings.llm_provider_label if settings.llm_configured else "Google Gemini",
+            configured=settings.llm_configured,
+            role="Core UrbanHeat AI Engine (briefings, ward diagnosis, simulations, Q&A & PDF synthesis)",
+            notes=f"Model active: {settings.active_llm_model}"
+            if settings.llm_configured
+            else "Add GEMINI_API_KEY in .env to enable Google Gemini AI insights and interactive guidance.",
         ),
         CredentialStatus(
             service="NASA Earthdata (MODIS)",
@@ -83,13 +82,13 @@ def get_system_status(db: Session = Depends(get_db)):
                 "message": "Database initialized. Use Data Management to upload GeoJSON/CSV files or load the default real-world cities.",
             }
         )
-    if not settings.openai_configured:
+    if not settings.llm_configured:
         notifications.append(
             {
-                "id": "openai-missing",
+                "id": "llm-missing",
                 "severity": "warning",
-                "title": "LLM provider not configured",
-                "message": "Set OPENAI_API_KEY or OPENAI_BASE_URL (e.g. Ollama) in .env before using the AI Environmental Analyst.",
+                "title": "Gemini AI key not configured",
+                "message": "Add GEMINI_API_KEY in .env to enable Google Gemini synthesis, ward prescriptions, and Q&A.",
             }
         )
     if not settings.is_postgres:

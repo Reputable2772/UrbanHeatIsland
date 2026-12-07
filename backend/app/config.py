@@ -20,7 +20,11 @@ class Settings(BaseSettings):
     # Database
     database_url: str = f"sqlite:///{(ROOT_DIR / 'backend' / 'urbanheat.db').as_posix()}"
 
-    # OpenAI / OpenAI-compatible LLM (e.g., Ollama at http://localhost:11434/v1)
+    # Google Gemini API (Primary AI Engine)
+    gemini_api_key: str = ""
+    gemini_model: str = "gemini-2.5-flash"
+
+    # Optional OpenAI / OpenAI-compatible fallback (e.g., Ollama at http://localhost:11434/v1)
     openai_api_key: str = ""
     openai_base_url: str = ""
     openai_model: str = "gpt-4o-mini"
@@ -53,8 +57,22 @@ class Settings(BaseSettings):
         return self.database_url.startswith("postgresql")
 
     @property
+    def gemini_configured(self) -> bool:
+        return bool(self.gemini_api_key.strip())
+
+    @property
     def openai_configured(self) -> bool:
         return bool(self.openai_api_key.strip() or self.openai_base_url.strip())
+
+    @property
+    def llm_configured(self) -> bool:
+        return self.gemini_configured or self.openai_configured
+
+    @property
+    def active_llm_model(self) -> str:
+        if self.gemini_configured:
+            return self.gemini_model.strip() or "gemini-2.5-flash"
+        return self.openai_model
 
     @property
     def is_ollama(self) -> bool:
@@ -63,6 +81,8 @@ class Settings(BaseSettings):
 
     @property
     def llm_provider_label(self) -> str:
+        if self.gemini_configured:
+            return "Google Gemini"
         if self.is_ollama:
             return "Ollama (Local LLM)"
         if self.openai_base_url.strip():
@@ -91,5 +111,13 @@ class Settings(BaseSettings):
 
 
 @lru_cache
-def get_settings() -> Settings:
+def _load_settings(_env_mtime_ns: int) -> Settings:
     return Settings()
+
+
+def get_settings() -> Settings:
+    mtime_ns = ENV_FILE.stat().st_mtime_ns if ENV_FILE.exists() else 0
+    return _load_settings(mtime_ns)
+
+
+get_settings.cache_clear = _load_settings.cache_clear  # type: ignore[attr-defined]
