@@ -44,16 +44,17 @@ Edit `.env` to add credentials as needed:
 docker compose up -d
 ```
 
-### 3. Run the Backend API
-```powershell
-backend\.venv\Scripts\python.exe -m uvicorn app.main:app --app-dir backend --reload --port 8000
+### 3. Run with Nix Flake DevShell (Recommended on Linux / NixOS)
+```bash
+# Run the Backend API
+nix develop --command uvicorn app.main:app --app-dir backend --reload --port 8000
 ```
 * OpenAPI interactive docs: `http://127.0.0.1:8000/docs`
-* On first startup with an empty database, the backend automatically seeds **Veridia Metro (Synthetic Demo)** (12 diverse wards with GeoJSON boundaries and 14 observation dates across 2023–2025).
+* On first startup with an empty database, the backend automatically seeds real-world municipal boundaries (Data{Meet}) and cloud-masked USGS Landsat 8/9 Collection 2 Level-2 observations (`2023–2025`) from `real_world_data/` for **Bengaluru** (243 wards), **Mumbai** (24 wards), and **Pune** (15 wards).
 
 ### 4. Run the Frontend App
-```powershell
-npm.cmd --prefix frontend run dev
+```bash
+nix develop --command npm --prefix frontend run dev
 ```
 * Open `http://localhost:5173` (Vite proxies `/api` to `http://127.0.0.1:8000`).
 
@@ -69,14 +70,14 @@ npm.cmd --prefix frontend run dev
 | **Historical Trends** | `GET /api/wards/{ward_id}/history`, `GET /api/analytics/{city_id}/history` | Monthly/yearly LST & vegetation trajectories + explicit missing calendar period detection |
 | **AI Environmental Analyst** | `POST /api/ai/chat`, `POST /api/ai/analyze`, `GET /api/ai/history/{session_id}` | OpenAI tool-calling analyst with session memory across 8 whitelisted backend tools |
 | **Reports** | `POST /api/reports/generate`, `GET /api/reports`, `GET /api/reports/{id}/download` | 10-section PDF briefs with embedded map, charts, hotspot tables & tailored mitigation plans |
-| **Data Management** | `POST /api/datasets/preview`, `/upload`, `/upload-geojson`, `/seed-demo` | CSV preview & column mapping, topology/type/duplicate validation, provenance tracking |
+| **Data Management** | `POST /api/datasets/preview`, `/upload`, `/upload-geojson`, `/seed-default` | CSV preview & column mapping, topology/type/duplicate validation, provenance tracking |
 | **Settings** | `GET /api/settings/status` | Database backend status, LST thresholds, and credential readiness |
 
 ---
 
 ## Scientific & Data Integrity Notes
 
-1. **Demonstration vs. Measured Data**: Synthetic data (`Veridia Metro (Synthetic Demo)`) is strictly labelled `is_demonstration=true` across UI badges, API responses, AI answers, and PDF reports, and is never represented as real-world measured city telemetry.
+1. **Data Provenance**: Default cities (**Bengaluru**, **Mumbai**, **Pune**) are loaded from `real_world_data/` using Data{Meet} municipal boundaries and USGS Landsat 8/9 Collection 2 Level-2 (`ST_B10` & `SR_B4`/`SR_B5`) with `is_demonstration=false`; any optional demonstration uploads remain clearly tagged via `is_demonstration=true`.
 2. **Satellite Sensor Capabilities**: USGS Landsat 8/9 (`ST_B10`) and NASA MODIS provide thermal Land Surface Temperature (LST); Copernicus Sentinel-2 provides 10m optical bands (`B04`/`B08`) for NDVI and vegetation coverage **only** and does not measure thermal LST.
 3. **Surface Temperature vs. Human Heat Exposure**: Satellite LST measures ground/roof surface skin temperature rather than shaded pedestrian air temperature; hotspot flags prioritize cooling interventions and should not be interpreted alone as human heat-exposure risk.
 4. **Missing Historical Periods**: Historical gaps (e.g., cloud-obscured months) are explicitly detected and reported without interpolation or invented values.
@@ -86,11 +87,11 @@ npm.cmd --prefix frontend run dev
 ## Verification & Testing
 
 Run the full backend test suite (Phases 1–6):
-```powershell
-backend\.venv\Scripts\python.exe -m pytest backend\app\tests -v
+```bash
+nix develop --command pytest backend/app/tests -v
 ```
 
 Run the frontend TypeScript check and production build:
-```powershell
-npm.cmd --prefix frontend run build
+```bash
+nix develop --command npm --prefix frontend run build
 ```
