@@ -199,7 +199,30 @@ def _render_history_chart_png(monthly_series: list[dict[str, Any]]) -> Optional[
 
 
 def _make_table(rows: list[list[str]], col_widths: Optional[list[float]] = None) -> Table:
-    tbl = Table(rows, colWidths=col_widths, repeatRows=1)
+    styles = getSampleStyleSheet()
+    header_style = ParagraphStyle(
+        "UHTableHeader",
+        parent=styles["Normal"],
+        fontName="Helvetica-Bold",
+        fontSize=8,
+        leading=10,
+        textColor=colors.white,
+    )
+    cell_style = ParagraphStyle(
+        "UHTableCell",
+        parent=styles["Normal"],
+        fontName="Helvetica",
+        fontSize=8,
+        leading=10.5,
+        textColor=colors.HexColor("#1e293b"),
+        wordWrap="CJK",
+    )
+    wrapped_rows: list[list[Any]] = []
+    for row_idx, row in enumerate(rows):
+        st = header_style if row_idx == 0 else cell_style
+        wrapped_rows.append([Paragraph(str(cell), st) for cell in row])
+
+    tbl = Table(wrapped_rows, colWidths=col_widths, repeatRows=1)
     tbl.setStyle(
         TableStyle(
             [
@@ -323,16 +346,11 @@ def generate_pdf_report(
 
     # Cover Header
     story.append(Paragraph(escape(title), title_style))
-    provenance_tag = (
-        "SYNTHETIC DEMONSTRATION DATASET (NOT MEASURED REAL-WORLD TELEMETRY)"
-        if city.is_demonstration
-        else "UPLOADED / SATELLITE ENVIRONMENTAL DATASET"
-    )
     story.append(
         Paragraph(
             escape(
                 f"Generated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} | "
-                f"Scope: {report_type} | Provenance: {provenance_tag}"
+                f"{city.city_name}, {city.state}, {city.country}"
             ),
             note_style,
         )
@@ -483,16 +501,17 @@ def generate_pdf_report(
     story.append(Spacer(1, 8))
 
     # 6. Historical Trends
-    story.append(Paragraph("6. Historical Trends & Missing Periods", h2_style))
+    story.append(Paragraph("6. Historical Trends", h2_style))
     if history.get("has_data"):
-        story.append(Paragraph(escape(history.get("missing_periods_note", "")), body_style))
-        if history.get("missing_months"):
-            story.append(
-                Paragraph(
-                    escape(f"Missing calendar months (uninterpolated): {', '.join(history['missing_months'])}"),
-                    note_style,
-                )
+        story.append(
+            Paragraph(
+                escape(
+                    f"Observed across {history.get('total_observations', 0)} ward record(s) from "
+                    f"{history.get('earliest_observation_date', '—')} to {history.get('latest_observation_date', '—')}."
+                ),
+                body_style,
             )
+        )
         hist_buf = _render_history_chart_png(history.get("monthly_series", []))
         if hist_buf is not None:
             story.append(RLImage(hist_buf, width=6.4 * inch, height=3.0 * inch))
@@ -528,15 +547,18 @@ def generate_pdf_report(
             if para.strip():
                 story.append(Paragraph(escape(para.strip()), body_style))
     else:
-        story.append(
-            Paragraph(
-                escape(
-                    f"Note: OpenAI narrative generation was skipped ({ai_bundle.get('ai_narrative_status')}). "
-                    "Add OPENAI_API_KEY in .env to include LLM-synthesized narrative alongside the verified analytical findings below."
-                ),
-                note_style,
+        hs_sum = ai_bundle.get("hotspots_summary") or {}
+        if hs_sum.get("city_mean_lst") is not None:
+            top_names = ", ".join(hs_sum.get("top_hotspots") or []) or "None"
+            story.append(
+                Paragraph(
+                    escape(
+                        f"Analytical synthesis: City-wide mean surface temperature is {hs_sum['city_mean_lst']:.2f}°C "
+                        f"with {hs_sum.get('hotspot_count', 0)} hotspot ward(s) exceeding threshold (highest priority: {top_names})."
+                    ),
+                    body_style,
+                )
             )
-        )
         if ai_bundle.get("vegetation_correlation"):
             story.append(Paragraph(escape(ai_bundle["vegetation_correlation"]), body_style))
 
