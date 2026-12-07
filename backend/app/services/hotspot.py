@@ -141,6 +141,7 @@ def identify_hotspots(
                 "ward_code": ward.ward_code,
                 "ward_name": ward.ward_name,
                 "land_use_type": ward.land_use_type,
+                "population_density": ward.population_density,
                 "observation_date": rec.observation_date.isoformat(),
                 "average_lst": round(rec.average_lst, 2),
                 "maximum_lst": round(rec.maximum_lst, 2),

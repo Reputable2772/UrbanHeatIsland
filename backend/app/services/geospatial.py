@@ -566,7 +566,7 @@ def process_and_import_geojson(
                 "ward_name": norm_name,
                 "ward_code": str(props.get(ward_code_property)).strip() if props.get(ward_code_property) else None,
                 "land_use_type": str(props.get("land_use_type")).strip() if props.get("land_use_type") else None,
-                "population_density": float(props["population_density"]) if props.get("population_density") else None,
+                "population_density": float(props["population_density"]) if props.get("population_density") is not None else None,
                 "geom": geom,
                 "geometry": mapping(geom),
                 "centroid": geom.centroid,
