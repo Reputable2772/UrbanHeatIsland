@@ -91,20 +91,22 @@ def _render_ward_map_png(
             )
             ax.add_patch(patch)
 
-        c = geom.centroid
-        label = w.ward_code or w.ward_name[:10]
-        if avg_lst is not None:
-            label = f"{label}\n{avg_lst:.1f}°C"
-        ax.text(
-            c.x,
-            c.y,
-            label,
-            ha="center",
-            va="center",
-            fontsize=6.5,
-            fontweight="bold" if is_selected else "normal",
-            color="#0f172a",
-        )
+        show_labels = len(wards) <= 30 or (len(selected_ids) <= 12 and is_selected and len(selected_ids) < len(wards))
+        if show_labels:
+            c = geom.centroid
+            label = w.ward_code or w.ward_name[:10]
+            if avg_lst is not None:
+                label = f"{label}\n{avg_lst:.1f}°C"
+            ax.text(
+                c.x,
+                c.y,
+                label,
+                ha="center",
+                va="center",
+                fontsize=6.5,
+                fontweight="bold" if is_selected else "normal",
+                color="#0f172a",
+            )
 
     pad_x = max(0.005, (maxx - minx) * 0.08)
     pad_y = max(0.005, (maxy - miny) * 0.08)
@@ -359,8 +361,9 @@ def generate_pdf_report(
             body_style,
         )
     )
+    display_wards = target_wards[:25]
     ward_detail_rows = [["Ward Code", "Ward Name", "Land Use", "Area (km²)", "Pop. Density"]]
-    for w in target_wards:
+    for w in display_wards:
         ward_detail_rows.append(
             [
                 escape(w.ward_code or "—"),
@@ -371,6 +374,13 @@ def generate_pdf_report(
             ]
         )
     story.append(_make_table(ward_detail_rows, [0.8 * inch, 1.8 * inch, 2.0 * inch, 0.9 * inch, 1.0 * inch]))
+    if len(target_wards) > 25:
+        story.append(
+            Paragraph(
+                escape(f"Note: Showing first 25 of {len(target_wards)} wards in this summary table."),
+                note_style,
+            )
+        )
     story.append(Spacer(1, 8))
 
     # Embedded Map
@@ -392,8 +402,14 @@ def generate_pdf_report(
 
     # 3. Temperature Statistics
     story.append(Paragraph("3. Temperature Statistics (Land Surface Temperature)", h2_style))
+    sorted_stats = sorted(
+        selected_stats,
+        key=lambda ws: (ws.get("latest_average_lst") is not None, ws.get("latest_average_lst") or 0.0),
+        reverse=True,
+    )
+    display_stats = sorted_stats[:25]
     temp_rows = [["Ward", "Latest Date", "Mean LST", "Max LST", "Min LST", "Category"]]
-    for ws in selected_stats:
+    for ws in display_stats:
         if ws.get("observation_count", 0) == 0:
             temp_rows.append([escape(ws["ward_name"]), "—", "—", "—", "—", "No Data"])
         else:
@@ -408,6 +424,13 @@ def generate_pdf_report(
                 ]
             )
     story.append(_make_table(temp_rows, [1.8 * inch, 0.95 * inch, 0.85 * inch, 0.85 * inch, 0.85 * inch, 1.2 * inch]))
+    if len(sorted_stats) > 25:
+        story.append(
+            Paragraph(
+                escape(f"Note: Showing top 25 warmest wards of {len(sorted_stats)} evaluated wards."),
+                note_style,
+            )
+        )
     story.append(Spacer(1, 6))
 
     # 4. Vegetation Analysis
@@ -436,8 +459,9 @@ def generate_pdf_report(
     story.append(Paragraph("5. Heat Hotspot Identification & Prioritization", h2_style))
     story.append(Paragraph(escape(hotspots.get("scientific_caveat", "")), note_style))
     hs_list = [h for h in hotspots.get("all_wards_ranked", []) if h["ward_id"] in set(target_ids)]
+    display_hs = hs_list[:20]
     hs_rows = [["Rank", "Ward", "Mean LST", "Veg %", "Priority", "Flagged Reason"]]
-    for h in hs_list:
+    for h in display_hs:
         hs_rows.append(
             [
                 f"#{h['temperature_rank']}",
@@ -449,6 +473,13 @@ def generate_pdf_report(
             ]
         )
     story.append(_make_table(hs_rows, [0.45 * inch, 1.45 * inch, 0.75 * inch, 0.6 * inch, 0.65 * inch, 2.6 * inch]))
+    if len(hs_list) > 20:
+        story.append(
+            Paragraph(
+                escape(f"Note: Showing top 20 priority wards of {len(hs_list)} ranked wards."),
+                note_style,
+            )
+        )
     story.append(Spacer(1, 8))
 
     # 6. Historical Trends
