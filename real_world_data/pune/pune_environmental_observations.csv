@@ -1,0 +1,61 @@
+ward_code,ward_name,observation_date,average_lst,maximum_lst,minimum_lst,ndvi,vegetation_percentage,data_source,satellite_sensor,is_demonstration
+PNQ-001,Admin Ward 01 Aundh,2023-02-17,36.46,45.92,24.62,0.306,81.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-002,Admin Ward 02 Ghole Road,2023-02-17,36.05,47.99,27.44,0.31,83.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-003,Admin Ward 03 Kothrud Karveroad,2023-02-17,37.91,48.16,31.38,0.265,75.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-004,Admin Ward 04 Warje Karvenagar,2023-02-17,37.4,47.57,30.36,0.276,72.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-005,Admin Ward 05 Dhole Patil Rd,2023-02-17,36.11,44.31,27.31,0.299,75.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-006,Admin Ward 06 Yerawda - Sangamwadi,2023-02-17,39.22,50.49,26.71,0.26,65.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-007,Admin Ward 07 Nagar Road,2023-02-17,37.42,46.42,26.96,0.249,60.08,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-008,Admin Ward 08 KasbaVishrambaugwada,2023-02-17,36.25,41.5,32.05,0.207,43.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-009,Admin Ward 09 Tilak Road,2023-02-17,36.22,43.7,29.04,0.285,73.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-010,Admin Ward 10 Sahakarnagar,2023-02-17,36.19,42.98,31.88,0.299,81.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-011,Admin Ward 11 Bibwewadi,2023-02-17,37.26,45.69,32.32,0.25,63.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-012,Admin Ward 12 Bhavani Peth,2023-02-17,37.39,43.58,32.89,0.201,42.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-013,Admin Ward 13 Hadapsar,2023-02-17,39.01,54.83,31.09,0.243,57.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-014,Admin Ward 14 Dhankawadi,2023-02-17,36.94,45.22,27.56,0.23,52.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-015,Admin Ward 15 Kondhwa Wanavdi,2023-02-17,37.76,47.54,31.12,0.259,65.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230217_02_T1),false
+PNQ-001,Admin Ward 01 Aundh,2023-04-22,44.69,56.56,30.82,0.383,87.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-002,Admin Ward 02 Ghole Road,2023-04-22,43.69,54.03,33.9,0.406,90.11,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-003,Admin Ward 03 Kothrud Karveroad,2023-04-22,44.66,54.97,36.9,0.368,87.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-004,Admin Ward 04 Warje Karvenagar,2023-04-22,43.34,52.57,34.43,0.366,85.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-005,Admin Ward 05 Dhole Patil Rd,2023-04-22,45.0,56.41,33.26,0.359,82.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-006,Admin Ward 06 Yerawda - Sangamwadi,2023-04-22,49.49,61.41,32.44,0.286,67.99,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-007,Admin Ward 07 Nagar Road,2023-04-22,47.15,58.9,32.66,0.287,70.02,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-008,Admin Ward 08 KasbaVishrambaugwada,2023-04-22,44.89,49.46,38.71,0.278,62.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-009,Admin Ward 09 Tilak Road,2023-04-22,41.75,50.39,33.92,0.379,85.45,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-010,Admin Ward 10 Sahakarnagar,2023-04-22,42.32,48.02,35.58,0.397,91.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-011,Admin Ward 11 Bibwewadi,2023-04-22,43.37,52.23,36.09,0.323,78.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-012,Admin Ward 12 Bhavani Peth,2023-04-22,45.35,49.12,39.05,0.274,62.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-013,Admin Ward 13 Hadapsar,2023-04-22,46.6,56.3,37.39,0.274,66.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-014,Admin Ward 14 Dhankawadi,2023-04-22,43.3,49.9,32.29,0.284,69.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-015,Admin Ward 15 Kondhwa Wanavdi,2023-04-22,44.08,52.75,36.01,0.321,77.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20230422_02_T1),false
+PNQ-001,Admin Ward 01 Aundh,2024-02-20,37.57,48.65,25.76,0.315,81.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-002,Admin Ward 02 Ghole Road,2024-02-20,37.0,49.37,29.05,0.327,86.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-003,Admin Ward 03 Kothrud Karveroad,2024-02-20,38.65,48.19,32.27,0.274,80.27,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-004,Admin Ward 04 Warje Karvenagar,2024-02-20,38.21,48.31,30.96,0.291,78.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-005,Admin Ward 05 Dhole Patil Rd,2024-02-20,36.75,47.07,28.12,0.318,79.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-006,Admin Ward 06 Yerawda - Sangamwadi,2024-02-20,39.7,52.06,28.03,0.267,66.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-007,Admin Ward 07 Nagar Road,2024-02-20,37.62,48.05,28.64,0.265,64.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-008,Admin Ward 08 KasbaVishrambaugwada,2024-02-20,36.09,42.53,31.95,0.233,53.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-009,Admin Ward 09 Tilak Road,2024-02-20,36.78,45.37,29.71,0.298,78.11,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-010,Admin Ward 10 Sahakarnagar,2024-02-20,36.15,44.75,31.91,0.313,86.86,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-011,Admin Ward 11 Bibwewadi,2024-02-20,36.99,46.93,32.1,0.263,68.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-012,Admin Ward 12 Bhavani Peth,2024-02-20,36.68,42.16,32.32,0.219,48.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-013,Admin Ward 13 Hadapsar,2024-02-20,39.94,49.24,32.82,0.252,61.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-014,Admin Ward 14 Dhankawadi,2024-02-20,37.12,47.3,28.97,0.239,57.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-015,Admin Ward 15 Kondhwa Wanavdi,2024-02-20,38.09,47.98,31.43,0.265,68.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20240220_02_T1),false
+PNQ-001,Admin Ward 01 Aundh,2025-03-26,42.5,53.39,29.2,0.314,83.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-002,Admin Ward 02 Ghole Road,2025-03-26,41.62,52.17,31.89,0.343,89.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-003,Admin Ward 03 Kothrud Karveroad,2025-03-26,44.05,52.74,37.04,0.273,80.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-004,Admin Ward 04 Warje Karvenagar,2025-03-26,43.53,53.63,35.25,0.283,77.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-005,Admin Ward 05 Dhole Patil Rd,2025-03-26,41.65,51.05,31.73,0.315,79.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-006,Admin Ward 06 Yerawda - Sangamwadi,2025-03-26,45.15,53.31,31.48,0.263,67.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-007,Admin Ward 07 Nagar Road,2025-03-26,43.05,51.74,31.73,0.254,63.72,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-008,Admin Ward 08 KasbaVishrambaugwada,2025-03-26,42.25,48.5,37.19,0.253,58.66,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-009,Admin Ward 09 Tilak Road,2025-03-26,42.09,52.62,34.37,0.283,77.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-010,Admin Ward 10 Sahakarnagar,2025-03-26,41.43,49.69,35.56,0.33,89.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-011,Admin Ward 11 Bibwewadi,2025-03-26,42.74,52.02,35.9,0.271,70.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-012,Admin Ward 12 Bhavani Peth,2025-03-26,43.13,48.72,37.32,0.248,59.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-013,Admin Ward 13 Hadapsar,2025-03-26,44.8,54.17,36.16,0.241,59.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-014,Admin Ward 14 Dhankawadi,2025-03-26,42.53,51.72,32.57,0.236,56.86,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false
+PNQ-015,Admin Ward 15 Kondhwa Wanavdi,2025-03-26,43.5,53.06,35.97,0.262,67.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_147047_20250326_02_T1),false

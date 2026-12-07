@@ -1,0 +1,973 @@
+ward_code,ward_name,observation_date,average_lst,maximum_lst,minimum_lst,ndvi,vegetation_percentage,data_source,satellite_sensor,is_demonstration
+2003091,A Narayanapura,2023-01-11,29.53,33.63,24.19,0.256,54.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003109,AECS Layout,2023-01-11,28.91,32.98,24.2,0.303,67.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003187,Adugodi,2023-01-11,29.07,32.29,25.96,0.385,80.07,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003230,Agara,2023-01-11,28.27,31.83,23.65,0.258,68.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003180,Agaram,2023-01-11,28.18,35.43,23.87,0.573,94.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003147,Agrahara Dasarahalli,2023-01-11,29.56,32.34,27.93,0.252,60.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003009,Amrutahalli,2023-01-11,29.13,32.87,24.83,0.33,77.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003224,Anjanapura,2023-01-11,30.29,35.15,24.66,0.424,89.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003238,Arakere,2023-01-11,29.5,33.11,26.13,0.298,71.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003060,Aramane Nagara,2023-01-11,27.55,36.32,23.39,0.496,86.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003175,Ashoka Pillar,2023-01-11,28.48,32.88,26.1,0.365,73.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003161,Attiguppe,2023-01-11,29.23,31.53,27.59,0.292,68.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003004,Atturu Layout,2023-01-11,28.73,32.25,23.35,0.372,83.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003164,Avalahalli,2023-01-11,30.66,34.89,27.91,0.244,57.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003170,Azad Nagar,2023-01-11,30.26,33.05,27.39,0.265,54.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003192,BTM Layout,2023-01-11,28.83,31.68,25.36,0.274,61.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003082,Babusab Palya,2023-01-11,29.18,32.86,24.36,0.287,69.07,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003018,Bagalakunte,2023-01-11,29.26,34.84,25.03,0.338,78.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003100,Banasavadi,2023-01-11,28.66,32.96,25.63,0.314,74.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003203,Banashankari Temple ward,2023-01-11,29.83,31.68,27.36,0.29,55.92,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003034,Bande Mutt,2023-01-11,30.95,37.06,26.49,0.406,87.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003160,Bapuji Nagar,2023-01-11,30.68,32.32,29.04,0.183,31.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003210,Basavanagudi,2023-01-11,29.16,32.36,26.14,0.273,60.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003088,Basavanapura,2023-01-11,29.16,35.61,23.92,0.312,66.92,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003144,Basaveshwara Nagar,2023-01-11,28.85,30.44,27.54,0.286,70.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003227,Begur,2023-01-11,29.89,34.46,22.63,0.4,82.93,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003105,Belathur,2023-01-11,29.27,35.8,24.66,0.412,81.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003115,Bellanduru,2023-01-11,28.34,34.37,21.98,0.404,77.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003130,Bharathi Nagar,2023-01-11,29.84,32.17,26.67,0.261,44.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003237,Bilekhalli,2023-01-11,27.34,31.8,22.5,0.344,68.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003136,Binnipete,2023-01-11,30.16,33.24,25.97,0.221,46.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003235,Bommanahalli,2023-01-11,29.61,32.16,25.87,0.208,40.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003011,Byatarayanapura,2023-01-11,28.94,35.99,24.35,0.458,89.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003196,Byrasandra,2023-01-11,28.47,31.23,25.89,0.356,80.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003117,C V Raman Nagar,2023-01-11,28.68,37.91,24.76,0.423,82.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003166,Chalavadipalya,2023-01-11,30.86,33.02,28.99,0.262,57.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003165,Chamrajapet,2023-01-11,30.44,34.69,27.95,0.264,56.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003071,Chamundi Nagara,2023-01-11,28.97,31.2,27.32,0.207,38.5,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003037,Chanakya,2023-01-11,29.27,32.56,27.89,0.204,38.87,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003154,Chandra Layout,2023-01-11,29.58,32.53,25.86,0.375,76.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003036,Chatrapati Shivaji,2023-01-11,30.29,34.82,24.94,0.306,65.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003138,Chickpete,2023-01-11,29.94,32.42,28.47,0.145,13.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003022,Chokkasandra,2023-01-11,28.97,32.13,23.9,0.334,77.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003002,Chowdeswari Ward,2023-01-11,28.6,33.3,23.36,0.455,87.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003223,Chunchaghatta,2023-01-11,28.93,32.08,24.09,0.312,74.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003137,Cottonpete,2023-01-11,29.9,32.24,26.16,0.303,53.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003132,Dattatreya Temple,2023-01-11,29.4,31.2,27.58,0.252,55.72,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003139,Dayananda Nagar,2023-01-11,29.89,31.8,28.02,0.216,46.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003208,Deen Dayalu Ward,2023-01-11,29.57,31.94,26.67,0.258,55.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003019,Defence Colony,2023-01-11,29.5,32.72,26.52,0.293,66.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003077,Devara Jeevanahalli,2023-01-11,31.28,32.93,27.82,0.238,41.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003236,Devarachikkanahalli,2023-01-11,30.19,33.61,27.92,0.254,58.5,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003169,Devaraj Urs Nagar,2023-01-11,30.96,33.52,29.32,0.211,39.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003089,Devasandra,2023-01-11,29.47,33.84,25.61,0.395,74.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003172,Dharmaraya Swamy Temple Ward,2023-01-11,30.81,33.48,28.54,0.22,40.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003028,Dodda Bidarakallu,2023-01-11,30.16,39.05,25.2,0.373,87.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003013,Dodda Bommasandra,2023-01-11,28.19,35.59,22.8,0.464,83.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003108,Dodda Nekkundi,2023-01-11,29.28,37.13,23.08,0.375,75.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003031,Doddagollarahatti,2023-01-11,30.69,35.19,24.07,0.375,87.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003116,Doddakanahalli,2023-01-11,28.36,33.1,22.97,0.397,79.72,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003178,Domlur,2023-01-11,28.48,30.75,25.64,0.397,86.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003146,Dr. Raj Kumar Ward,2023-01-11,30.24,32.56,27.25,0.284,64.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003185,Ejipura,2023-01-11,29.45,30.95,27.92,0.208,42.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003162,Gali Anjenaya Temple ward,2023-01-11,30.97,34.55,27.48,0.291,67.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003133,Gandhinagar,2023-01-11,29.98,35.0,27.05,0.289,64.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003202,Ganesh Mandir ward,2023-01-11,29.08,31.97,27.14,0.304,74.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003072,Ganga Nagar,2023-01-11,28.72,30.49,26.06,0.244,58.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003107,Garudachar Playa,2023-01-11,29.66,32.96,25.57,0.296,65.27,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003063,Gayithri Nagar,2023-01-11,29.41,31.34,27.86,0.218,43.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003214,Girinagar,2023-01-11,29.02,31.42,27.73,0.295,73.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003225,Gottigere,2023-01-11,29.92,34.67,23.68,0.389,81.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003148,Govindaraja Nagar,2023-01-11,29.05,31.7,27.17,0.274,68.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003194,Gurappanapalya,2023-01-11,29.02,30.45,27.79,0.176,26.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003093,HAL Airport,2023-01-11,31.0,37.58,25.21,0.432,84.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003099,HRBR Layout,2023-01-11,28.57,30.62,26.81,0.286,73.72,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003232,HSR - Singasandra,2023-01-11,30.4,36.05,25.59,0.271,62.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003111,Hagadur,2023-01-11,29.11,33.2,24.62,0.42,85.72,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003159,Hampi Nagar,2023-01-11,29.53,32.29,27.88,0.3,72.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003211,Hanumanth Nagar,2023-01-11,28.58,30.62,23.42,0.333,77.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003070,Hebbala,2023-01-11,28.85,32.02,27.07,0.309,69.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003026,Hegganahalli,2023-01-11,30.86,35.14,27.84,0.255,65.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003035,Hemmigepura,2023-01-11,30.16,36.1,23.95,0.486,93.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003094,Hennur,2023-01-11,28.96,32.16,26.31,0.33,76.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003030,Herohalli,2023-01-11,29.57,33.08,23.61,0.334,67.99,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003177,Hombegowda Nagara,2023-01-11,29.8,32.47,26.82,0.267,54.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003234,Hongasandra,2023-01-11,30.6,32.94,28.76,0.18,29.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003081,Horamavu,2023-01-11,28.78,34.69,22.27,0.419,87.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003158,Hosahalli,2023-01-11,29.74,31.57,28.52,0.239,52.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003209,Hosakerehalli,2023-01-11,29.57,31.69,27.05,0.255,61.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003120,Hoysala Nagar,2023-01-11,28.36,30.59,25.86,0.368,78.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003106,Hudi,2023-01-11,29.35,35.81,23.49,0.353,75.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003239,Hulimavu,2023-01-11,29.1,33.36,23.33,0.412,83.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003229,Ibluru,2023-01-11,28.55,38.49,24.65,0.439,81.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003198,J P Nagar,2023-01-11,28.73,33.18,25.04,0.292,69.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003038,J P Park,2023-01-11,28.72,32.52,24.49,0.327,70.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003167,Jagajivanaram Nagar,2023-01-11,30.11,32.52,27.44,0.336,71.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003054,Jai Maruthinagara,2023-01-11,29.04,30.72,27.3,0.238,52.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003191,Jakkasandra,2023-01-11,28.95,33.62,26.42,0.357,70.01,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003008,Jakkuru,2023-01-11,29.14,35.23,23.27,0.371,82.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003123,Jalakanteshwara Nagara,2023-01-11,29.21,32.5,26.78,0.277,57.61,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003242,Jaraganahalli,2023-01-11,29.51,31.93,27.1,0.226,52.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003073,Jayachamarajendra  Nagar,2023-01-11,28.3,32.49,25.43,0.421,77.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003127,Jayamahal,2023-01-11,29.17,33.19,26.08,0.38,73.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003124,Jeevanbhima Nagar,2023-01-11,28.69,31.91,25.65,0.444,83.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003048,Jnana Bharathi,2023-01-11,29.36,37.58,25.65,0.467,89.14,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003179,Jogupalya,2023-01-11,28.96,31.19,27.06,0.27,58.66,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003086,K R Puram,2023-01-11,28.88,36.99,23.98,0.433,80.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003098,Kacharkanahalli,2023-01-11,29.48,32.51,27.51,0.277,69.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003064,Kadu Malleshwara,2023-01-11,28.62,33.17,26.48,0.33,78.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003104,Kadugodi,2023-01-11,29.4,36.74,23.6,0.435,86.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003096,Kadugondanahalli,2023-01-11,30.0,33.66,27.81,0.261,59.66,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003226,Kalena Agrahara,2023-01-11,29.56,35.1,23.81,0.436,88.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003083,Kalkere,2023-01-11,29.22,33.65,24.61,0.34,76.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003145,Kamakshipalya,2023-01-11,29.36,32.37,27.19,0.28,66.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003207,Kamakya Nagar,2023-01-11,29.7,31.66,27.75,0.228,46.61,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003016,Kammagondanahalli,2023-01-11,29.18,34.7,23.92,0.399,86.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003101,Kammanahalli,2023-01-11,29.24,31.38,27.99,0.214,45.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003039,Kanneshwara Rama,2023-01-11,28.13,36.25,24.8,0.485,84.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003215,Katriguppe,2023-01-11,29.05,31.36,27.05,0.237,55.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003074,Kaval Bairasandra,2023-01-11,28.88,33.53,25.92,0.421,82.66,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003149,Kaveripura,2023-01-11,31.29,35.86,26.84,0.293,59.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003010,Kempapura,2023-01-11,27.86,33.25,23.07,0.374,76.01,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003156,Kempapura Agrahara,2023-01-11,30.18,32.64,28.65,0.186,26.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003001,Kempegowda Ward,2023-01-11,29.07,36.84,22.87,0.343,76.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003033,Kengeri,2023-01-11,30.2,36.1,26.4,0.353,83.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003012,Kodigehalli,2023-01-11,28.91,30.87,26.35,0.312,74.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003006,Kogilu,2023-01-11,29.24,35.03,23.56,0.415,86.14,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003221,Konanakunte,2023-01-11,30.03,36.76,24.65,0.387,83.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003125,Konena Agrahara,2023-01-11,29.32,31.85,27.87,0.238,48.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003186,Koramangala,2023-01-11,28.56,32.67,26.08,0.373,81.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003243,Kudlu,2023-01-11,29.63,33.89,23.81,0.372,84.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003204,Kumaraswamy Layout,2023-01-11,29.29,32.55,27.3,0.288,64.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003075,Kushal Nagar,2023-01-11,29.89,31.77,28.03,0.236,50.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003015,Kuvempunagar,2023-01-11,27.47,34.54,23.4,0.534,92.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003188,Lakkasandra,2023-01-11,28.87,37.87,25.64,0.405,68.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003042,Lakshmi Devi Nagar,2023-01-11,30.35,33.62,28.07,0.259,64.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003118,Lal Bahadur Nagar,2023-01-11,28.5,38.08,24.3,0.462,84.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003102,Lingarajapura,2023-01-11,29.3,31.74,27.31,0.297,72.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003190,Madivala,2023-01-11,29.08,30.86,26.13,0.264,47.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003090,Mahadevapura,2023-01-11,29.14,32.89,24.13,0.337,65.86,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003052,Mahalakshimpuram,2023-01-11,28.18,30.04,26.31,0.306,72.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003020,Mallasandra,2023-01-11,29.37,32.22,25.98,0.31,65.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003061,Malleswaram,2023-01-11,28.83,37.44,25.42,0.381,77.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003231,Mangammanapalya,2023-01-11,30.22,33.48,25.84,0.208,40.25,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003069,Manorayanapalya,2023-01-11,28.75,30.03,27.42,0.212,47.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003050,Marappana Palya,2023-01-11,30.17,34.52,27.53,0.289,66.51,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003114,Marathahalli,2023-01-11,29.84,34.18,26.42,0.243,49.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003150,Marenahalli,2023-01-11,29.06,31.25,27.35,0.238,58.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003151,Maruthi Mandir ward,2023-01-11,29.25,31.22,27.3,0.258,61.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003103,Maruthi Seva Nagar,2023-01-11,29.26,33.68,25.03,0.395,74.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003059,Mattikere,2023-01-11,28.69,31.15,27.3,0.246,59.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003087,Medahalli,2023-01-11,29.47,34.2,25.18,0.309,69.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003152,Mudalapalya,2023-01-11,29.16,31.5,27.92,0.213,47.66,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003076,Muneshwara Nagar,2023-01-11,30.78,33.05,27.84,0.206,37.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003113,Munnekollala,2023-01-11,29.44,37.93,24.4,0.39,79.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003193,N S Palya,2023-01-11,29.03,35.87,26.43,0.274,60.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003228,Naganathapura,2023-01-11,29.97,34.18,24.02,0.351,78.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003051,Nagapura,2023-01-11,28.42,30.52,24.81,0.295,70.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003153,Nagarabhavi,2023-01-11,28.74,31.89,25.68,0.353,75.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003095,Nagavara,2023-01-11,30.66,32.82,28.29,0.223,43.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003047,Nalvadi Krishnaraja Wadior Park,2023-01-11,29.59,33.59,27.33,0.312,77.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003053,Nandini Layout,2023-01-11,28.91,31.65,26.36,0.342,74.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003155,Nayandahalli,2023-01-11,30.67,34.18,27.38,0.296,65.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003183,Neelasandra,2023-01-11,29.32,33.47,26.19,0.398,76.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003023,Nelagadderanahalli,2023-01-11,31.13,35.81,25.44,0.343,76.08,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003119,New Bayappanahalli,2023-01-11,28.47,36.13,24.34,0.495,90.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003122,New Thippasandra,2023-01-11,28.87,40.48,24.57,0.374,73.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003135,Okalipuram,2023-01-11,30.09,34.93,26.24,0.311,61.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003121,Old Thippasandra,2023-01-11,28.37,31.73,25.68,0.376,82.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003168,Padarayanapura,2023-01-11,30.57,32.76,27.5,0.277,43.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003206,Padmanabha Nagar,2023-01-11,29.29,32.73,27.23,0.282,65.22,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003041,Peenya,2023-01-11,30.87,35.03,26.78,0.343,75.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003140,Prakash Nagar,2023-01-11,29.37,32.68,26.99,0.29,58.99,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003080,Pulikeshinagar,2023-01-11,28.98,32.33,25.97,0.364,76.25,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003055,Puneet Rajkumar,2023-01-11,28.69,30.17,27.26,0.229,56.18,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003241,Puttenahalli - Sarakki Lake,2023-01-11,28.27,30.87,22.93,0.172,44.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003222,RBI layout,2023-01-11,28.5,31.87,24.02,0.308,71.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003066,Radhakrishna Temple Ward,2023-01-11,28.05,30.54,25.46,0.353,81.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003024,Rajagopal Nagar,2023-01-11,30.85,35.15,26.72,0.29,68.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003141,Rajaji Nagar,2023-01-11,29.22,30.82,27.74,0.283,61.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003065,Rajamahal Guttahalli,2023-01-11,28.56,30.49,26.35,0.308,66.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003049,Rajarajeshwari Nagar,2023-01-11,29.48,35.79,25.08,0.4,88.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003025,Rajeshwari Nagar,2023-01-11,30.63,34.61,27.96,0.243,54.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003084,Ramamurthy Nagara,2023-01-11,29.49,34.45,27.23,0.254,53.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003126,Ramaswamy Palya,2023-01-11,29.04,30.99,26.63,0.307,68.61,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003043,Ranadheera Kanteerava,2023-01-11,29.95,31.82,28.11,0.222,53.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003233,Rupenaagrahara,2023-01-11,30.16,33.88,25.24,0.263,55.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003078,S K Garden,2023-01-11,29.94,34.18,26.68,0.402,66.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003079,Sagayarapuram,2023-01-11,29.53,32.64,27.07,0.3,62.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003129,Sampangiram Nagar,2023-01-11,28.67,34.09,24.94,0.43,77.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003067,Sanjaya Nagar,2023-01-11,28.39,32.34,25.26,0.43,88.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003199,Sarakki,2023-01-11,28.73,30.61,26.35,0.297,69.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003197,Shakambari Nagar,2023-01-11,28.27,31.52,25.91,0.359,79.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003057,Shakthi Ganapathi Nagar,2023-01-11,28.83,30.78,27.25,0.242,55.11,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003056,Shankar Matt,2023-01-11,28.38,30.77,26.9,0.24,57.92,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003181,Shantala Nagar,2023-01-11,29.01,36.11,24.37,0.362,77.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003182,Shanthi Nagar,2023-01-11,29.83,36.8,26.53,0.313,62.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003017,Shettihalli,2023-01-11,28.79,34.29,24.29,0.445,89.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003143,Shivanagara,2023-01-11,29.18,31.5,27.83,0.252,58.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003046,Sir M. Vishweshwaraiah,2023-01-11,29.73,33.19,26.51,0.346,75.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003176,Someshwara Nagar,2023-01-11,28.95,32.67,25.35,0.389,74.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003003,Someshwara Ward,2023-01-11,27.85,32.29,23.95,0.427,86.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003213,Srinagar,2023-01-11,29.22,30.76,28.25,0.236,55.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003212,Srinivasa Nagar,2023-01-11,29.22,30.16,28.17,0.231,48.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003142,Sriramamandir,2023-01-11,29.91,35.51,28.12,0.285,72.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003134,Subhash Nagar,2023-01-11,30.94,34.82,27.67,0.32,69.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003062,Subramanya Nagar,2023-01-11,28.43,34.35,24.02,0.246,51.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003218,Subramanyapura,2023-01-11,29.61,37.61,24.39,0.429,89.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003189,Suddagunte Palya,2023-01-11,29.36,32.1,26.67,0.299,56.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003171,Sudham Nagara,2023-01-11,30.83,33.23,27.68,0.231,44.14,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003027,Sunkadakatte,2023-01-11,30.32,35.32,28.2,0.23,54.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003173,Sunkenahalli,2023-01-11,28.98,31.26,26.27,0.29,65.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003021,T Dasarahalli,2023-01-11,29.34,31.81,27.02,0.245,52.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003007,Thanisandra,2023-01-11,30.01,32.74,26.02,0.347,77.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003195,Tilak Nagar,2023-01-11,29.46,31.63,27.5,0.255,55.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003032,Ullal,2023-01-11,30.17,34.88,24.86,0.379,89.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003131,Ulsoor,2023-01-11,27.71,35.33,23.27,0.276,61.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003201,Umamaheshwara Ward,2023-01-11,28.83,32.05,26.78,0.293,73.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003217,Uttarahalli,2023-01-11,29.98,33.17,24.93,0.235,51.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003184,Vannarapete,2023-01-11,29.55,32.96,27.16,0.326,71.93,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003112,Varthuru,2023-01-11,29.27,35.52,23.46,0.471,89.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003128,Vasanth Nagar,2023-01-11,28.59,34.74,25.3,0.413,84.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003219,Vasanthpura,2023-01-11,29.81,34.07,23.3,0.338,78.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003044,Veera Sindhura Lakshamana,2023-01-11,30.22,32.92,28.02,0.268,62.72,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003163,Veerabhadranagar,2023-01-11,30.75,36.63,28.04,0.325,72.14,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003040,Veeramadakari,2023-01-11,28.66,34.73,24.4,0.489,86.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003097,Venkateshpura,2023-01-11,30.38,32.47,28.55,0.218,39.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003029,Vidyamanyanagar,2023-01-11,30.03,35.08,24.52,0.315,75.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003216,Vidyapeeta ward,2023-01-11,29.45,31.81,27.38,0.271,63.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003014,Vidyaranyapura,2023-01-11,27.84,31.39,23.66,0.334,82.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003157,Vijayanagar,2023-01-11,29.84,31.87,28.22,0.218,40.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003045,Vijayanagara Krishnadevaraya,2023-01-11,29.97,34.98,26.32,0.369,76.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003085,Vijinapura,2023-01-11,29.92,34.68,26.99,0.277,58.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003092,Vijnana Nagar,2023-01-11,28.81,34.11,23.73,0.379,68.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003205,Vikram Nagar,2023-01-11,29.4,32.71,27.28,0.314,74.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003240,Vinayakanagar,2023-01-11,28.34,33.15,24.4,0.349,66.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003174,Vishveshwara Puram,2023-01-11,28.58,32.1,23.59,0.37,70.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003068,Vishwanath Nagenahalli,2023-01-11,29.32,32.66,27.34,0.247,56.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003058,Vrisabhavathi Nagar,2023-01-11,30.42,35.13,28.04,0.199,37.27,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003110,Whitefield,2023-01-11,29.11,33.51,24.01,0.4,82.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003200,Yediyur,2023-01-11,28.67,32.44,23.92,0.275,59.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003220,Yelachenahalli,2023-01-11,29.99,32.74,26.47,0.229,45.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003005,Yelahanka Satellite Town,2023-01-11,28.21,33.55,23.19,0.407,86.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230111_02_T1),false
+2003091,A Narayanapura,2023-04-17,42.94,47.14,32.74,0.225,50.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003109,AECS Layout,2023-04-17,41.16,46.11,33.3,0.271,65.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003187,Adugodi,2023-04-17,39.34,43.25,35.24,0.365,85.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003230,Agara,2023-04-17,39.88,44.67,30.29,0.28,75.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003180,Agaram,2023-04-17,39.72,51.24,32.2,0.457,92.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003147,Agrahara Dasarahalli,2023-04-17,40.18,42.86,38.07,0.257,68.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003009,Amrutahalli,2023-04-17,43.03,47.33,38.02,0.273,78.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003224,Anjanapura,2023-04-17,41.81,48.56,32.34,0.339,89.51,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003238,Arakere,2023-04-17,40.61,44.36,35.91,0.269,72.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003060,Aramane Nagara,2023-04-17,38.02,48.47,29.77,0.453,90.45,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003175,Ashoka Pillar,2023-04-17,38.85,43.14,34.5,0.346,80.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003161,Attiguppe,2023-04-17,38.9,42.32,35.59,0.292,79.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003004,Atturu Layout,2023-04-17,41.6,47.48,31.1,0.316,87.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003164,Avalahalli,2023-04-17,40.87,45.59,38.08,0.243,60.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003170,Azad Nagar,2023-04-17,40.37,42.84,35.51,0.258,55.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003192,BTM Layout,2023-04-17,39.69,43.11,33.62,0.271,66.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003082,Babusab Palya,2023-04-17,42.81,46.53,34.52,0.256,68.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003018,Bagalakunte,2023-04-17,39.97,45.58,34.96,0.317,88.01,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003100,Banasavadi,2023-04-17,41.45,46.45,37.51,0.288,76.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003203,Banashankari Temple ward,2023-04-17,40.58,43.07,36.52,0.274,61.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003034,Bande Mutt,2023-04-17,41.9,48.57,35.65,0.361,90.99,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003160,Bapuji Nagar,2023-04-17,40.97,42.87,38.98,0.193,31.86,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003210,Basavanagudi,2023-04-17,40.06,43.26,34.71,0.282,66.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003088,Basavanapura,2023-04-17,42.54,50.17,29.7,0.277,64.72,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003144,Basaveshwara Nagar,2023-04-17,38.9,40.96,36.69,0.291,83.11,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003227,Begur,2023-04-17,41.48,46.66,29.36,0.293,77.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003105,Belathur,2023-04-17,42.76,50.3,32.49,0.345,81.22,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003115,Bellanduru,2023-04-17,39.93,50.12,30.64,0.381,80.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003130,Bharathi Nagar,2023-04-17,42.0,44.52,37.09,0.26,47.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003237,Bilekhalli,2023-04-17,37.48,43.7,28.96,0.339,72.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003136,Binnipete,2023-04-17,40.73,43.32,37.21,0.215,46.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003235,Bommanahalli,2023-04-17,41.68,44.07,35.14,0.2,39.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003011,Byatarayanapura,2023-04-17,41.49,51.27,34.07,0.384,90.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003196,Byrasandra,2023-04-17,38.8,43.17,34.31,0.353,86.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003117,C V Raman Nagar,2023-04-17,40.95,49.54,33.9,0.378,82.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003166,Chalavadipalya,2023-04-17,41.83,44.68,38.68,0.268,63.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003165,Chamrajapet,2023-04-17,41.28,46.6,35.98,0.273,63.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003071,Chamundi Nagara,2023-04-17,42.14,44.16,38.32,0.211,39.15,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003037,Chanakya,2023-04-17,40.92,42.66,39.91,0.216,47.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003154,Chandra Layout,2023-04-17,39.65,42.55,33.77,0.331,83.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003036,Chatrapati Shivaji,2023-04-17,40.29,44.89,35.66,0.301,74.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003138,Chickpete,2023-04-17,41.01,43.38,37.87,0.163,14.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003022,Chokkasandra,2023-04-17,39.93,43.61,31.6,0.323,85.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003002,Chowdeswari Ward,2023-04-17,40.93,48.91,30.65,0.395,89.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003223,Chunchaghatta,2023-04-17,39.55,44.39,31.68,0.29,78.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003137,Cottonpete,2023-04-17,40.7,45.45,36.11,0.262,52.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003132,Dattatreya Temple,2023-04-17,40.24,41.81,36.28,0.265,64.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003139,Dayananda Nagar,2023-04-17,40.22,41.82,37.96,0.222,51.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003208,Deen Dayalu Ward,2023-04-17,39.85,42.44,36.51,0.246,57.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003019,Defence Colony,2023-04-17,40.45,43.9,36.08,0.283,74.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003077,Devara Jeevanahalli,2023-04-17,44.04,45.38,39.76,0.225,45.15,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003236,Devarachikkanahalli,2023-04-17,42.06,45.41,39.56,0.224,54.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003169,Devaraj Urs Nagar,2023-04-17,41.03,43.42,39.21,0.207,38.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003089,Devasandra,2023-04-17,42.05,47.08,36.65,0.346,72.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003172,Dharmaraya Swamy Temple Ward,2023-04-17,41.99,45.48,36.93,0.233,43.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003028,Dodda Bidarakallu,2023-04-17,41.57,48.63,33.6,0.324,89.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003013,Dodda Bommasandra,2023-04-17,39.3,48.29,29.85,0.419,86.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003108,Dodda Nekkundi,2023-04-17,42.14,51.18,34.0,0.317,73.25,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003031,Doddagollarahatti,2023-04-17,42.75,48.64,31.69,0.313,88.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003116,Doddakanahalli,2023-04-17,40.84,47.56,30.61,0.318,78.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003178,Domlur,2023-04-17,39.85,43.37,35.47,0.372,90.02,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003146,Dr. Raj Kumar Ward,2023-04-17,40.38,42.62,37.57,0.275,70.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003185,Ejipura,2023-04-17,40.82,42.54,38.5,0.21,47.18,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003162,Gali Anjenaya Temple ward,2023-04-17,41.5,44.93,38.23,0.272,70.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003133,Gandhinagar,2023-04-17,41.13,46.49,37.31,0.286,66.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003202,Ganesh Mandir ward,2023-04-17,38.93,42.5,36.07,0.313,83.99,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003072,Ganga Nagar,2023-04-17,40.91,43.23,36.69,0.251,69.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003107,Garudachar Playa,2023-04-17,42.49,47.11,36.31,0.272,63.87,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003063,Gayithri Nagar,2023-04-17,39.23,41.09,36.8,0.229,56.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003214,Girinagar,2023-04-17,38.84,41.22,36.48,0.293,80.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003225,Gottigere,2023-04-17,40.33,47.42,34.05,0.33,85.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003148,Govindaraja Nagar,2023-04-17,39.77,42.77,36.87,0.271,73.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003194,Gurappanapalya,2023-04-17,41.19,43.04,39.38,0.186,28.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003093,HAL Airport,2023-04-17,42.56,51.42,36.18,0.396,84.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003099,HRBR Layout,2023-04-17,41.05,43.96,38.71,0.278,77.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003232,HSR - Singasandra,2023-04-17,42.11,48.83,33.98,0.246,59.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003111,Hagadur,2023-04-17,40.98,45.99,32.11,0.383,85.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003159,Hampi Nagar,2023-04-17,39.19,43.32,36.46,0.298,80.14,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003211,Hanumanth Nagar,2023-04-17,39.42,41.64,31.36,0.302,77.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003070,Hebbala,2023-04-17,41.72,45.69,38.49,0.287,75.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003026,Hegganahalli,2023-04-17,42.48,46.09,38.57,0.235,67.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003035,Hemmigepura,2023-04-17,41.13,48.88,29.89,0.411,94.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003094,Hennur,2023-04-17,42.55,48.43,36.86,0.276,75.07,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003030,Herohalli,2023-04-17,41.6,48.15,31.54,0.283,66.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003177,Hombegowda Nagara,2023-04-17,40.17,43.75,36.8,0.271,63.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003234,Hongasandra,2023-04-17,42.22,43.87,39.83,0.178,23.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003081,Horamavu,2023-04-17,43.01,50.96,30.24,0.322,84.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003158,Hosahalli,2023-04-17,39.67,41.88,37.83,0.241,60.02,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003209,Hosakerehalli,2023-04-17,40.24,42.7,37.02,0.241,63.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003120,Hoysala Nagar,2023-04-17,40.04,42.8,36.61,0.355,85.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003106,Hudi,2023-04-17,42.57,49.94,31.27,0.297,72.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003239,Hulimavu,2023-04-17,40.52,47.52,31.49,0.314,83.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003229,Ibluru,2023-04-17,40.36,50.58,33.81,0.37,80.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003198,J P Nagar,2023-04-17,39.56,44.27,36.93,0.298,78.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003038,J P Park,2023-04-17,39.74,43.58,32.71,0.289,76.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003167,Jagajivanaram Nagar,2023-04-17,39.83,45.46,36.3,0.312,74.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003054,Jai Maruthinagara,2023-04-17,39.17,41.01,36.62,0.255,64.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003191,Jakkasandra,2023-04-17,39.79,45.69,35.76,0.331,73.27,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003008,Jakkuru,2023-04-17,42.63,49.91,30.88,0.295,78.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003123,Jalakanteshwara Nagara,2023-04-17,42.66,46.87,39.22,0.221,47.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003242,Jaraganahalli,2023-04-17,40.21,42.16,35.47,0.224,54.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003073,Jayachamarajendra  Nagar,2023-04-17,40.05,44.16,35.43,0.385,80.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003127,Jayamahal,2023-04-17,40.78,45.64,35.87,0.366,76.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003124,Jeevanbhima Nagar,2023-04-17,39.82,45.78,34.97,0.416,86.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003048,Jnana Bharathi,2023-04-17,39.4,46.56,33.74,0.404,92.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003179,Jogupalya,2023-04-17,40.68,43.27,37.07,0.279,67.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003086,K R Puram,2023-04-17,41.4,50.77,33.76,0.396,81.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003098,Kacharkanahalli,2023-04-17,42.39,46.6,39.54,0.261,73.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003064,Kadu Malleshwara,2023-04-17,38.58,41.49,35.81,0.322,87.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003104,Kadugodi,2023-04-17,41.25,48.57,30.5,0.408,86.51,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003096,Kadugondanahalli,2023-04-17,43.61,47.49,40.17,0.232,56.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003226,Kalena Agrahara,2023-04-17,40.66,48.43,31.39,0.341,88.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003083,Kalkere,2023-04-17,43.78,50.9,35.43,0.264,71.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003145,Kamakshipalya,2023-04-17,39.84,43.07,36.92,0.276,72.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003207,Kamakya Nagar,2023-04-17,40.18,41.89,37.47,0.225,49.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003016,Kammagondanahalli,2023-04-17,41.54,48.3,34.15,0.335,95.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003101,Kammanahalli,2023-04-17,42.45,45.05,40.25,0.211,45.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003039,Kanneshwara Rama,2023-04-17,38.98,47.34,34.38,0.455,89.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003215,Katriguppe,2023-04-17,39.47,41.85,37.4,0.237,59.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003074,Kaval Bairasandra,2023-04-17,41.43,44.89,36.9,0.373,83.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003149,Kaveripura,2023-04-17,42.53,46.19,38.35,0.246,61.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003010,Kempapura,2023-04-17,39.58,46.81,30.21,0.341,78.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003156,Kempapura Agrahara,2023-04-17,40.91,43.06,38.95,0.187,26.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003001,Kempegowda Ward,2023-04-17,41.77,50.17,29.94,0.32,76.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003033,Kengeri,2023-04-17,40.95,45.51,34.09,0.347,90.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003012,Kodigehalli,2023-04-17,40.76,43.81,37.77,0.296,83.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003006,Kogilu,2023-04-17,43.66,50.55,31.78,0.316,82.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003221,Konanakunte,2023-04-17,40.96,48.57,32.04,0.325,85.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003125,Konena Agrahara,2023-04-17,41.52,43.8,39.43,0.239,52.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003186,Koramangala,2023-04-17,39.2,43.7,36.07,0.354,86.86,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003243,Kudlu,2023-04-17,42.38,47.52,31.3,0.293,81.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003204,Kumaraswamy Layout,2023-04-17,39.54,43.25,36.6,0.278,68.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003075,Kushal Nagar,2023-04-17,42.78,45.01,40.42,0.224,50.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003015,Kuvempunagar,2023-04-17,38.23,46.96,32.44,0.479,96.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003188,Lakkasandra,2023-04-17,39.91,47.9,34.83,0.359,71.96,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003042,Lakshmi Devi Nagar,2023-04-17,40.77,43.23,38.15,0.247,72.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003118,Lal Bahadur Nagar,2023-04-17,41.25,49.37,35.67,0.379,84.25,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003102,Lingarajapura,2023-04-17,41.48,45.1,38.83,0.286,77.45,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003190,Madivala,2023-04-17,40.08,42.39,36.26,0.254,51.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003090,Mahadevapura,2023-04-17,41.61,46.88,31.4,0.286,64.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003052,Mahalakshimpuram,2023-04-17,39.15,41.16,36.27,0.308,84.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003020,Mallasandra,2023-04-17,40.29,44.4,35.14,0.296,75.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003061,Malleswaram,2023-04-17,38.93,46.42,34.75,0.37,86.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003231,Mangammanapalya,2023-04-17,42.32,45.34,35.25,0.194,35.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003069,Manorayanapalya,2023-04-17,42.67,43.87,41.06,0.208,47.92,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003050,Marappana Palya,2023-04-17,40.68,45.65,36.57,0.287,73.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003114,Marathahalli,2023-04-17,42.52,46.32,37.51,0.219,46.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003150,Marenahalli,2023-04-17,40.0,42.2,37.3,0.244,66.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003151,Maruthi Mandir ward,2023-04-17,39.7,41.35,37.27,0.264,71.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003103,Maruthi Seva Nagar,2023-04-17,42.05,47.3,35.96,0.331,75.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003059,Mattikere,2023-04-17,40.36,42.74,37.35,0.254,71.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003087,Medahalli,2023-04-17,42.94,47.81,34.33,0.27,68.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003152,Mudalapalya,2023-04-17,40.3,42.44,38.53,0.214,52.86,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003076,Muneshwara Nagar,2023-04-17,43.51,45.52,41.43,0.204,36.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003113,Munnekollala,2023-04-17,42.37,49.06,33.3,0.317,77.07,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003193,N S Palya,2023-04-17,39.95,46.74,34.6,0.268,66.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003228,Naganathapura,2023-04-17,42.73,47.6,31.29,0.274,71.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003051,Nagapura,2023-04-17,38.8,41.84,35.47,0.304,83.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003153,Nagarabhavi,2023-04-17,38.96,42.83,34.08,0.321,82.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003095,Nagavara,2023-04-17,43.9,46.46,41.22,0.199,38.11,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003047,Nalvadi Krishnaraja Wadior Park,2023-04-17,41.14,45.19,38.5,0.287,85.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003053,Nandini Layout,2023-04-17,38.88,41.82,35.38,0.342,87.02,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003155,Nayandahalli,2023-04-17,40.39,44.1,32.76,0.273,69.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003183,Neelasandra,2023-04-17,39.97,45.58,35.39,0.372,81.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003023,Nelagadderanahalli,2023-04-17,42.03,46.99,33.54,0.316,80.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003119,New Bayappanahalli,2023-04-17,40.83,48.92,33.74,0.431,92.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003122,New Thippasandra,2023-04-17,41.19,54.65,33.31,0.349,77.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003135,Okalipuram,2023-04-17,39.89,43.96,36.67,0.292,70.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003121,Old Thippasandra,2023-04-17,39.35,43.31,34.53,0.358,87.87,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003168,Padarayanapura,2023-04-17,40.4,42.23,36.39,0.26,44.99,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003206,Padmanabha Nagar,2023-04-17,39.88,43.02,36.45,0.272,72.07,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003041,Peenya,2023-04-17,40.7,44.57,35.26,0.328,83.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003140,Prakash Nagar,2023-04-17,38.71,41.93,34.01,0.301,73.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003080,Pulikeshinagar,2023-04-17,40.73,44.71,35.62,0.36,81.45,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003055,Puneet Rajkumar,2023-04-17,39.33,40.74,37.01,0.236,64.61,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003241,Puttenahalli - Sarakki Lake,2023-04-17,38.69,42.16,29.45,0.182,44.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003222,RBI layout,2023-04-17,38.54,42.67,32.57,0.295,75.72,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003066,Radhakrishna Temple Ward,2023-04-17,39.27,43.82,35.98,0.349,90.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003024,Rajagopal Nagar,2023-04-17,41.31,44.52,36.79,0.288,77.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003141,Rajaji Nagar,2023-04-17,38.91,40.94,36.65,0.288,73.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003065,Rajamahal Guttahalli,2023-04-17,39.47,41.87,35.33,0.314,74.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003049,Rajarajeshwari Nagar,2023-04-17,40.53,46.58,35.53,0.344,91.22,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003025,Rajeshwari Nagar,2023-04-17,41.91,46.39,38.34,0.239,60.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003084,Ramamurthy Nagara,2023-04-17,42.95,47.38,39.29,0.227,50.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003126,Ramaswamy Palya,2023-04-17,41.03,43.91,38.0,0.298,74.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003043,Ranadheera Kanteerava,2023-04-17,40.82,42.64,38.68,0.225,59.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003233,Rupenaagrahara,2023-04-17,41.62,46.35,33.63,0.232,55.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003078,S K Garden,2023-04-17,42.39,47.4,36.45,0.327,68.22,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003079,Sagayarapuram,2023-04-17,41.36,44.94,36.8,0.3,65.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003129,Sampangiram Nagar,2023-04-17,38.65,44.16,32.26,0.428,82.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003067,Sanjaya Nagar,2023-04-17,40.61,46.77,36.77,0.375,92.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003199,Sarakki,2023-04-17,39.22,42.0,36.27,0.29,73.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003197,Shakambari Nagar,2023-04-17,38.31,42.42,34.2,0.348,85.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003057,Shakthi Ganapathi Nagar,2023-04-17,39.53,41.75,37.54,0.237,59.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003056,Shankar Matt,2023-04-17,39.21,41.42,37.03,0.244,67.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003181,Shantala Nagar,2023-04-17,39.45,46.19,33.56,0.362,86.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003182,Shanthi Nagar,2023-04-17,40.77,46.32,36.31,0.305,69.28,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003017,Shettihalli,2023-04-17,38.93,44.37,32.94,0.41,95.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003143,Shivanagara,2023-04-17,38.95,40.75,36.61,0.27,75.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003046,Sir M. Vishweshwaraiah,2023-04-17,40.89,45.64,36.49,0.298,81.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003176,Someshwara Nagar,2023-04-17,39.32,43.08,33.9,0.356,77.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003003,Someshwara Ward,2023-04-17,40.7,48.23,32.65,0.379,88.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003213,Srinagar,2023-04-17,39.66,41.54,37.54,0.234,58.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003212,Srinivasa Nagar,2023-04-17,40.14,41.85,38.35,0.226,54.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003142,Sriramamandir,2023-04-17,38.99,44.1,36.0,0.286,84.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003134,Subhash Nagar,2023-04-17,40.9,44.9,37.1,0.293,70.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003062,Subramanya Nagar,2023-04-17,39.22,45.81,36.29,0.261,66.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003218,Subramanyapura,2023-04-17,40.76,47.46,32.8,0.37,93.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003189,Suddagunte Palya,2023-04-17,40.25,43.48,35.55,0.277,57.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003171,Sudham Nagara,2023-04-17,42.11,44.34,37.04,0.237,46.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003027,Sunkadakatte,2023-04-17,42.39,46.66,40.32,0.213,50.08,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003173,Sunkenahalli,2023-04-17,39.85,41.92,35.65,0.291,72.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003021,T Dasarahalli,2023-04-17,40.49,42.59,37.79,0.246,59.14,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003007,Thanisandra,2023-04-17,44.4,50.49,39.56,0.277,75.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003195,Tilak Nagar,2023-04-17,40.93,43.4,38.15,0.25,58.01,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003032,Ullal,2023-04-17,41.61,46.37,32.65,0.335,93.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003131,Ulsoor,2023-04-17,37.98,45.48,30.03,0.269,68.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003201,Umamaheshwara Ward,2023-04-17,39.3,42.5,36.28,0.296,83.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003217,Uttarahalli,2023-04-17,41.1,44.34,34.56,0.234,56.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003184,Vannarapete,2023-04-17,40.69,44.24,36.96,0.32,79.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003112,Varthuru,2023-04-17,42.11,51.43,31.24,0.39,88.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003128,Vasanth Nagar,2023-04-17,39.35,47.28,34.5,0.399,90.14,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003219,Vasanthpura,2023-04-17,40.69,52.65,31.28,0.304,82.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003044,Veera Sindhura Lakshamana,2023-04-17,41.45,44.52,37.45,0.242,66.92,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003163,Veerabhadranagar,2023-04-17,41.8,46.48,37.03,0.268,74.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003040,Veeramadakari,2023-04-17,38.62,45.91,33.25,0.441,91.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003097,Venkateshpura,2023-04-17,43.25,45.38,41.16,0.207,40.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003029,Vidyamanyanagar,2023-04-17,42.51,46.49,33.08,0.267,74.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003216,Vidyapeeta ward,2023-04-17,40.04,42.12,37.56,0.269,68.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003014,Vidyaranyapura,2023-04-17,39.16,43.59,33.35,0.341,92.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003157,Vijayanagar,2023-04-17,39.8,42.24,38.02,0.227,46.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003045,Vijayanagara Krishnadevaraya,2023-04-17,40.3,47.01,35.55,0.323,81.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003085,Vijinapura,2023-04-17,43.66,48.32,38.09,0.249,55.08,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003092,Vijnana Nagar,2023-04-17,40.9,46.53,31.6,0.327,68.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003205,Vikram Nagar,2023-04-17,39.2,44.59,35.85,0.312,80.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003240,Vinayakanagar,2023-04-17,39.0,44.16,32.73,0.318,71.51,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003174,Vishveshwara Puram,2023-04-17,38.58,44.12,30.43,0.361,76.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003068,Vishwanath Nagenahalli,2023-04-17,43.03,45.85,40.6,0.227,57.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003058,Vrisabhavathi Nagar,2023-04-17,41.11,43.78,37.94,0.198,35.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003110,Whitefield,2023-04-17,40.86,46.88,31.64,0.366,83.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003200,Yediyur,2023-04-17,39.39,43.51,31.78,0.286,67.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003220,Yelachenahalli,2023-04-17,40.49,43.23,35.57,0.224,49.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003005,Yelahanka Satellite Town,2023-04-17,40.56,48.82,31.29,0.371,89.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-9 (LC09_L2SP_144051_20230417_02_T1),false
+2003091,A Narayanapura,2024-02-07,34.63,39.21,27.53,0.201,41.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003109,AECS Layout,2024-02-07,33.89,38.48,27.01,0.243,52.51,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003187,Adugodi,2024-02-07,34.29,38.58,31.58,0.307,68.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003230,Agara,2024-02-07,33.2,36.84,26.4,0.241,57.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003180,Agaram,2024-02-07,34.49,43.22,25.41,0.427,92.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003147,Agrahara Dasarahalli,2024-02-07,34.75,36.89,33.35,0.217,48.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003009,Amrutahalli,2024-02-07,35.14,40.33,29.32,0.253,63.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003224,Anjanapura,2024-02-07,37.42,44.03,28.1,0.299,79.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003238,Arakere,2024-02-07,34.79,38.44,30.93,0.234,55.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003060,Aramane Nagara,2024-02-07,33.36,45.41,25.95,0.411,82.15,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003175,Ashoka Pillar,2024-02-07,33.76,38.56,31.32,0.298,66.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003161,Attiguppe,2024-02-07,34.51,37.66,32.67,0.249,56.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003004,Atturu Layout,2024-02-07,35.19,40.9,26.26,0.266,64.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003164,Avalahalli,2024-02-07,35.79,39.52,32.98,0.204,44.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003170,Azad Nagar,2024-02-07,35.38,37.56,32.87,0.209,37.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003192,BTM Layout,2024-02-07,33.61,36.11,29.52,0.232,49.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003082,Babusab Palya,2024-02-07,34.57,38.22,28.66,0.222,49.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003018,Bagalakunte,2024-02-07,35.41,40.22,33.13,0.266,64.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003100,Banasavadi,2024-02-07,33.85,37.37,31.65,0.253,60.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003203,Banashankari Temple ward,2024-02-07,34.95,38.07,32.81,0.236,45.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003034,Bande Mutt,2024-02-07,37.56,45.19,31.15,0.303,77.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003160,Bapuji Nagar,2024-02-07,35.82,37.82,34.25,0.159,17.51,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003210,Basavanagudi,2024-02-07,34.05,36.93,31.7,0.233,47.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003088,Basavanapura,2024-02-07,34.79,41.52,26.95,0.248,50.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003144,Basaveshwara Nagar,2024-02-07,34.12,35.74,32.7,0.243,56.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003227,Begur,2024-02-07,35.74,40.48,25.76,0.274,66.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003105,Belathur,2024-02-07,35.82,42.64,29.59,0.301,69.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003115,Bellanduru,2024-02-07,33.43,39.51,24.96,0.322,66.18,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003130,Bharathi Nagar,2024-02-07,34.97,36.92,32.51,0.221,38.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003237,Bilekhalli,2024-02-07,32.02,37.04,25.02,0.203,53.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003136,Binnipete,2024-02-07,35.3,37.72,31.1,0.18,28.86,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003235,Bommanahalli,2024-02-07,34.75,37.4,30.06,0.176,27.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003011,Byatarayanapura,2024-02-07,35.47,44.52,30.45,0.356,83.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003196,Byrasandra,2024-02-07,33.41,36.87,31.02,0.298,69.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003117,C V Raman Nagar,2024-02-07,33.87,42.38,29.94,0.346,73.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003166,Chalavadipalya,2024-02-07,36.18,41.17,33.92,0.209,41.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003165,Chamrajapet,2024-02-07,35.51,39.31,32.8,0.217,45.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003071,Chamundi Nagara,2024-02-07,34.07,36.0,32.59,0.172,23.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003037,Chanakya,2024-02-07,34.54,37.71,33.27,0.166,24.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003154,Chandra Layout,2024-02-07,35.42,38.66,32.77,0.303,68.75,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003036,Chatrapati Shivaji,2024-02-07,35.89,41.04,30.28,0.242,53.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003138,Chickpete,2024-02-07,34.94,37.88,33.42,0.123,8.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003022,Chokkasandra,2024-02-07,34.8,38.51,28.02,0.268,66.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003002,Chowdeswari Ward,2024-02-07,35.43,42.5,26.52,0.339,79.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003223,Chunchaghatta,2024-02-07,34.35,38.44,28.15,0.246,60.96,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003137,Cottonpete,2024-02-07,35.82,44.69,31.58,0.212,38.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003132,Dattatreya Temple,2024-02-07,34.43,36.31,32.69,0.212,43.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003139,Dayananda Nagar,2024-02-07,34.77,36.83,33.05,0.185,33.66,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003208,Deen Dayalu Ward,2024-02-07,34.5,37.5,31.81,0.209,40.72,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003019,Defence Colony,2024-02-07,35.25,38.97,31.62,0.235,52.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003077,Devara Jeevanahalli,2024-02-07,36.31,37.77,33.74,0.203,32.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003236,Devarachikkanahalli,2024-02-07,35.3,38.83,33.18,0.202,41.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003169,Devaraj Urs Nagar,2024-02-07,35.98,37.83,34.59,0.173,24.61,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003089,Devasandra,2024-02-07,35.48,38.89,30.56,0.281,60.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003172,Dharmaraya Swamy Temple Ward,2024-02-07,35.84,38.32,33.28,0.187,29.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003028,Dodda Bidarakallu,2024-02-07,36.98,43.53,32.32,0.272,71.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003013,Dodda Bommasandra,2024-02-07,33.79,41.17,25.62,0.359,73.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003108,Dodda Nekkundi,2024-02-07,34.58,42.66,26.57,0.31,67.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003031,Doddagollarahatti,2024-02-07,37.15,42.08,27.95,0.275,75.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003116,Doddakanahalli,2024-02-07,33.89,39.75,26.21,0.307,70.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003178,Domlur,2024-02-07,33.7,35.65,31.53,0.331,78.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003146,Dr. Raj Kumar Ward,2024-02-07,35.66,38.33,32.77,0.238,53.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003185,Ejipura,2024-02-07,34.36,36.28,32.79,0.174,23.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003162,Gali Anjenaya Temple ward,2024-02-07,36.42,40.48,32.27,0.232,54.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003133,Gandhinagar,2024-02-07,35.06,39.81,32.19,0.241,51.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003202,Ganesh Mandir ward,2024-02-07,33.98,37.28,31.8,0.252,61.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003072,Ganga Nagar,2024-02-07,34.01,35.68,31.58,0.201,40.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003107,Garudachar Playa,2024-02-07,35.2,38.38,31.13,0.232,49.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003063,Gayithri Nagar,2024-02-07,34.37,37.06,32.95,0.183,29.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003214,Girinagar,2024-02-07,34.06,36.16,32.83,0.253,62.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003225,Gottigere,2024-02-07,35.89,43.51,26.43,0.285,65.08,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003148,Govindaraja Nagar,2024-02-07,34.26,37.24,32.62,0.236,56.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003194,Gurappanapalya,2024-02-07,33.81,35.33,32.71,0.147,15.61,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003093,HAL Airport,2024-02-07,36.72,42.33,31.82,0.329,76.92,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003099,HRBR Layout,2024-02-07,33.6,35.91,32.31,0.243,60.18,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003232,HSR - Singasandra,2024-02-07,35.44,40.3,29.39,0.215,44.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003111,Hagadur,2024-02-07,35.07,41.81,28.5,0.332,71.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003159,Hampi Nagar,2024-02-07,34.77,38.06,33.26,0.246,59.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003211,Hanumanth Nagar,2024-02-07,33.5,35.75,26.56,0.293,65.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003070,Hebbala,2024-02-07,34.34,38.02,32.43,0.255,56.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003026,Hegganahalli,2024-02-07,36.43,40.08,33.72,0.203,43.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003035,Hemmigepura,2024-02-07,37.29,43.76,26.85,0.347,86.66,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003094,Hennur,2024-02-07,34.65,38.97,31.87,0.247,57.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003030,Herohalli,2024-02-07,35.9,43.67,26.47,0.257,53.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003177,Hombegowda Nagara,2024-02-07,34.91,37.67,32.39,0.215,41.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003234,Hongasandra,2024-02-07,35.49,37.8,34.16,0.154,18.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003081,Horamavu,2024-02-07,34.89,41.62,25.26,0.317,76.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003158,Hosahalli,2024-02-07,34.84,36.76,33.58,0.199,38.51,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003209,Hosakerehalli,2024-02-07,34.68,38.47,32.42,0.206,43.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003120,Hoysala Nagar,2024-02-07,33.85,35.76,31.24,0.308,72.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003106,Hudi,2024-02-07,35.49,41.6,26.93,0.261,60.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003239,Hulimavu,2024-02-07,34.96,42.16,27.02,0.299,68.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003229,Ibluru,2024-02-07,34.06,43.71,28.85,0.331,71.92,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003198,J P Nagar,2024-02-07,33.56,37.56,30.85,0.254,59.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003038,J P Park,2024-02-07,34.72,38.63,30.54,0.252,53.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003167,Jagajivanaram Nagar,2024-02-07,35.44,43.07,32.06,0.272,57.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003054,Jai Maruthinagara,2024-02-07,34.25,36.39,32.61,0.21,43.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003191,Jakkasandra,2024-02-07,34.14,38.7,31.75,0.289,61.93,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003008,Jakkuru,2024-02-07,35.23,42.11,25.96,0.281,73.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003123,Jalakanteshwara Nagara,2024-02-07,34.56,37.83,27.59,0.224,42.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003242,Jaraganahalli,2024-02-07,34.52,37.2,30.99,0.188,34.99,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003073,Jayachamarajendra  Nagar,2024-02-07,33.91,37.85,31.53,0.348,70.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003127,Jayamahal,2024-02-07,34.57,37.91,31.23,0.314,64.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003124,Jeevanbhima Nagar,2024-02-07,33.6,39.44,29.81,0.384,77.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003048,Jnana Bharathi,2024-02-07,35.92,42.28,32.57,0.349,82.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003179,Jogupalya,2024-02-07,33.94,36.38,31.11,0.236,51.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003086,K R Puram,2024-02-07,34.79,41.25,29.84,0.334,66.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003098,Kacharkanahalli,2024-02-07,34.64,37.88,32.5,0.229,55.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003064,Kadu Malleshwara,2024-02-07,33.52,37.2,30.76,0.278,69.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003104,Kadugodi,2024-02-07,35.61,41.72,28.88,0.355,75.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003096,Kadugondanahalli,2024-02-07,35.25,38.09,32.76,0.204,41.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003226,Kalena Agrahara,2024-02-07,35.95,43.67,27.63,0.306,75.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003083,Kalkere,2024-02-07,35.35,41.22,28.69,0.242,56.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003145,Kamakshipalya,2024-02-07,34.61,37.6,32.28,0.236,52.75,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003207,Kamakya Nagar,2024-02-07,34.68,36.87,33.09,0.192,32.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003016,Kammagondanahalli,2024-02-07,36.45,41.9,32.07,0.266,64.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003101,Kammanahalli,2024-02-07,34.1,36.83,32.84,0.183,28.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003039,Kanneshwara Rama,2024-02-07,34.22,42.15,31.08,0.4,78.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003215,Katriguppe,2024-02-07,34.08,36.33,32.41,0.205,42.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003074,Kaval Bairasandra,2024-02-07,34.64,38.25,32.46,0.331,73.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003149,Kaveripura,2024-02-07,37.53,43.66,32.68,0.196,40.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003010,Kempapura,2024-02-07,33.46,39.27,25.62,0.301,68.86,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003156,Kempapura Agrahara,2024-02-07,35.3,37.51,33.96,0.146,14.11,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003001,Kempegowda Ward,2024-02-07,34.97,42.95,25.38,0.292,70.07,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003033,Kengeri,2024-02-07,36.1,41.4,28.79,0.289,73.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003012,Kodigehalli,2024-02-07,34.69,38.54,32.29,0.254,62.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003006,Kogilu,2024-02-07,35.68,42.97,26.09,0.309,75.14,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003221,Konanakunte,2024-02-07,36.21,43.19,28.91,0.287,72.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003125,Konena Agrahara,2024-02-07,34.27,36.81,32.81,0.2,34.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003186,Koramangala,2024-02-07,33.64,37.41,31.26,0.302,73.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003243,Kudlu,2024-02-07,35.68,41.73,26.55,0.268,68.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003204,Kumaraswamy Layout,2024-02-07,34.3,37.53,32.48,0.237,51.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003075,Kushal Nagar,2024-02-07,35.0,37.39,32.96,0.196,35.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003015,Kuvempunagar,2024-02-07,34.1,40.44,28.02,0.429,86.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003188,Lakkasandra,2024-02-07,34.76,42.85,31.14,0.328,63.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003042,Lakshmi Devi Nagar,2024-02-07,35.75,39.18,33.36,0.212,47.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003118,Lal Bahadur Nagar,2024-02-07,34.54,39.94,30.58,0.357,76.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003102,Lingarajapura,2024-02-07,34.29,37.16,32.44,0.242,61.25,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003190,Madivala,2024-02-07,34.14,36.03,32.61,0.219,40.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003090,Mahadevapura,2024-02-07,34.7,39.74,26.88,0.253,51.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003052,Mahalakshimpuram,2024-02-07,33.72,36.78,31.86,0.263,62.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003020,Mallasandra,2024-02-07,35.48,39.22,32.92,0.246,52.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003061,Malleswaram,2024-02-07,34.28,41.47,30.85,0.336,72.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003231,Mangammanapalya,2024-02-07,34.92,38.02,29.62,0.165,21.5,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003069,Manorayanapalya,2024-02-07,33.94,35.88,32.7,0.178,29.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003050,Marappana Palya,2024-02-07,35.74,40.04,32.55,0.242,55.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003114,Marathahalli,2024-02-07,35.09,39.25,31.28,0.199,39.08,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003150,Marenahalli,2024-02-07,34.31,36.42,32.81,0.206,42.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003151,Maruthi Mandir ward,2024-02-07,34.5,36.39,32.55,0.226,50.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003103,Maruthi Seva Nagar,2024-02-07,34.73,38.69,31.2,0.302,64.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003059,Mattikere,2024-02-07,34.08,36.1,32.61,0.21,45.15,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003087,Medahalli,2024-02-07,35.24,40.42,28.74,0.227,50.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003152,Mudalapalya,2024-02-07,34.29,37.84,32.99,0.188,35.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003076,Muneshwara Nagar,2024-02-07,35.75,37.51,34.0,0.176,24.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003113,Munnekollala,2024-02-07,36.02,43.85,28.41,0.27,62.99,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003193,N S Palya,2024-02-07,33.76,39.96,29.83,0.232,47.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003228,Naganathapura,2024-02-07,35.65,41.18,26.74,0.25,59.08,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003051,Nagapura,2024-02-07,33.73,36.24,29.35,0.258,62.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003153,Nagarabhavi,2024-02-07,34.4,39.06,32.46,0.29,67.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003095,Nagavara,2024-02-07,35.94,38.0,33.66,0.166,23.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003047,Nalvadi Krishnaraja Wadior Park,2024-02-07,35.55,39.64,32.85,0.245,64.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003053,Nandini Layout,2024-02-07,34.44,36.84,32.21,0.297,66.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003155,Nayandahalli,2024-02-07,36.05,39.47,29.21,0.237,48.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003183,Neelasandra,2024-02-07,34.87,40.62,31.69,0.322,71.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003023,Nelagadderanahalli,2024-02-07,36.92,40.78,29.35,0.274,65.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003119,New Bayappanahalli,2024-02-07,34.41,39.29,28.43,0.394,87.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003122,New Thippasandra,2024-02-07,34.05,46.19,28.49,0.322,68.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003135,Okalipuram,2024-02-07,35.22,39.89,31.55,0.258,52.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003121,Old Thippasandra,2024-02-07,33.43,37.49,30.78,0.326,76.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003168,Padarayanapura,2024-02-07,36.05,37.97,33.71,0.208,32.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003206,Padmanabha Nagar,2024-02-07,34.48,37.93,32.2,0.229,50.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003041,Peenya,2024-02-07,36.78,40.69,33.09,0.273,65.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003140,Prakash Nagar,2024-02-07,34.36,37.94,32.37,0.249,49.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003080,Pulikeshinagar,2024-02-07,34.23,37.48,31.06,0.313,67.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003055,Puneet Rajkumar,2024-02-07,34.05,35.49,32.87,0.202,43.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003241,Puttenahalli - Sarakki Lake,2024-02-07,32.96,36.45,25.56,0.1,28.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003222,RBI layout,2024-02-07,33.67,37.35,28.48,0.256,58.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003066,Radhakrishna Temple Ward,2024-02-07,33.45,36.01,30.8,0.296,73.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003024,Rajagopal Nagar,2024-02-07,36.22,39.21,33.51,0.244,56.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003141,Rajaji Nagar,2024-02-07,34.49,36.95,33.16,0.242,50.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003065,Rajamahal Guttahalli,2024-02-07,33.49,35.78,31.83,0.259,52.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003049,Rajarajeshwari Nagar,2024-02-07,35.39,41.48,28.28,0.313,78.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003025,Rajeshwari Nagar,2024-02-07,36.08,40.45,32.99,0.203,37.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003084,Ramamurthy Nagara,2024-02-07,34.74,38.59,32.64,0.193,33.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003126,Ramaswamy Palya,2024-02-07,34.25,37.54,31.98,0.273,61.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003043,Ranadheera Kanteerava,2024-02-07,35.25,37.23,33.51,0.186,34.25,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003233,Rupenaagrahara,2024-02-07,35.6,40.2,30.21,0.208,44.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003078,S K Garden,2024-02-07,35.7,41.38,32.39,0.319,60.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003079,Sagayarapuram,2024-02-07,34.82,37.31,32.21,0.247,52.28,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003129,Sampangiram Nagar,2024-02-07,33.78,38.76,29.14,0.371,72.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003067,Sanjaya Nagar,2024-02-07,34.59,41.41,31.63,0.333,81.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003199,Sarakki,2024-02-07,33.61,35.82,31.98,0.254,59.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003197,Shakambari Nagar,2024-02-07,33.15,36.98,30.42,0.309,71.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003057,Shakthi Ganapathi Nagar,2024-02-07,34.04,36.21,32.3,0.213,42.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003056,Shankar Matt,2024-02-07,33.71,36.04,32.17,0.215,44.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003181,Shantala Nagar,2024-02-07,34.13,41.47,30.32,0.31,71.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003182,Shanthi Nagar,2024-02-07,35.02,40.77,32.26,0.255,54.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003017,Shettihalli,2024-02-07,35.33,40.48,31.21,0.344,81.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003143,Shivanagara,2024-02-07,34.34,36.28,32.9,0.215,42.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003046,Sir M. Vishweshwaraiah,2024-02-07,35.97,45.79,33.42,0.258,62.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003176,Someshwara Nagar,2024-02-07,34.19,38.53,29.39,0.308,63.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003003,Someshwara Ward,2024-02-07,34.02,39.49,27.57,0.351,79.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003213,Srinagar,2024-02-07,34.17,35.86,32.99,0.206,41.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003212,Srinivasa Nagar,2024-02-07,34.22,35.4,32.87,0.194,35.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003142,Sriramamandir,2024-02-07,34.8,39.62,32.94,0.246,59.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003134,Subhash Nagar,2024-02-07,35.98,39.31,32.72,0.258,56.75,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003062,Subramanya Nagar,2024-02-07,33.71,38.55,29.23,0.217,43.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003218,Subramanyapura,2024-02-07,36.01,43.67,29.55,0.323,81.45,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003189,Suddagunte Palya,2024-02-07,34.43,37.06,31.99,0.234,46.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003171,Sudham Nagara,2024-02-07,35.87,38.1,33.13,0.187,32.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003027,Sunkadakatte,2024-02-07,35.9,40.2,33.8,0.182,31.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003173,Sunkenahalli,2024-02-07,33.94,36.07,31.78,0.244,54.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003021,T Dasarahalli,2024-02-07,34.82,38.19,31.66,0.195,35.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003007,Thanisandra,2024-02-07,36.04,40.8,31.24,0.259,63.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003195,Tilak Nagar,2024-02-07,34.44,38.01,32.4,0.211,44.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003032,Ullal,2024-02-07,36.42,41.31,33.55,0.288,78.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003131,Ulsoor,2024-02-07,32.4,39.87,25.41,0.225,54.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003201,Umamaheshwara Ward,2024-02-07,33.8,37.05,31.29,0.244,59.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003217,Uttarahalli,2024-02-07,35.08,38.28,29.65,0.198,36.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003184,Vannarapete,2024-02-07,34.71,37.86,32.82,0.28,66.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003112,Varthuru,2024-02-07,35.79,45.38,25.25,0.36,79.01,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003128,Vasanth Nagar,2024-02-07,33.69,40.36,30.48,0.359,77.25,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003219,Vasanthpura,2024-02-07,35.55,42.43,26.49,0.265,67.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003044,Veera Sindhura Lakshamana,2024-02-07,35.89,40.12,32.14,0.215,46.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003163,Veerabhadranagar,2024-02-07,36.51,41.21,33.08,0.236,55.07,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003040,Veeramadakari,2024-02-07,35.25,44.11,30.47,0.382,80.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003097,Venkateshpura,2024-02-07,35.33,37.14,33.54,0.185,26.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003029,Vidyamanyanagar,2024-02-07,36.34,40.18,28.24,0.235,56.36,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003216,Vidyapeeta ward,2024-02-07,34.28,36.75,32.22,0.228,50.56,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003014,Vidyaranyapura,2024-02-07,33.49,37.16,28.14,0.289,73.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003157,Vijayanagar,2024-02-07,34.95,36.51,33.65,0.19,32.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003045,Vijayanagara Krishnadevaraya,2024-02-07,35.94,40.39,33.31,0.284,65.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003085,Vijinapura,2024-02-07,35.04,39.52,32.11,0.222,39.45,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003092,Vijnana Nagar,2024-02-07,34.4,39.17,27.11,0.276,56.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003205,Vikram Nagar,2024-02-07,34.51,39.76,32.28,0.268,65.45,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003240,Vinayakanagar,2024-02-07,33.72,38.92,28.91,0.281,55.89,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003174,Vishveshwara Puram,2024-02-07,33.63,38.46,26.54,0.306,63.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003068,Vishwanath Nagenahalli,2024-02-07,34.73,38.04,32.67,0.195,37.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003058,Vrisabhavathi Nagar,2024-02-07,35.52,40.38,32.89,0.17,22.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003110,Whitefield,2024-02-07,34.85,43.23,28.0,0.318,73.93,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003200,Yediyur,2024-02-07,33.51,37.94,27.2,0.233,49.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003220,Yelachenahalli,2024-02-07,34.93,38.73,30.69,0.182,28.69,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003005,Yelahanka Satellite Town,2024-02-07,34.18,40.09,26.1,0.33,79.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20240207_02_T1),false
+2003091,A Narayanapura,2025-03-29,40.74,44.87,32.38,0.228,53.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003109,AECS Layout,2025-03-29,39.69,43.26,31.48,0.255,62.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003187,Adugodi,2025-03-29,39.69,42.99,36.06,0.359,84.02,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003230,Agara,2025-03-29,39.18,43.63,30.35,0.289,78.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003180,Agaram,2025-03-29,39.34,46.59,30.34,0.459,96.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003147,Agrahara Dasarahalli,2025-03-29,39.64,41.82,37.84,0.262,68.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003009,Amrutahalli,2025-03-29,40.38,44.14,33.02,0.29,82.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003224,Anjanapura,2025-03-29,42.09,50.58,32.02,0.34,90.18,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003238,Arakere,2025-03-29,40.65,44.06,36.84,0.277,75.87,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003060,Aramane Nagara,2025-03-29,38.15,48.39,29.92,0.442,90.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003175,Ashoka Pillar,2025-03-29,38.53,43.28,34.91,0.359,82.18,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003161,Attiguppe,2025-03-29,39.53,42.36,36.87,0.297,77.93,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003004,Atturu Layout,2025-03-29,40.39,45.4,30.05,0.284,82.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003164,Avalahalli,2025-03-29,40.7,45.44,37.46,0.25,64.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003170,Azad Nagar,2025-03-29,40.11,42.67,36.06,0.266,60.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003192,BTM Layout,2025-03-29,39.8,42.81,33.68,0.283,69.37,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003082,Babusab Palya,2025-03-29,40.28,44.65,32.87,0.263,72.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003018,Bagalakunte,2025-03-29,41.09,45.63,37.89,0.29,81.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003100,Banasavadi,2025-03-29,39.73,43.44,36.01,0.294,79.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003203,Banashankari Temple ward,2025-03-29,40.65,42.77,37.14,0.273,61.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003034,Bande Mutt,2025-03-29,41.48,48.9,34.73,0.347,91.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003160,Bapuji Nagar,2025-03-29,41.31,43.13,39.04,0.196,35.86,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003210,Basavanagudi,2025-03-29,39.54,42.84,34.73,0.285,68.77,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003088,Basavanapura,2025-03-29,39.99,44.78,28.55,0.276,67.29,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003144,Basaveshwara Nagar,2025-03-29,38.88,40.71,36.98,0.287,79.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003227,Begur,2025-03-29,41.76,47.29,29.69,0.288,79.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003105,Belathur,2025-03-29,40.93,47.35,32.78,0.317,80.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003115,Bellanduru,2025-03-29,37.67,45.25,28.54,0.405,80.28,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003130,Bharathi Nagar,2025-03-29,41.18,43.56,36.89,0.263,49.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003237,Bilekhalli,2025-03-29,37.17,43.11,29.08,0.444,83.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003136,Binnipete,2025-03-29,40.79,43.39,37.22,0.223,50.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003235,Bommanahalli,2025-03-29,41.22,43.29,35.06,0.214,47.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003011,Byatarayanapura,2025-03-29,39.88,51.0,33.33,0.388,91.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003196,Byrasandra,2025-03-29,38.69,42.28,34.96,0.36,87.15,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003117,C V Raman Nagar,2025-03-29,39.06,47.25,33.76,0.383,83.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003166,Chalavadipalya,2025-03-29,42.16,45.57,39.55,0.27,63.18,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003165,Chamrajapet,2025-03-29,40.94,45.92,36.37,0.279,64.18,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003071,Chamundi Nagara,2025-03-29,40.63,42.94,38.42,0.215,44.7,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003037,Chanakya,2025-03-29,40.55,43.0,39.18,0.207,42.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003154,Chandra Layout,2025-03-29,39.73,43.03,35.38,0.347,86.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003036,Chatrapati Shivaji,2025-03-29,40.71,45.18,35.43,0.293,72.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003138,Chickpete,2025-03-29,40.83,43.62,37.95,0.165,14.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003022,Chokkasandra,2025-03-29,40.86,45.41,33.11,0.3,81.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003002,Chowdeswari Ward,2025-03-29,39.43,46.72,30.12,0.382,90.27,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003223,Chunchaghatta,2025-03-29,40.34,46.21,32.67,0.295,80.26,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003137,Cottonpete,2025-03-29,41.19,46.8,36.52,0.267,52.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003132,Dattatreya Temple,2025-03-29,40.12,41.87,37.57,0.261,63.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003139,Dayananda Nagar,2025-03-29,40.74,42.28,38.69,0.228,55.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003208,Deen Dayalu Ward,2025-03-29,39.47,42.36,35.7,0.254,61.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003019,Defence Colony,2025-03-29,40.94,45.81,37.0,0.265,69.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003077,Devara Jeevanahalli,2025-03-29,43.05,44.48,38.58,0.237,51.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003236,Devarachikkanahalli,2025-03-29,41.43,44.78,38.71,0.241,60.75,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003169,Devaraj Urs Nagar,2025-03-29,41.26,43.38,39.21,0.209,40.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003089,Devasandra,2025-03-29,40.71,44.47,35.61,0.318,75.75,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003172,Dharmaraya Swamy Temple Ward,2025-03-29,41.58,44.75,37.31,0.237,46.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003028,Dodda Bidarakallu,2025-03-29,42.93,51.02,35.46,0.285,84.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003013,Dodda Bommasandra,2025-03-29,38.58,47.79,29.77,0.404,86.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003108,Dodda Nekkundi,2025-03-29,39.74,48.16,29.82,0.302,73.88,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003031,Doddagollarahatti,2025-03-29,41.75,48.85,31.62,0.321,89.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003116,Doddakanahalli,2025-03-29,39.37,48.27,29.8,0.326,82.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003178,Domlur,2025-03-29,39.09,42.26,35.41,0.381,91.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003146,Dr. Raj Kumar Ward,2025-03-29,40.07,42.33,37.36,0.279,69.8,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003185,Ejipura,2025-03-29,40.92,42.86,38.27,0.219,52.15,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003162,Gali Anjenaya Temple ward,2025-03-29,41.04,44.06,37.22,0.278,70.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003133,Gandhinagar,2025-03-29,40.49,46.14,36.95,0.289,65.96,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003202,Ganesh Mandir ward,2025-03-29,39.11,42.78,36.5,0.32,85.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003072,Ganga Nagar,2025-03-29,40.05,41.94,36.47,0.258,72.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003107,Garudachar Playa,2025-03-29,40.71,43.75,35.9,0.268,66.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003063,Gayithri Nagar,2025-03-29,39.97,41.7,37.83,0.232,55.66,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003214,Girinagar,2025-03-29,38.52,41.11,36.35,0.305,82.95,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003225,Gottigere,2025-03-29,41.42,48.18,30.76,0.309,83.27,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003148,Govindaraja Nagar,2025-03-29,39.32,41.73,36.82,0.271,73.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003194,Gurappanapalya,2025-03-29,41.15,43.05,39.18,0.19,30.11,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003093,HAL Airport,2025-03-29,41.91,48.97,35.61,0.355,83.08,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003099,HRBR Layout,2025-03-29,39.63,42.34,37.1,0.282,78.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003232,HSR - Singasandra,2025-03-29,41.56,46.89,34.78,0.251,61.5,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003111,Hagadur,2025-03-29,39.77,44.58,31.37,0.346,84.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003159,Hampi Nagar,2025-03-29,39.37,42.57,37.31,0.308,82.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003211,Hanumanth Nagar,2025-03-29,38.71,41.5,30.97,0.321,82.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003070,Hebbala,2025-03-29,39.97,43.29,37.31,0.291,77.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003026,Hegganahalli,2025-03-29,42.87,48.34,39.96,0.227,64.08,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003035,Hemmigepura,2025-03-29,41.13,49.39,30.41,0.389,95.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003094,Hennur,2025-03-29,40.25,43.4,36.51,0.282,76.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003030,Herohalli,2025-03-29,41.05,50.44,31.29,0.284,68.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003177,Hombegowda Nagara,2025-03-29,40.19,43.83,36.63,0.282,67.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003234,Hongasandra,2025-03-29,42.02,43.45,39.48,0.188,28.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003081,Horamavu,2025-03-29,40.0,46.13,29.69,0.324,85.85,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003158,Hosahalli,2025-03-29,39.82,42.14,37.95,0.244,60.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003209,Hosakerehalli,2025-03-29,39.72,42.76,36.21,0.246,67.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003120,Hoysala Nagar,2025-03-29,39.19,41.43,36.9,0.363,88.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003106,Hudi,2025-03-29,40.28,45.84,30.8,0.282,72.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003239,Hulimavu,2025-03-29,40.9,47.81,31.78,0.313,82.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003229,Ibluru,2025-03-29,40.13,50.23,33.35,0.312,81.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003198,J P Nagar,2025-03-29,39.54,43.83,36.93,0.303,79.97,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003038,J P Park,2025-03-29,39.93,44.22,35.75,0.294,76.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003167,Jagajivanaram Nagar,2025-03-29,40.49,46.87,37.25,0.311,74.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003054,Jai Maruthinagara,2025-03-29,39.61,42.1,37.07,0.259,67.11,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003191,Jakkasandra,2025-03-29,39.63,44.04,36.56,0.343,76.15,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003008,Jakkuru,2025-03-29,39.86,46.3,29.76,0.312,85.02,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003123,Jalakanteshwara Nagara,2025-03-29,40.13,43.43,30.7,0.225,52.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003242,Jaraganahalli,2025-03-29,40.84,43.06,36.7,0.228,53.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003073,Jayachamarajendra  Nagar,2025-03-29,39.32,43.42,35.25,0.382,82.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003127,Jayamahal,2025-03-29,39.94,45.22,35.02,0.362,76.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003124,Jeevanbhima Nagar,2025-03-29,38.96,42.44,35.04,0.384,86.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003048,Jnana Bharathi,2025-03-29,39.56,46.09,35.47,0.395,92.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003179,Jogupalya,2025-03-29,39.7,41.81,36.85,0.288,71.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003086,K R Puram,2025-03-29,40.06,48.28,30.88,0.356,77.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003098,Kacharkanahalli,2025-03-29,40.64,43.77,38.27,0.257,71.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003064,Kadu Malleshwara,2025-03-29,38.78,42.72,35.46,0.324,85.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003104,Kadugodi,2025-03-29,39.57,46.83,30.32,0.379,85.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003096,Kadugondanahalli,2025-03-29,41.54,46.14,38.54,0.241,60.5,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003226,Kalena Agrahara,2025-03-29,41.5,49.66,31.81,0.329,87.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003083,Kalkere,2025-03-29,41.07,48.27,31.78,0.266,71.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003145,Kamakshipalya,2025-03-29,39.82,43.44,36.61,0.271,69.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003207,Kamakya Nagar,2025-03-29,39.94,41.54,37.13,0.236,54.75,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003016,Kammagondanahalli,2025-03-29,42.29,48.95,32.09,0.28,84.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003101,Kammanahalli,2025-03-29,40.53,42.33,38.47,0.217,49.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003039,Kanneshwara Rama,2025-03-29,38.45,46.38,34.25,0.434,90.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003215,Katriguppe,2025-03-29,38.58,41.03,36.54,0.253,68.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003074,Kaval Bairasandra,2025-03-29,39.82,43.09,35.98,0.381,86.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003149,Kaveripura,2025-03-29,43.05,48.27,37.6,0.233,59.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003010,Kempapura,2025-03-29,38.33,45.27,29.82,0.344,80.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003156,Kempapura Agrahara,2025-03-29,40.71,42.83,38.98,0.19,25.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003001,Kempegowda Ward,2025-03-29,39.27,48.84,29.41,0.316,78.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003033,Kengeri,2025-03-29,40.22,45.66,33.33,0.341,90.28,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003012,Kodigehalli,2025-03-29,39.66,42.17,36.29,0.302,87.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003006,Kogilu,2025-03-29,40.06,46.87,30.12,0.326,85.94,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003221,Konanakunte,2025-03-29,40.73,47.54,35.6,0.336,87.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003125,Konena Agrahara,2025-03-29,40.24,42.94,38.22,0.24,57.79,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003186,Koramangala,2025-03-29,38.97,43.76,35.84,0.362,89.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003243,Kudlu,2025-03-29,40.58,44.65,30.51,0.318,84.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003204,Kumaraswamy Layout,2025-03-29,39.85,43.29,37.16,0.279,69.81,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003075,Kushal Nagar,2025-03-29,41.32,43.39,38.81,0.229,53.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003015,Kuvempunagar,2025-03-29,38.62,46.25,31.66,0.442,94.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003188,Lakkasandra,2025-03-29,39.76,48.61,34.76,0.374,75.0,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003042,Lakshmi Devi Nagar,2025-03-29,41.5,45.22,38.45,0.248,75.92,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003118,Lal Bahadur Nagar,2025-03-29,39.51,46.46,35.2,0.361,87.46,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003102,Lingarajapura,2025-03-29,40.28,42.9,37.35,0.28,78.09,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003190,Madivala,2025-03-29,40.41,42.88,36.59,0.257,53.55,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003090,Mahadevapura,2025-03-29,40.04,43.45,30.81,0.277,64.82,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003052,Mahalakshimpuram,2025-03-29,38.86,41.24,36.18,0.306,83.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003020,Mallasandra,2025-03-29,41.05,45.49,36.52,0.283,75.39,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003061,Malleswaram,2025-03-29,39.24,47.11,35.07,0.364,86.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003231,Mangammanapalya,2025-03-29,41.59,44.83,34.32,0.205,41.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003069,Manorayanapalya,2025-03-29,40.7,41.91,39.1,0.215,52.27,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003050,Marappana Palya,2025-03-29,40.82,46.03,36.69,0.285,75.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003114,Marathahalli,2025-03-29,41.07,44.22,37.19,0.228,54.32,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003150,Marenahalli,2025-03-29,39.74,42.8,37.78,0.245,63.68,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003151,Maruthi Mandir ward,2025-03-29,39.68,41.36,37.27,0.271,72.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003103,Maruthi Seva Nagar,2025-03-29,39.65,44.5,35.11,0.34,79.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003059,Mattikere,2025-03-29,39.98,41.97,37.53,0.255,72.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003087,Medahalli,2025-03-29,40.74,46.46,33.45,0.262,68.75,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003152,Mudalapalya,2025-03-29,40.23,45.17,38.29,0.224,56.06,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003076,Muneshwara Nagar,2025-03-29,42.3,44.48,39.29,0.215,43.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003113,Munnekollala,2025-03-29,41.37,48.16,32.53,0.272,71.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003193,N S Palya,2025-03-29,40.06,46.68,34.63,0.275,67.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003228,Naganathapura,2025-03-29,41.22,46.15,30.75,0.292,77.63,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003051,Nagapura,2025-03-29,38.53,40.87,35.4,0.301,81.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003153,Nagarabhavi,2025-03-29,39.27,44.91,35.84,0.328,83.52,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003095,Nagavara,2025-03-29,42.27,44.95,38.92,0.202,37.17,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003047,Nalvadi Krishnaraja Wadior Park,2025-03-29,40.51,44.2,38.12,0.288,84.93,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003053,Nandini Layout,2025-03-29,39.5,42.46,35.59,0.338,87.22,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003155,Nayandahalli,2025-03-29,40.63,44.43,33.58,0.281,69.96,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003183,Neelasandra,2025-03-29,39.92,44.84,35.27,0.38,82.28,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003023,Nelagadderanahalli,2025-03-29,42.66,47.31,33.82,0.285,75.1,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003119,New Bayappanahalli,2025-03-29,39.22,46.08,35.44,0.443,94.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003122,New Thippasandra,2025-03-29,39.54,52.72,32.46,0.344,80.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003135,Okalipuram,2025-03-29,40.39,44.88,36.28,0.3,71.75,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003121,Old Thippasandra,2025-03-29,38.33,41.46,34.02,0.372,89.78,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003168,Padarayanapura,2025-03-29,40.98,43.05,36.85,0.266,47.54,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003206,Padmanabha Nagar,2025-03-29,39.83,43.24,37.2,0.273,70.74,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003041,Peenya,2025-03-29,41.5,45.25,36.33,0.305,80.87,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003140,Prakash Nagar,2025-03-29,39.13,42.84,34.83,0.307,74.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003080,Pulikeshinagar,2025-03-29,39.52,43.15,35.29,0.358,81.62,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003055,Puneet Rajkumar,2025-03-29,39.39,41.06,37.19,0.235,63.04,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003241,Puttenahalli - Sarakki Lake,2025-03-29,39.04,42.28,29.88,0.171,44.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003222,RBI layout,2025-03-29,39.49,43.58,34.66,0.302,75.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003066,Radhakrishna Temple Ward,2025-03-29,38.71,41.93,35.65,0.352,90.43,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003024,Rajagopal Nagar,2025-03-29,41.37,45.78,35.62,0.273,73.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003141,Rajaji Nagar,2025-03-29,39.28,41.59,37.12,0.294,70.5,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003065,Rajamahal Guttahalli,2025-03-29,38.91,41.36,35.5,0.318,74.4,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003049,Rajarajeshwari Nagar,2025-03-29,39.65,45.0,32.23,0.355,91.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003025,Rajeshwari Nagar,2025-03-29,42.12,47.35,38.8,0.238,60.13,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003084,Ramamurthy Nagara,2025-03-29,40.78,43.76,36.61,0.227,51.42,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003126,Ramaswamy Palya,2025-03-29,40.06,42.7,37.4,0.303,76.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003043,Ranadheera Kanteerava,2025-03-29,41.14,42.9,39.09,0.223,59.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003233,Rupenaagrahara,2025-03-29,41.7,47.78,35.57,0.238,59.38,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003078,S K Garden,2025-03-29,41.6,46.8,36.99,0.333,68.93,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003079,Sagayarapuram,2025-03-29,40.62,43.22,37.2,0.3,66.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003129,Sampangiram Nagar,2025-03-29,38.62,44.85,32.47,0.43,83.19,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003067,Sanjaya Nagar,2025-03-29,39.43,45.93,36.12,0.381,93.48,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003199,Sarakki,2025-03-29,39.44,41.95,36.64,0.297,75.53,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003197,Shakambari Nagar,2025-03-29,38.53,42.18,34.96,0.359,86.99,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003057,Shakthi Ganapathi Nagar,2025-03-29,40.01,42.4,38.14,0.237,59.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003056,Shankar Matt,2025-03-29,39.37,42.2,37.13,0.245,66.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003181,Shantala Nagar,2025-03-29,39.42,47.9,34.95,0.368,86.23,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003182,Shanthi Nagar,2025-03-29,40.36,46.35,35.72,0.316,74.01,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003017,Shettihalli,2025-03-29,40.3,45.34,35.64,0.365,92.65,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003143,Shivanagara,2025-03-29,39.31,41.25,37.64,0.263,67.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003046,Sir M. Vishweshwaraiah,2025-03-29,41.68,53.93,36.72,0.284,79.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003176,Someshwara Nagar,2025-03-29,39.3,43.21,33.49,0.367,78.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003003,Someshwara Ward,2025-03-29,38.42,45.31,31.93,0.399,92.2,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003213,Srinagar,2025-03-29,39.47,40.86,37.83,0.242,60.58,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003212,Srinivasa Nagar,2025-03-29,39.74,40.98,38.02,0.235,58.96,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003142,Sriramamandir,2025-03-29,39.51,44.95,37.17,0.292,81.87,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003134,Subhash Nagar,2025-03-29,41.19,45.04,36.85,0.304,70.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003062,Subramanya Nagar,2025-03-29,38.98,44.78,35.14,0.261,65.75,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003218,Subramanyapura,2025-03-29,40.22,47.06,34.12,0.371,93.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003189,Suddagunte Palya,2025-03-29,40.29,43.66,36.6,0.276,57.9,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003171,Sudham Nagara,2025-03-29,41.99,44.44,37.3,0.239,47.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003027,Sunkadakatte,2025-03-29,42.33,46.97,40.55,0.213,51.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003173,Sunkenahalli,2025-03-29,39.53,41.64,35.6,0.298,74.41,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003021,T Dasarahalli,2025-03-29,40.75,43.12,37.81,0.234,53.33,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003007,Thanisandra,2025-03-29,41.17,46.61,36.05,0.291,80.44,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003195,Tilak Nagar,2025-03-29,40.82,42.85,38.03,0.259,60.03,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003032,Ullal,2025-03-29,40.74,45.24,36.13,0.337,94.21,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003131,Ulsoor,2025-03-29,37.59,46.18,29.85,0.274,68.49,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003201,Umamaheshwara Ward,2025-03-29,39.41,42.47,36.34,0.302,84.5,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003217,Uttarahalli,2025-03-29,40.6,43.78,36.98,0.246,60.73,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003184,Vannarapete,2025-03-29,40.45,43.94,37.06,0.336,82.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003112,Varthuru,2025-03-29,40.91,49.44,28.97,0.348,86.71,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003128,Vasanth Nagar,2025-03-29,38.44,46.36,33.65,0.4,91.35,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003219,Vasanthpura,2025-03-29,40.14,51.44,31.27,0.316,84.27,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003044,Veera Sindhura Lakshamana,2025-03-29,41.72,45.24,39.48,0.237,63.83,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003163,Veerabhadranagar,2025-03-29,41.13,46.03,36.29,0.275,73.12,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003040,Veeramadakari,2025-03-29,39.61,47.41,34.74,0.407,90.16,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003097,Venkateshpura,2025-03-29,42.05,43.4,39.81,0.215,43.02,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003029,Vidyamanyanagar,2025-03-29,42.33,48.4,38.39,0.262,73.67,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003216,Vidyapeeta ward,2025-03-29,39.07,41.43,36.79,0.276,71.05,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003014,Vidyaranyapura,2025-03-29,38.76,42.62,32.45,0.345,93.47,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003157,Vijayanagar,2025-03-29,39.68,41.42,37.51,0.237,50.59,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003045,Vijayanagara Krishnadevaraya,2025-03-29,40.98,46.83,36.81,0.316,79.84,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003085,Vijinapura,2025-03-29,41.2,46.47,36.1,0.247,58.3,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003092,Vijnana Nagar,2025-03-29,40.44,45.08,33.22,0.289,66.34,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003205,Vikram Nagar,2025-03-29,38.9,43.07,36.33,0.322,82.76,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003240,Vinayakanagar,2025-03-29,39.59,43.78,33.96,0.308,70.31,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003174,Vishveshwara Puram,2025-03-29,38.49,43.75,30.63,0.369,77.98,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003068,Vishwanath Nagenahalli,2025-03-29,41.5,44.71,39.29,0.23,60.6,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003058,Vrisabhavathi Nagar,2025-03-29,41.72,45.24,38.47,0.198,33.91,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003110,Whitefield,2025-03-29,40.52,47.52,31.28,0.315,81.24,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003200,Yediyur,2025-03-29,38.9,43.06,31.59,0.296,71.57,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003220,Yelachenahalli,2025-03-29,40.72,44.16,35.6,0.229,53.07,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false
+2003005,Yelahanka Satellite Town,2025-03-29,38.5,44.44,30.54,0.379,89.64,USGS Landsat 8/9 Collection 2 Level-2 (Planetary Computer STAC),LANDSAT-8 (LC08_L2SP_144051_20250329_02_T1),false

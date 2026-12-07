@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "country": "India",
+    "wards": 15,
+    "scenes": [
+      {
+        "date": "2023-02-17",
+        "scene_id": "LC09_L2SP_147047_20230217_02_T1",
+        "cloud_cover_pct": 0.0
+      },
+      {
+        "date": "2023-04-22",
+        "scene_id": "LC09_L2SP_147047_20230422_02_T1",
+        "cloud_cover_pct": 0.09
+      },
+      {
+        "date": "2024-02-20",
+        "scene_id": "LC09_L2SP_147047_20240220_02_T1",
+        "cloud_cover_pct": 0.0
+      },
+      {
+        "date": "2025-03-26",
+        "scene_id": "LC09_L2SP_147047_20250326_02_T1",
+        "cloud_cover_pct": 0.0
+      }
+    ],
+    "csv_rows": 60,
+    "geojson_file": "real_world_data/pune/pune_wards.geojson",
+    "csv_file": "real_world_data/pune/pune_environmental_observations.csv"
+  },
+  {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "wards": 24,
+    "scenes": [
+      {
+        "date": "2023-02-24",
+        "scene_id": "LC09_L2SP_148047_20230224_02_T1",
+        "cloud_cover_pct": 0.0
+      },
+      {
+        "date": "2023-04-21",
+        "scene_id": "LC08_L2SP_148047_20230421_02_T1",
+        "cloud_cover_pct": 0.13
+      },
+      {
+        "date": "2024-02-19",
+        "scene_id": "LC08_L2SP_148047_20240219_02_T1",
+        "cloud_cover_pct": 0.0
+      },
+      {
+        "date": "2025-03-25",
+        "scene_id": "LC08_L2SP_148047_20250325_02_T1",
+        "cloud_cover_pct": 0.25
+      }
+    ],
+    "csv_rows": 96,
+    "geojson_file": "real_world_data/mumbai/mumbai_wards.geojson",
+    "csv_file": "real_world_data/mumbai/mumbai_environmental_observations.csv"
+  },
+  {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "country": "India",
+    "wards": 243,
+    "scenes": [
+      {
+        "date": "2023-01-11",
+        "scene_id": "LC09_L2SP_144051_20230111_02_T1",
+        "cloud_cover_pct": 0.04
+      },
+      {
+        "date": "2023-04-17",
+        "scene_id": "LC09_L2SP_144051_20230417_02_T1",
+        "cloud_cover_pct": 0.1
+      },
+      {
+        "date": "2024-02-07",
+        "scene_id": "LC08_L2SP_144051_20240207_02_T1",
+        "cloud_cover_pct": 0.0
+      },
+      {
+        "date": "2025-03-29",
+        "scene_id": "LC08_L2SP_144051_20250329_02_T1",
+        "cloud_cover_pct": 0.28
+      }
+    ],
+    "csv_rows": 972,
+    "geojson_file": "real_world_data/bengaluru/bengaluru_wards.geojson",
+    "csv_file": "real_world_data/bengaluru/bengaluru_environmental_observations.csv"
+  }
+]
