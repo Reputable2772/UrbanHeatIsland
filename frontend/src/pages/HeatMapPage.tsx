@@ -27,6 +27,7 @@ import { UrbanHeatMap, type MapLayerMode } from "@/components/map/UrbanHeatMap";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select } from "@/components/ui/select";
+import { renderInlineMarkdown, SimpleMarkdown } from "@/components/ui/SimpleMarkdown";
 import { formatPercent, formatTemperature, heatCategoryBadgeClasses } from "@/lib/utils";
 import type {
   HeatmapResponse,
@@ -615,14 +616,14 @@ export function HeatMapPage({
                     <div className="h-12 animate-pulse rounded bg-emerald-100/70" />
                   ) : wardPrescription ? (
                     <div className="space-y-2 text-[11px] text-slate-700">
-                      <p className="leading-relaxed text-slate-800">{wardPrescription.diagnosis}</p>
+                      <SimpleMarkdown content={wardPrescription.diagnosis} />
                       {wardPrescription.interventions.slice(0, 2).map((item, idx) => (
                         <div key={idx} className="rounded border border-emerald-100 bg-white p-2">
                           <div className="flex items-center justify-between gap-1 font-semibold text-slate-900">
-                            <span>{item.title}</span>
+                            <span>{renderInlineMarkdown(item.title)}</span>
                             <span className="text-[10px] text-emerald-700">{item.priority}</span>
                           </div>
-                          <p className="mt-0.5 text-slate-600">{item.detail}</p>
+                          <p className="mt-0.5 text-slate-600">{renderInlineMarkdown(item.detail)}</p>
                         </div>
                       ))}
                       {onAskAi && wardPrescription.follow_up_prompts.length > 0 && (

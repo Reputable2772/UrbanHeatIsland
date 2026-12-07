@@ -4,6 +4,7 @@ import { apiClient } from "@/api/client";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { renderInlineMarkdown, SimpleMarkdown } from "@/components/ui/SimpleMarkdown";
 import type { CityBriefingResponse } from "@/types/api";
 
 interface CityAIBriefingCardProps {
@@ -72,7 +73,7 @@ export function CityAIBriefingCard({
               </Badge>
             </div>
             <CardDescription className="mt-1.5 text-xs leading-relaxed text-slate-700">
-              {briefing.situation_summary}
+              {renderInlineMarkdown(briefing.situation_summary)}
             </CardDescription>
           </div>
 
@@ -107,7 +108,9 @@ export function CityAIBriefingCard({
                     )}
                     <span>{finding.title}</span>
                   </div>
-                  <p className="mt-1 leading-relaxed text-slate-600">{finding.detail}</p>
+                  <div className="mt-1">
+                    <SimpleMarkdown content={finding.detail} />
+                  </div>
                 </div>
 
                 {finding.ward_id && (onInspectWard || onAskAi) && (

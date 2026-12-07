@@ -4,6 +4,7 @@ import { apiClient } from "@/api/client";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { renderInlineMarkdown, SimpleMarkdown } from "@/components/ui/SimpleMarkdown";
 import { formatPercent, formatTemperature } from "@/lib/utils";
 import type { CanopySimulationResponse } from "@/types/api";
 
@@ -146,10 +147,12 @@ export function CanopyCoolingSimulator({ cityId, selectedWardIds }: CanopyCoolin
                 AI Phased Cooling Strategy &middot; Highest Leverage: {sim.ai_strategy.highest_leverage_ward}
               </span>
             </div>
-            <p className="mt-1.5 leading-relaxed text-slate-700">{sim.ai_strategy.strategy_summary}</p>
+            <div className="mt-1.5">
+              <SimpleMarkdown content={sim.ai_strategy.strategy_summary} />
+            </div>
             <ul className="mt-2 list-disc space-y-1 pl-4 text-slate-700">
               {sim.ai_strategy.implementation_steps.map((step, i) => (
-                <li key={i}>{step}</li>
+                <li key={i}>{renderInlineMarkdown(step)}</li>
               ))}
             </ul>
           </div>

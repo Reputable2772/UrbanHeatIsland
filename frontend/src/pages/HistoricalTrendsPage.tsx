@@ -17,6 +17,7 @@ import { apiClient } from "@/api/client";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { renderInlineMarkdown, SimpleMarkdown } from "@/components/ui/SimpleMarkdown";
 import { WardMultiSelect } from "@/components/ui/WardMultiSelect";
 import {
   Table,
@@ -229,7 +230,7 @@ export function HistoricalTrendsPage({
                   <Sparkles className="h-4 w-4 text-emerald-600" />
                   <span>{trendInsight.headline}</span>
                 </div>
-                <p className="leading-relaxed text-slate-700">{trendInsight.explanation}</p>
+                <SimpleMarkdown content={trendInsight.explanation} />
                 {trendInsight.key_shifts && trendInsight.key_shifts.length > 0 && (
                   <div className="flex flex-wrap gap-2 pt-1">
                     {trendInsight.key_shifts.map((shift, i) => (
@@ -237,7 +238,7 @@ export function HistoricalTrendsPage({
                         key={i}
                         className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-[11px] text-slate-700"
                       >
-                        {shift}
+                        {renderInlineMarkdown(shift)}
                       </span>
                     ))}
                   </div>
