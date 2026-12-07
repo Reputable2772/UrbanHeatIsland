@@ -6,6 +6,7 @@ import {
   Info,
   Layers,
   MapPin,
+  RotateCcw,
   Thermometer,
   Trees,
 } from "lucide-react";
@@ -25,7 +26,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select } from "@/components/ui/select";
 import { formatPercent, formatTemperature, heatCategoryBadgeClasses } from "@/lib/utils";
-import type { HeatmapResponse, WardDetailResponse } from "@/types/api";
+import type { HeatmapResponse, WardDetailResponse, WardSummaryOut } from "@/types/api";
 
 interface HeatMapPageProps {
   cityId: number | null;
@@ -49,6 +50,7 @@ export function HeatMapPage({
   onAskAiAboutWard,
 }: HeatMapPageProps) {
   const [heatmap, setHeatmap] = useState<HeatmapResponse | null>(null);
+  const [cityWards, setCityWards] = useState<WardSummaryOut[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -59,7 +61,7 @@ export function HeatMapPage({
   const [filterWardId, setFilterWardId] = useState<number | null>(null);
   const [hotspotOnly, setHotspotOnly] = useState(false);
 
-  const [selectedWardId, setSelectedWardId] = useState<number | null>(null);
+  const [selectedWardId, setSelectedWardId] = useState<number | null>(initialWardId ?? null);
   const [wardDetail, setWardDetail] = useState<WardDetailResponse | null>(null);
   const [wardLoading, setWardLoading] = useState(false);
 
@@ -67,8 +69,25 @@ export function HeatMapPage({
     setSelectedWardId(initialWardId ?? null);
     setWardDetail(null);
     setFilterWardId(null);
+    setHotspotOnly(false);
     setSelectedDate("");
     setSelectedYear("");
+    if (!cityId) {
+      setCityWards([]);
+      return;
+    }
+    let active = true;
+    apiClient
+      .getCityWards(cityId)
+      .then((list) => {
+        if (active) setCityWards(list);
+      })
+      .catch(() => {
+        if (active) setCityWards([]);
+      });
+    return () => {
+      active = false;
+    };
   }, [cityId, initialWardId]);
 
   useEffect(() => {
@@ -89,6 +108,13 @@ export function HeatMapPage({
       .then((res) => {
         if (!active) return;
         setHeatmap(res);
+        setSelectedWardId((prev) => {
+          if (!prev) return null;
+          const stillVisible = res.feature_collection.features.some(
+            (f) => f.properties.ward_id === prev
+          );
+          return stillVisible ? prev : null;
+        });
       })
       .catch((err) => {
         if (!active) return;
@@ -133,12 +159,34 @@ export function HeatMapPage({
     return Array.from(years).sort((a, b) => b.localeCompare(a));
   }, [heatmap]);
 
+  const filteredDates = useMemo(() => {
+    const dates = heatmap?.available_dates ?? [];
+    if (!selectedYear) return dates;
+    return dates.filter((dt) => dt.startsWith(selectedYear));
+  }, [heatmap, selectedYear]);
+
   const allWardOptions = useMemo(() => {
+    if (cityWards.length > 0) {
+      return cityWards.map((w) => ({
+        ward_id: w.ward_id,
+        ward_name: w.ward_name,
+      }));
+    }
     return (heatmap?.feature_collection.features ?? []).map((f) => ({
       ward_id: f.properties.ward_id,
       ward_name: f.properties.ward_name,
     }));
-  }, [heatmap]);
+  }, [cityWards, heatmap]);
+
+  const hasActiveFilters = Boolean(selectedYear || selectedDate || filterWardId || hotspotOnly);
+
+  const resetFilters = () => {
+    setSelectedYear("");
+    setSelectedDate("");
+    setFilterWardId(null);
+    setHotspotOnly(false);
+    setSelectedWardId(null);
+  };
 
   if (!cityId) {
     return (
@@ -203,8 +251,11 @@ export function HeatMapPage({
               aria-label="Filter by Year"
               value={selectedYear}
               onChange={(e) => {
-                setSelectedYear(e.target.value);
-                setSelectedDate("");
+                const yr = e.target.value;
+                setSelectedYear(yr);
+                if (selectedDate && (!yr || !selectedDate.startsWith(yr))) {
+                  setSelectedDate("");
+                }
               }}
               className="h-8 text-xs"
             >
@@ -219,11 +270,19 @@ export function HeatMapPage({
             <Select
               aria-label="Filter by Observation Date"
               value={selectedDate}
-              onChange={(e) => setSelectedDate(e.target.value)}
+              onChange={(e) => {
+                const dt = e.target.value;
+                setSelectedDate(dt);
+                if (dt) setSelectedYear(dt.slice(0, 4));
+              }}
               className="h-8 text-xs"
             >
-              <option value="">Latest Snapshot ({heatmap?.selected_date ?? "—"})</option>
-              {(heatmap?.available_dates ?? []).map((dt) => (
+              <option value="">
+                {selectedYear
+                  ? `Latest in ${selectedYear} (${heatmap?.selected_date ?? "—"})`
+                  : `Latest Snapshot (${heatmap?.selected_date ?? "—"})`}
+              </option>
+              {filteredDates.map((dt) => (
                 <option key={dt} value={dt}>
                   {dt}
                 </option>
@@ -236,7 +295,7 @@ export function HeatMapPage({
               onChange={(e) => {
                 const v = e.target.value ? Number(e.target.value) : null;
                 setFilterWardId(v);
-                if (v) setSelectedWardId(v);
+                setSelectedWardId(v);
               }}
               className="h-8 text-xs"
             >
@@ -257,6 +316,19 @@ export function HeatMapPage({
               <Flame className="h-3.5 w-3.5" />
               {hotspotOnly ? "Hotspots Only" : "All Areas"}
             </Button>
+
+            {hasActiveFilters && (
+              <Button
+                type="button"
+                size="sm"
+                variant="ghost"
+                onClick={resetFilters}
+                title="Reset all map filters"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                Reset Filters
+              </Button>
+            )}
           </div>
         </CardContent>
       </Card>
@@ -264,6 +336,23 @@ export function HeatMapPage({
       {error && (
         <Card className="border-red-200 bg-red-50">
           <CardContent className="p-4 text-xs text-red-700">{error}</CardContent>
+        </Card>
+      )}
+
+      {!loading && heatmap && heatmap.feature_collection.features.length === 0 && hasActiveFilters && (
+        <Card className="border-amber-200 bg-amber-50/70">
+          <CardContent className="flex flex-wrap items-center justify-between gap-3 p-4 text-xs text-amber-900">
+            <div className="flex items-center gap-2">
+              <Info className="h-4 w-4 shrink-0 text-amber-600" />
+              <span>
+                No wards match the active filter combination
+                {hotspotOnly ? " (Hotspots Only is enabled)" : ""}.
+              </span>
+            </div>
+            <Button type="button" size="sm" variant="outline" onClick={resetFilters}>
+              Reset Filters
+            </Button>
+          </CardContent>
         </Card>
       )}
 
