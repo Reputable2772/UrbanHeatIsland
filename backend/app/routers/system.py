@@ -80,7 +80,7 @@ def get_system_status(db: Session = Depends(get_db)):
                 "id": "no-data",
                 "severity": "info",
                 "title": "No environmental datasets loaded",
-                "message": "Database initialized. Demonstration data and upload tools will populate in Phase 2.",
+                "message": "Database initialized. Use Data Management to upload GeoJSON/CSV files or load the default real-world cities.",
             }
         )
     if not settings.openai_configured:
@@ -88,8 +88,8 @@ def get_system_status(db: Session = Depends(get_db)):
             {
                 "id": "openai-missing",
                 "severity": "warning",
-                "title": "OpenAI API key not configured",
-                "message": "Add OPENAI_API_KEY to .env before using the Phase 4 AI Environmental Analyst.",
+                "title": "LLM provider not configured",
+                "message": "Set OPENAI_API_KEY or OPENAI_BASE_URL (e.g. Ollama) in .env before using the AI Environmental Analyst.",
             }
         )
     if not settings.is_postgres:

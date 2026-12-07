@@ -19,7 +19,7 @@ from app.services.geospatial import (
     process_and_import_geojson,
 )
 from app.services.satellite import get_satellite_connectors
-from app.services.seed_demo import seed_demo_city
+from app.services.seed_real_world import seed_real_world_cities
 
 router = APIRouter(prefix="/api/datasets", tags=["Datasets & Ingestion"])
 
@@ -41,14 +41,19 @@ def list_satellite_connectors():
 def download_csv_template():
     return (
         "ward_name,observation_date,average_lst,maximum_lst,minimum_lst,ndvi,vegetation_percentage\n"
-        "Industrial Corridor West,2025-06-15,42.5,46.1,38.8,0.10,7.2\n"
-        "Botanical Parklands,2025-06-15,31.4,34.0,28.5,0.59,52.8\n"
+        "Admin Ward 06 Yerawda - Sangamwadi,2025-03-26,44.69,61.41,31.34,0.166,18.49\n"
+        "Ward T,2025-03-25,36.22,50.84,26.27,0.340,62.32\n"
     )
 
 
-@router.post("/seed-demo")
-def seed_demonstration_dataset(reset: bool = Query(default=False), db: Session = Depends(get_db)):
-    return seed_demo_city(db, reset=reset)
+@router.post("/seed-default")
+def seed_default_real_world_datasets(
+    reset: bool = Query(default=False),
+    city_slug: Optional[str] = Query(default=None),
+    db: Session = Depends(get_db),
+):
+    slugs = [city_slug] if city_slug else None
+    return seed_real_world_cities(db, reset=reset, city_slugs=slugs)
 
 
 @router.post("/preview", response_model=DatasetPreviewResponse)

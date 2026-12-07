@@ -145,7 +145,7 @@ def get_city_dashboard(
             ward_ranking=[],
             environmental_insights=[
                 "No wards or environmental datasets are currently stored for this city. "
-                "Upload ward GeoJSON boundaries and CSV observations in Data Management, or load the synthetic demonstration dataset in Phase 2."
+                "Upload ward GeoJSON boundaries and CSV observations in Data Management."
             ],
         )
 

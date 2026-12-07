@@ -7,7 +7,7 @@ from app.config import get_settings
 from app.database import SessionLocal, init_db
 from app.models.models import City
 from app.routers import ai, analytics, cities, dashboard, datasets, heatmap, reports, system, wards
-from app.services.seed_demo import seed_demo_city
+from app.services.seed_real_world import seed_real_world_cities
 
 settings = get_settings()
 
@@ -15,11 +15,11 @@ settings = get_settings()
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     init_db()
-    # Seed clearly labelled synthetic demonstration dataset on initial empty startup
+    # Seed real-world municipal boundaries & USGS Landsat 8/9 observations on initial empty startup
     db = SessionLocal()
     try:
         if db.query(City).count() == 0:
-            seed_demo_city(db, reset=False)
+            seed_real_world_cities(db, reset=False)
     finally:
         db.close()
     yield
