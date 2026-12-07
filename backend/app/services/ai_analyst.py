@@ -970,7 +970,11 @@ def generate_city_briefing(
         key_findings = [
             {
                 "title": f"Critical Hotspot: {w['ward_name']}",
-                "detail": f"Mean LST {w['average_lst']:.1f}°C, vegetation {w['vegetation_percentage']:.1f}% ({', '.join(w.get('reasons', [])[:2]) or 'elevated surface heat'}).",
+                "detail": (
+                    f"Mean LST {w['average_lst']:.1f}°C, vegetation {w['vegetation_percentage']:.1f}% — "
+                    + ("; ".join(r.rstrip(".") for r in w.get("reasons", [])[:2]) or "elevated surface heat")
+                    + "."
+                ),
                 "severity": "critical" if w["average_lst"] >= cfg.hotspot_extreme_threshold else "warning",
                 "ward_id": w["ward_id"],
             }
@@ -1166,8 +1170,8 @@ def simulate_canopy_intervention(
     for w in chosen:
         cur_veg = float(w["vegetation_percentage"])
         cur_lst = float(w["average_lst"])
-        target_veg = min(85.0, round(cur_veg + max(0.0, vegetation_increase_pct), 2))
-        actual_delta = round(target_veg - cur_veg, 2)
+        target_veg = min(100.0, round(cur_veg + max(0.0, vegetation_increase_pct), 2))
+        actual_delta = max(0.0, round(target_veg - cur_veg, 2))
         projected_delta_lst = round(actual_delta * cooling_slope, 2)
         projected_lst = round(cur_lst + projected_delta_lst, 2)
         scenarios.append(
