@@ -19,6 +19,7 @@ gee-key.json
 node_modules/
 frontend/dist/
 frontend/.vite/
+*.tsbuildinfo
 
 # Generated reports & uploads
 backend/generated_reports/
