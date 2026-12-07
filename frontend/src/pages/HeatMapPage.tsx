@@ -535,9 +535,6 @@ export function HeatMapPage({
                       ? `${wardDetail.population_density.toLocaleString()}/km²`
                       : "—"}
                   </p>
-                  <p>
-                    <b>Source:</b> {wardDetail.latest_observation.data_source}
-                  </p>
                 </div>
 
                 {(onCompareWard || onAskAiAboutWard) && (

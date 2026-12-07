@@ -279,11 +279,11 @@ export function ReportsPage({ city }: ReportsPageProps) {
               <li>Land Surface Temperature Statistics</li>
               <li>Vegetation &amp; NDVI Correlation Charts</li>
               <li>Heat Hotspot Identification</li>
-              <li>Historical Trends &amp; Missing Periods</li>
+              <li>Historical Trends</li>
               <li>Ward-to-Ward Comparisons</li>
               <li>AI Analytical Insights</li>
               <li>Tailored Mitigation Recommendations</li>
-              <li>Data Sources &amp; Scientific Limitations</li>
+              <li>Urban Heat Context &amp; Scientific Scope</li>
             </ol>
           </CardContent>
         </Card>

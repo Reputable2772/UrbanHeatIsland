@@ -7,7 +7,6 @@ import {
   Map as MapIcon,
   Plus,
   RefreshCw,
-  Satellite,
   Upload,
 } from "lucide-react";
 
@@ -30,7 +29,6 @@ import type {
   DatasetPreviewResponse,
   DatasetUploadOut,
   DatasetUploadResult,
-  SatelliteConnectorOut,
 } from "@/types/api";
 
 interface DataManagementPageProps {
@@ -56,7 +54,6 @@ export function DataManagementPage({
 }: DataManagementPageProps) {
   const [targetCityId, setTargetCityId] = useState<number | "">(selectedCityId ?? "");
   const [uploads, setUploads] = useState<DatasetUploadOut[]>([]);
-  const [connectors, setConnectors] = useState<SatelliteConnectorOut[]>([]);
   const [actionMsg, setActionMsg] = useState<string | null>(null);
   const [actionErr, setActionErr] = useState<string | null>(null);
   const [seeding, setSeeding] = useState(false);
@@ -70,7 +67,6 @@ export function DataManagementPage({
   const [geojsonFile, setGeojsonFile] = useState<File | null>(null);
   const [wardNameProp, setWardNameProp] = useState("ward_name");
   const [wardCodeProp, setWardCodeProp] = useState("ward_code");
-  const [geojsonSource, setGeojsonSource] = useState("Municipal GeoJSON Upload");
   const [geojsonResult, setGeojsonResult] = useState<DatasetUploadResult | null>(null);
   const [geojsonUploading, setGeojsonUploading] = useState(false);
 
@@ -78,8 +74,6 @@ export function DataManagementPage({
   const [csvFile, setCsvFile] = useState<File | null>(null);
   const [csvPreview, setCsvPreview] = useState<DatasetPreviewResponse | null>(null);
   const [columnMapping, setColumnMapping] = useState<Record<string, string>>({});
-  const [csvSource, setCsvSource] = useState("Uploaded Field / CSV");
-  const [csvSensor, setCsvSensor] = useState("Landsat 8/9 + Sentinel-2");
   const [csvResult, setCsvResult] = useState<DatasetUploadResult | null>(null);
   const [csvBusy, setCsvBusy] = useState(false);
 
@@ -91,12 +85,8 @@ export function DataManagementPage({
 
   const refreshLists = async () => {
     try {
-      const [u, c] = await Promise.all([
-        apiClient.listDatasets(),
-        apiClient.getSatelliteConnectors(),
-      ]);
+      const u = await apiClient.listDatasets();
       setUploads(u);
-      setConnectors(c);
     } catch {
       // ignore transient error
     }
@@ -157,7 +147,7 @@ export function DataManagementPage({
         file: geojsonFile,
         wardNameProperty: wardNameProp,
         wardCodeProperty: wardCodeProp,
-        dataSource: geojsonSource,
+        dataSource: "Municipal GeoJSON",
         isDemonstration: false,
       });
       setGeojsonResult(res);
@@ -201,8 +191,7 @@ export function DataManagementPage({
       const res = await apiClient.uploadCsvDataset({
         cityId: Number(targetCityId),
         file: csvFile,
-        dataSource: csvSource,
-        satelliteSensor: csvSensor,
+        dataSource: "CSV Environmental Dataset",
         isDemonstration: false,
         dryRun,
         columnMapping,
@@ -225,7 +214,7 @@ export function DataManagementPage({
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-slate-900">Data Management</h1>
           <p className="mt-1 text-sm text-slate-500">
-            Manage GeoJSON ward boundaries, CSV environmental observations, validation rules, and satellite connectors.
+            Register cities and upload GeoJSON ward boundaries or CSV environmental observations.
           </p>
         </div>
 
@@ -353,10 +342,6 @@ export function DataManagementPage({
                 <Input value={wardCodeProp} onChange={(e) => setWardCodeProp(e.target.value)} />
               </div>
             </div>
-            <div>
-              <label className="mb-1 block font-medium text-slate-600">Source Label</label>
-              <Input value={geojsonSource} onChange={(e) => setGeojsonSource(e.target.value)} />
-            </div>
             <Button
               type="button"
               disabled={!targetCityId || !geojsonFile || geojsonUploading}
@@ -387,17 +372,6 @@ export function DataManagementPage({
               accept=".csv"
               onChange={(e) => handleCsvSelect(e.target.files?.[0] ?? null)}
             />
-
-            <div className="grid grid-cols-2 gap-2">
-              <div>
-                <label className="mb-1 block font-medium text-slate-600">Data Source</label>
-                <Input value={csvSource} onChange={(e) => setCsvSource(e.target.value)} />
-              </div>
-              <div>
-                <label className="mb-1 block font-medium text-slate-600">Satellite / Sensor</label>
-                <Input value={csvSensor} onChange={(e) => setCsvSensor(e.target.value)} />
-              </div>
-            </div>
 
             {csvPreview && (
               <div className="space-y-3 rounded-lg border border-slate-200 bg-slate-50 p-3">
@@ -489,7 +463,7 @@ export function DataManagementPage({
       <Card>
         <CardHeader>
           <CardTitle>Imported Datasets</CardTitle>
-          <CardDescription>Uploaded GeoJSON boundaries and CSV observation imports</CardDescription>
+          <CardDescription>GeoJSON boundaries and CSV observation imports</CardDescription>
         </CardHeader>
         <CardContent>
           <Table>
@@ -497,7 +471,6 @@ export function DataManagementPage({
               <TableRow>
                 <TableHead>File</TableHead>
                 <TableHead>Type</TableHead>
-                <TableHead>Source</TableHead>
                 <TableHead>Records</TableHead>
                 <TableHead>Validation</TableHead>
               </TableRow>
@@ -505,7 +478,7 @@ export function DataManagementPage({
             <TableBody>
               {uploads.length === 0 ? (
                 <TableRow>
-                  <TableCell colSpan={5} className="text-center text-xs text-slate-500">
+                  <TableCell colSpan={4} className="text-center text-xs text-slate-500">
                     No dataset uploads logged yet.
                   </TableCell>
                 </TableRow>
@@ -514,7 +487,6 @@ export function DataManagementPage({
                   <TableRow key={u.upload_id}>
                     <TableCell className="font-medium text-slate-900">{u.filename}</TableCell>
                     <TableCell className="uppercase text-xs">{u.file_type}</TableCell>
-                    <TableCell className="text-xs">{u.data_source}</TableCell>
                     <TableCell>{u.record_count}</TableCell>
                     <TableCell>
                       <Badge variant={u.validation_status === "valid" ? "default" : "warning"}>
@@ -526,41 +498,6 @@ export function DataManagementPage({
               )}
             </TableBody>
           </Table>
-        </CardContent>
-      </Card>
-
-      {/* Satellite Connector Readiness */}
-      <Card>
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2">
-            <Satellite className="h-4 w-4 text-sky-600" />
-            Satellite &amp; Earth Observation Connectors
-          </CardTitle>
-          <CardDescription>
-            Live satellite scenes are only retrieved when external service credentials are configured in <code className="text-slate-700">.env</code>.
-          </CardDescription>
-        </CardHeader>
-        <CardContent className="grid gap-3 md:grid-cols-2">
-          {connectors.map((conn) => (
-            <div key={conn.id} className="rounded-lg border border-slate-200 p-4 text-xs">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <p className="font-semibold text-slate-900">{conn.name}</p>
-                <Badge variant={conn.configured ? "default" : "secondary"}>
-                  {conn.configured ? "Ready" : "Credentials Needed"}
-                </Badge>
-              </div>
-              <div className="mt-2 flex flex-wrap gap-1.5">
-                <Badge variant={conn.provides_lst ? "warning" : "outline"}>
-                  {conn.provides_lst ? "Provides Thermal LST" : "No Thermal LST"}
-                </Badge>
-                <Badge variant={conn.provides_ndvi ? "default" : "outline"}>
-                  {conn.provides_ndvi ? "Provides NDVI" : "No NDVI"}
-                </Badge>
-              </div>
-              <p className="mt-2 text-slate-600">{conn.scientific_notes}</p>
-              <p className="mt-1.5 text-[11px] text-slate-500">{conn.status_message}</p>
-            </div>
-          ))}
         </CardContent>
       </Card>
     </div>
