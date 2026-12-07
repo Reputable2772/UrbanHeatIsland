@@ -34,6 +34,11 @@ export function WardMultiSelect({
     );
   }, [wards, query]);
 
+  const selectedWards = useMemo(
+    () => wards.filter((w) => selectedIds.includes(w.ward_id)),
+    [wards, selectedIds]
+  );
+
   const activeClasses =
     accent === "sky"
       ? "border-sky-600 bg-sky-600 text-white"
@@ -41,6 +46,24 @@ export function WardMultiSelect({
 
   return (
     <div className="space-y-2.5">
+      {showSearch && selectedWards.length > 0 && (
+        <div className="flex flex-wrap items-center gap-1.5">
+          <span className="text-[11px] font-medium text-slate-500">Selected:</span>
+          {selectedWards.map((w) => (
+            <button
+              key={`sel-${w.ward_id}`}
+              type="button"
+              onClick={() => onToggle(w.ward_id)}
+              className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${activeClasses}`}
+              title="Click to remove"
+            >
+              {w.ward_name}
+              <X className="h-3 w-3 opacity-85" />
+            </button>
+          ))}
+        </div>
+      )}
+
       {showSearch && (
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="relative flex-1 min-w-[210px] max-w-sm">
