@@ -561,17 +561,13 @@ def process_and_import_geojson(
             )
             continue
 
-        # Compute area in sq km using GeoPandas equal-area projection
-        gdf = gpd.GeoDataFrame([{"geometry": geom}], crs="EPSG:4326")
-        area_sq_km = round(float(gdf.to_crs("EPSG:6933").geometry.area.iloc[0]) / 1_000_000.0, 3)
-
         valid_features.append(
             {
                 "ward_name": norm_name,
                 "ward_code": str(props.get(ward_code_property)).strip() if props.get(ward_code_property) else None,
                 "land_use_type": str(props.get("land_use_type")).strip() if props.get("land_use_type") else None,
                 "population_density": float(props["population_density"]) if props.get("population_density") else None,
-                "area_sq_km": area_sq_km,
+                "geom": geom,
                 "geometry": mapping(geom),
                 "centroid": geom.centroid,
             }
@@ -592,6 +588,11 @@ def process_and_import_geojson(
             issues=issues[:100],
             message="No valid ward polygon features found in GeoJSON.",
         )
+
+    # Vectorize equal-area projection across all features once instead of per-feature GeoDataFrames
+    areas_sq_m = gpd.GeoSeries([vf["geom"] for vf in valid_features], crs="EPSG:4326").to_crs("EPSG:6933").area
+    for vf, area_m2 in zip(valid_features, areas_sq_m):
+        vf["area_sq_km"] = round(float(area_m2) / 1_000_000.0, 3)
 
     inserted = 0
     updated = 0
