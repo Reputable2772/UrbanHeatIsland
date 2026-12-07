@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+gee-key.json
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Generated reports & uploads
+backend/generated_reports/
+backend/uploads/

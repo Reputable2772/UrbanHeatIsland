@@ -1,0 +1,629 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-01",
+        "ward_name": "Industrial Corridor West",
+        "land_use_type": "Heavy Industrial & Warehousing",
+        "population_density": 7800.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.42,
+              20.52
+            ],
+            [
+              78.44,
+              20.51927
+            ],
+            [
+              78.46,
+              20.52
+            ],
+            [
+              78.45947,
+              20.54
+            ],
+            [
+              78.46,
+              20.56
+            ],
+            [
+              78.44,
+              20.55927
+            ],
+            [
+              78.42,
+              20.56
+            ],
+            [
+              78.41947,
+              20.54
+            ],
+            [
+              78.42,
+              20.52
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-02",
+        "ward_name": "Central Freight & Rail Yard",
+        "land_use_type": "Logistics & Impervious Transit",
+        "population_density": 9200.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.46,
+              20.52
+            ],
+            [
+              78.48,
+              20.52019
+            ],
+            [
+              78.5,
+              20.52
+            ],
+            [
+              78.49923,
+              20.54
+            ],
+            [
+              78.5,
+              20.56
+            ],
+            [
+              78.48,
+              20.56019
+            ],
+            [
+              78.46,
+              20.56
+            ],
+            [
+              78.45923,
+              20.54
+            ],
+            [
+              78.46,
+              20.52
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-03",
+        "ward_name": "High-Density Commercial Core",
+        "land_use_type": "Dense Commercial & Concrete",
+        "population_density": 21400.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.5,
+              20.52
+            ],
+            [
+              78.52,
+              20.52093
+            ],
+            [
+              78.54,
+              20.52
+            ],
+            [
+              78.54073,
+              20.54
+            ],
+            [
+              78.54,
+              20.56
+            ],
+            [
+              78.52,
+              20.56093
+            ],
+            [
+              78.5,
+              20.56
+            ],
+            [
+              78.50073,
+              20.54
+            ],
+            [
+              78.5,
+              20.52
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-04",
+        "ward_name": "Tech & Mixed Business District",
+        "land_use_type": "Commercial Glass & Asphalt",
+        "population_density": 14600.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.54,
+              20.52
+            ],
+            [
+              78.56,
+              20.52082
+            ],
+            [
+              78.58,
+              20.52
+            ],
+            [
+              78.58058,
+              20.54
+            ],
+            [
+              78.58,
+              20.56
+            ],
+            [
+              78.56,
+              20.56082
+            ],
+            [
+              78.54,
+              20.56
+            ],
+            [
+              78.54058,
+              20.54
+            ],
+            [
+              78.54,
+              20.52
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-05",
+        "ward_name": "Old Market & Bazaar Ward",
+        "land_use_type": "Historic Dense Mixed-Use",
+        "population_density": 24500.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.42,
+              20.48
+            ],
+            [
+              78.44,
+              20.47914
+            ],
+            [
+              78.46,
+              20.48
+            ],
+            [
+              78.46043,
+              20.5
+            ],
+            [
+              78.46,
+              20.52
+            ],
+            [
+              78.44,
+              20.51914
+            ],
+            [
+              78.42,
+              20.52
+            ],
+            [
+              78.42043,
+              20.5
+            ],
+            [
+              78.42,
+              20.48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-06",
+        "ward_name": "Civic & Transit Junction",
+        "land_use_type": "Urban Transit & Institutional",
+        "population_density": 16800.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.46,
+              20.48
+            ],
+            [
+              78.48,
+              20.4791
+            ],
+            [
+              78.5,
+              20.48
+            ],
+            [
+              78.49905,
+              20.5
+            ],
+            [
+              78.5,
+              20.52
+            ],
+            [
+              78.48,
+              20.5191
+            ],
+            [
+              78.46,
+              20.52
+            ],
+            [
+              78.45905,
+              20.5
+            ],
+            [
+              78.46,
+              20.48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-07",
+        "ward_name": "Midtown Residential North",
+        "land_use_type": "Medium-Density Residential",
+        "population_density": 13100.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.5,
+              20.48
+            ],
+            [
+              78.52,
+              20.47989
+            ],
+            [
+              78.54,
+              20.48
+            ],
+            [
+              78.53982,
+              20.5
+            ],
+            [
+              78.54,
+              20.52
+            ],
+            [
+              78.52,
+              20.51989
+            ],
+            [
+              78.5,
+              20.52
+            ],
+            [
+              78.49982,
+              20.5
+            ],
+            [
+              78.5,
+              20.48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-08",
+        "ward_name": "Peri-Urban Expansion East",
+        "land_use_type": "Rapidly Developing Peri-Urban",
+        "population_density": 8400.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.54,
+              20.48
+            ],
+            [
+              78.56,
+              20.48078
+            ],
+            [
+              78.58,
+              20.48
+            ],
+            [
+              78.581,
+              20.5
+            ],
+            [
+              78.58,
+              20.52
+            ],
+            [
+              78.56,
+              20.52078
+            ],
+            [
+              78.54,
+              20.52
+            ],
+            [
+              78.541,
+              20.5
+            ],
+            [
+              78.54,
+              20.48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-09",
+        "ward_name": "Riverfront Promenade Ward",
+        "land_use_type": "Waterfront & Mixed Residential",
+        "population_density": 10200.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.42,
+              20.44
+            ],
+            [
+              78.44,
+              20.44027
+            ],
+            [
+              78.46,
+              20.44
+            ],
+            [
+              78.46099,
+              20.46
+            ],
+            [
+              78.46,
+              20.48
+            ],
+            [
+              78.44,
+              20.48027
+            ],
+            [
+              78.42,
+              20.48
+            ],
+            [
+              78.42099,
+              20.46
+            ],
+            [
+              78.42,
+              20.44
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-10",
+        "ward_name": "Botanical Parklands",
+        "land_use_type": "Urban Forest & Protected Park",
+        "population_density": 3200.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.46,
+              20.44
+            ],
+            [
+              78.48,
+              20.43933
+            ],
+            [
+              78.5,
+              20.44
+            ],
+            [
+              78.49974,
+              20.46
+            ],
+            [
+              78.5,
+              20.48
+            ],
+            [
+              78.48,
+              20.47933
+            ],
+            [
+              78.46,
+              20.48
+            ],
+            [
+              78.45974,
+              20.46
+            ],
+            [
+              78.46,
+              20.44
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-11",
+        "ward_name": "Lakeside Wetland Reserve",
+        "land_use_type": "Wetland & Riparian Buffer",
+        "population_density": 4100.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.5,
+              20.44
+            ],
+            [
+              78.52,
+              20.43901
+            ],
+            [
+              78.54,
+              20.44
+            ],
+            [
+              78.53907,
+              20.46
+            ],
+            [
+              78.54,
+              20.48
+            ],
+            [
+              78.52,
+              20.47901
+            ],
+            [
+              78.5,
+              20.48
+            ],
+            [
+              78.49907,
+              20.46
+            ],
+            [
+              78.5,
+              20.44
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "VRD-12",
+        "ward_name": "Greenbelt Garden Suburb",
+        "land_use_type": "Low-Density Leafy Residential",
+        "population_density": 6900.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.54,
+              20.44
+            ],
+            [
+              78.56,
+              20.4396
+            ],
+            [
+              78.58,
+              20.44
+            ],
+            [
+              78.58049,
+              20.46
+            ],
+            [
+              78.58,
+              20.48
+            ],
+            [
+              78.56,
+              20.4796
+            ],
+            [
+              78.54,
+              20.48
+            ],
+            [
+              78.54049,
+              20.46
+            ],
+            [
+              78.54,
+              20.44
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

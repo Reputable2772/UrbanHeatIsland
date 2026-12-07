@@ -1,0 +1,181 @@
+import { useCallback, useEffect, useState } from "react";
+import { apiClient } from "@/api/client";
+import { Sidebar } from "@/components/layout/Sidebar";
+import { Topbar } from "@/components/layout/Topbar";
+import { AIAnalystPage } from "@/pages/AIAnalystPage";
+import { DataManagementPage } from "@/pages/DataManagementPage";
+import { HeatMapPage } from "@/pages/HeatMapPage";
+import { HistoricalTrendsPage } from "@/pages/HistoricalTrendsPage";
+import { OverviewPage } from "@/pages/OverviewPage";
+import { ReportsPage } from "@/pages/ReportsPage";
+import { SettingsPage } from "@/pages/SettingsPage";
+import { WardAnalysisPage } from "@/pages/WardAnalysisPage";
+import type { CityOut, DashboardResponse, NavPageId, SystemStatusResponse } from "@/types/api";
+
+export function App() {
+  const [activePage, setActivePage] = useState<NavPageId>("overview");
+  const [mobileNavOpen, setMobileNavOpen] = useState(false);
+
+  const [cities, setCities] = useState<CityOut[]>([]);
+  const [selectedCityId, setSelectedCityId] = useState<number | null>(null);
+  const [startDate, setStartDate] = useState("");
+  const [endDate, setEndDate] = useState("");
+  const [dataVersion, setDataVersion] = useState(0);
+
+  const [dashboard, setDashboard] = useState<DashboardResponse | null>(null);
+  const [dashboardLoading, setDashboardLoading] = useState(false);
+  const [dashboardError, setDashboardError] = useState<string | null>(null);
+
+  const [systemStatus, setSystemStatus] = useState<SystemStatusResponse | null>(null);
+
+  const loadCitiesAndStatus = useCallback(async () => {
+    try {
+      const [cityList, sys] = await Promise.all([
+        apiClient.getCities(),
+        apiClient.getSystemStatus(),
+      ]);
+      setCities(cityList);
+      setSystemStatus(sys);
+      setSelectedCityId((prev) => {
+        if (prev && cityList.some((c) => c.city_id === prev)) return prev;
+        return cityList.length > 0 ? cityList[0].city_id : null;
+      });
+      setDataVersion((v) => v + 1);
+    } catch (err) {
+      setDashboardError(err instanceof Error ? err.message : "Failed to connect to API");
+    }
+  }, []);
+
+  useEffect(() => {
+    loadCitiesAndStatus();
+  }, [loadCitiesAndStatus]);
+
+  useEffect(() => {
+    if (!selectedCityId) {
+      setDashboard(null);
+      return;
+    }
+    let active = true;
+    setDashboardLoading(true);
+    setDashboardError(null);
+    apiClient
+      .getDashboard(selectedCityId, {
+        startDate: startDate || undefined,
+        endDate: endDate || undefined,
+      })
+      .then((res) => {
+        if (!active) return;
+        setDashboard(res);
+      })
+      .catch((err) => {
+        if (!active) return;
+        setDashboardError(err instanceof Error ? err.message : "Failed to load city dashboard");
+      })
+      .finally(() => {
+        if (active) setDashboardLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [selectedCityId, startDate, endDate, dataVersion]);
+
+  const renderPage = () => {
+    switch (activePage) {
+      case "overview":
+        return (
+          <OverviewPage
+            dashboard={dashboard}
+            loading={dashboardLoading}
+            error={dashboardError}
+            onGoToSettings={() => setActivePage("settings")}
+            onGoToDataManagement={() => setActivePage("data-management")}
+            onResetDates={() => {
+              setStartDate("");
+              setEndDate("");
+            }}
+          />
+        );
+      case "heatmap":
+        return (
+          <HeatMapPage
+            cityId={selectedCityId}
+            globalStartDate={startDate}
+            globalEndDate={endDate}
+          />
+        );
+      case "data-management":
+        return (
+          <DataManagementPage
+            cities={cities}
+            selectedCityId={selectedCityId}
+            onDataUpdated={loadCitiesAndStatus}
+          />
+        );
+      case "wards":
+        return (
+          <WardAnalysisPage
+            cityId={selectedCityId}
+            globalStartDate={startDate}
+            globalEndDate={endDate}
+          />
+        );
+      case "historical":
+        return (
+          <HistoricalTrendsPage
+            cityId={selectedCityId}
+            globalStartDate={startDate}
+            globalEndDate={endDate}
+          />
+        );
+      case "ai-analyst":
+        return (
+          <AIAnalystPage
+            city={cities.find((c) => c.city_id === selectedCityId) ?? null}
+          />
+        );
+      case "reports":
+        return (
+          <ReportsPage
+            city={cities.find((c) => c.city_id === selectedCityId) ?? null}
+            globalStartDate={startDate}
+            globalEndDate={endDate}
+          />
+        );
+      case "settings":
+        return <SettingsPage status={systemStatus} />;
+    }
+  };
+
+  return (
+    <div className="flex min-h-screen bg-slate-50 text-slate-900">
+      <Sidebar
+        activePage={activePage}
+        onNavigate={setActivePage}
+        mobileOpen={mobileNavOpen}
+        onCloseMobile={() => setMobileNavOpen(false)}
+      />
+
+      <div className="flex min-w-0 flex-1 flex-col">
+        <Topbar
+          cities={cities}
+          selectedCityId={selectedCityId}
+          onSelectCity={setSelectedCityId}
+          startDate={startDate}
+          endDate={endDate}
+          onChangeStartDate={setStartDate}
+          onChangeEndDate={setEndDate}
+          onResetDates={() => {
+            setStartDate("");
+            setEndDate("");
+          }}
+          notifications={systemStatus?.notifications ?? []}
+          onOpenMobileNav={() => setMobileNavOpen(true)}
+        />
+
+        <main className="mx-auto w-full max-w-7xl flex-1 p-4 sm:p-6 lg:p-8">{renderPage()}</main>
+      </div>
+    </div>
+  );
+}
+
+export default App;

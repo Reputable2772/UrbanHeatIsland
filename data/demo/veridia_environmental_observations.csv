@@ -1,0 +1,169 @@
+ward_code,ward_name,observation_date,average_lst,maximum_lst,minimum_lst,ndvi,vegetation_percentage,data_source,satellite_sensor,is_demonstration
+VRD-01,Industrial Corridor West,2023-01-15,35.84,39.64,32.74,0.114,7.8,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2023-01-15,34.78,38.58,31.68,0.135,9.57,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2023-01-15,33.37,37.17,30.27,0.166,12.27,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2023-01-15,31.35,34.65,28.25,0.25,18.2,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2023-01-15,32.82,36.62,29.72,0.146,10.82,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2023-01-15,31.93,35.23,28.83,0.218,15.81,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2023-01-15,29.61,32.91,26.51,0.333,25.79,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2023-01-15,30.94,34.24,27.84,0.26,19.76,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2023-01-15,26.68,29.98,23.58,0.437,34.74,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2023-01-15,24.06,27.36,20.66,0.634,56.16,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2023-01-15,24.75,28.05,21.35,0.572,49.4,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2023-01-15,26.03,29.33,22.63,0.51,42.85,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2023-03-15,40.23,44.03,37.13,0.106,7.2,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2023-03-15,39.25,43.05,36.15,0.125,8.83,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2023-03-15,38.16,41.96,35.06,0.154,11.33,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2023-03-15,36.48,39.78,33.38,0.23,16.8,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2023-03-15,38.03,41.83,34.93,0.134,9.98,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2023-03-15,36.91,40.21,33.81,0.202,14.59,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2023-03-15,34.23,37.53,31.13,0.307,23.81,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2023-03-15,35.33,38.63,32.23,0.24,18.24,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2023-03-15,31.15,34.45,28.05,0.403,32.06,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2023-03-15,28.87,32.17,25.47,0.586,51.84,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2023-03-15,29.88,33.18,26.48,0.528,45.6,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2023-03-15,31.24,34.54,27.84,0.47,39.55,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2023-05-15,44.81,48.61,41.71,0.097,6.6,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2023-05-15,44.12,47.92,41.02,0.114,8.1,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2023-05-15,43.05,46.85,39.95,0.141,10.38,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2023-05-15,41.08,44.38,37.98,0.211,15.4,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2023-05-15,42.28,46.08,39.18,0.123,9.15,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2023-05-15,40.99,44.29,37.89,0.185,13.38,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2023-05-15,38.46,41.76,35.36,0.282,21.82,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2023-05-15,39.91,43.21,36.81,0.22,16.72,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2023-05-15,36.03,39.33,32.93,0.37,29.39,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2023-05-15,33.75,37.05,30.35,0.537,47.52,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2023-05-15,34.48,37.78,31.08,0.484,41.8,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2023-05-15,35.48,38.78,32.08,0.431,36.26,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2023-09-15,38.49,42.29,35.39,0.123,8.4,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2023-09-15,37.45,41.25,34.35,0.146,10.3,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2023-09-15,36.31,40.11,33.21,0.179,13.22,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2023-09-15,34.61,37.91,31.51,0.269,19.6,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2023-09-15,36.2,40.0,33.1,0.157,11.65,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2023-09-15,35.14,38.44,32.04,0.235,17.02,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2023-09-15,32.5,35.8,29.4,0.358,27.78,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2023-09-15,33.58,36.88,30.48,0.28,21.28,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2023-09-15,29.35,32.65,26.25,0.47,37.41,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2023-09-15,27.01,30.31,23.61,0.683,60.48,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2023-09-15,28.01,31.31,24.61,0.616,53.2,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2023-09-15,29.4,32.7,26.0,0.549,46.14,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2023-11-15,36.85,40.65,33.75,0.118,8.03,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2023-11-15,36.16,39.96,33.06,0.139,9.84,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2023-11-15,35.13,38.93,32.03,0.171,12.63,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2023-11-15,33.22,36.52,30.12,0.257,18.73,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2023-11-15,34.45,38.25,31.35,0.15,11.13,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2023-11-15,33.14,36.44,30.04,0.225,16.26,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2023-11-15,30.55,33.85,27.45,0.342,26.54,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2023-11-15,31.95,35.25,28.85,0.268,20.33,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2023-11-15,28.06,31.36,24.96,0.449,35.74,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2023-11-15,25.83,29.13,22.43,0.653,57.78,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2023-11-15,26.62,29.92,23.22,0.589,50.83,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2023-11-15,27.65,30.95,24.25,0.524,44.08,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2024-01-15,36.29,40.09,33.19,0.109,7.29,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2024-01-15,35.13,38.93,32.03,0.131,9.17,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2024-01-15,33.77,37.57,30.67,0.161,11.81,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2024-01-15,31.85,35.15,28.75,0.243,17.63,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2024-01-15,33.12,36.92,30.02,0.142,10.47,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2024-01-15,32.18,35.48,29.08,0.215,15.52,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2024-01-15,29.81,33.11,26.71,0.33,25.56,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2024-01-15,31.59,34.89,28.49,0.252,19.02,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2024-01-15,26.78,30.08,23.68,0.436,34.62,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2024-01-15,24.11,27.41,20.71,0.634,56.1,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2024-01-15,24.83,28.13,21.43,0.571,49.31,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2024-01-15,26.15,29.45,22.75,0.508,42.71,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2024-03-15,40.68,44.48,37.58,0.1,6.72,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2024-03-15,39.6,43.4,36.5,0.121,8.46,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2024-03-15,38.56,42.36,35.46,0.149,10.91,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2024-03-15,36.98,40.28,33.88,0.225,16.27,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2024-03-15,38.33,42.13,35.23,0.131,9.67,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2024-03-15,37.16,40.46,34.06,0.199,14.33,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2024-03-15,34.43,37.73,31.33,0.305,23.6,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2024-03-15,35.98,39.28,32.88,0.233,17.55,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2024-03-15,31.25,34.55,28.15,0.402,31.96,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2024-03-15,28.92,32.22,25.52,0.585,51.79,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2024-03-15,29.96,33.26,26.56,0.527,45.52,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2024-03-15,31.36,34.66,27.96,0.469,39.43,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2024-05-15,45.26,49.06,42.16,0.092,6.16,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2024-05-15,44.47,48.27,41.37,0.111,7.76,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2024-05-15,43.45,47.25,40.35,0.137,10.0,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2024-05-15,41.58,44.88,38.48,0.206,14.92,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2024-05-15,42.58,46.38,39.48,0.12,8.86,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2024-05-15,41.24,44.54,38.14,0.182,13.13,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2024-05-15,38.66,41.96,35.56,0.279,21.63,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2024-05-15,40.56,43.86,37.46,0.213,16.09,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2024-05-15,36.13,39.43,33.03,0.369,29.3,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2024-05-15,33.8,37.1,30.4,0.536,47.47,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2024-05-15,34.56,37.86,31.16,0.483,41.72,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2024-05-15,35.6,38.9,32.2,0.43,36.14,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2024-07-15,38.4,42.2,35.3,0.114,7.64,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2024-07-15,37.3,41.1,34.2,0.137,9.61,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2024-07-15,35.93,39.73,32.83,0.169,12.38,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2024-07-15,33.97,37.27,30.87,0.255,18.48,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2024-07-15,35.18,38.98,32.08,0.149,10.98,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2024-07-15,34.21,37.51,31.11,0.226,16.27,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2024-07-15,31.87,35.17,28.77,0.346,26.79,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2024-07-15,33.7,37.0,30.6,0.264,19.93,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2024-07-15,28.94,32.24,25.84,0.456,36.29,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2024-07-15,26.28,29.58,22.88,0.664,58.8,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2024-07-15,26.95,30.25,23.55,0.598,51.68,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2024-07-15,28.2,31.5,24.8,0.533,44.76,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2024-11-15,37.3,41.1,34.2,0.112,7.5,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2024-11-15,36.51,40.31,33.41,0.135,9.43,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2024-11-15,35.53,39.33,32.43,0.166,12.16,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2024-11-15,33.72,37.02,30.62,0.25,18.14,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2024-11-15,34.75,38.55,31.65,0.146,10.77,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2024-11-15,33.39,36.69,30.29,0.221,15.97,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2024-11-15,30.75,34.05,27.65,0.34,26.3,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2024-11-15,32.6,35.9,29.5,0.259,19.56,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2024-11-15,28.16,31.46,25.06,0.448,35.62,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2024-11-15,25.88,29.18,22.48,0.652,57.72,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2024-11-15,26.7,30.0,23.3,0.587,50.73,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2024-11-15,27.77,31.07,24.37,0.523,43.94,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2025-01-15,36.74,40.54,33.64,0.103,6.77,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2025-01-15,35.48,39.28,32.38,0.126,8.77,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2025-01-15,34.17,37.97,31.07,0.156,11.36,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2025-01-15,32.35,35.65,29.25,0.237,17.06,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2025-01-15,33.42,37.22,30.32,0.138,10.13,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2025-01-15,32.43,35.73,29.33,0.212,15.24,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2025-01-15,30.01,33.31,26.91,0.328,25.33,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2025-01-15,32.24,35.54,29.14,0.244,18.27,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2025-01-15,26.88,30.18,23.78,0.434,34.51,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2025-01-15,24.16,27.46,20.76,0.633,56.05,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2025-01-15,24.91,28.21,21.51,0.57,49.22,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2025-01-15,26.27,29.57,22.87,0.507,42.57,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2025-03-15,41.13,44.93,38.03,0.095,6.25,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2025-03-15,39.95,43.75,36.85,0.117,8.09,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2025-03-15,38.96,42.76,35.86,0.144,10.48,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2025-03-15,37.48,40.78,34.38,0.219,15.74,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2025-03-15,38.63,42.43,35.53,0.127,9.35,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2025-03-15,37.41,40.71,34.31,0.196,14.06,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2025-03-15,34.63,37.93,31.53,0.303,23.39,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2025-03-15,36.63,39.93,33.53,0.225,16.87,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2025-03-15,31.35,34.65,28.25,0.401,31.85,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2025-03-15,28.97,32.27,25.57,0.584,51.73,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2025-03-15,30.04,33.34,26.64,0.526,45.43,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2025-03-15,31.48,34.78,28.08,0.468,39.3,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2025-04-15,44.05,47.85,40.95,0.09,5.92,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2025-04-15,43.08,46.88,39.98,0.111,7.67,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2025-04-15,42.2,46.0,39.1,0.137,9.94,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2025-04-15,40.64,43.94,37.54,0.207,14.92,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2025-04-15,41.6,45.4,38.5,0.121,8.86,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2025-04-15,40.21,43.51,37.11,0.186,13.33,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2025-04-15,37.41,40.71,34.31,0.287,22.17,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2025-04-15,39.56,42.86,36.46,0.213,15.99,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2025-04-15,34.49,37.79,31.39,0.38,30.19,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2025-04-15,32.21,35.51,28.81,0.554,49.04,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2025-04-15,33.2,36.5,29.8,0.499,43.06,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2025-04-15,34.44,37.74,31.04,0.443,37.25,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-01,Industrial Corridor West,2025-05-15,45.71,49.51,42.61,0.087,5.73,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-02,Central Freight & Rail Yard,2025-05-15,44.82,48.62,41.72,0.107,7.42,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-03,High-Density Commercial Core,2025-05-15,43.85,47.65,40.75,0.132,9.61,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-04,Tech & Mixed Business District,2025-05-15,42.08,45.38,38.98,0.201,14.43,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-05,Old Market & Bazaar Ward,2025-05-15,42.88,46.68,39.78,0.117,8.57,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-06,Civic & Transit Junction,2025-05-15,41.49,44.79,38.39,0.18,12.89,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-07,Midtown Residential North,2025-05-15,38.86,42.16,35.76,0.277,21.44,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-08,Peri-Urban Expansion East,2025-05-15,41.21,44.51,38.11,0.206,15.46,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-09,Riverfront Promenade Ward,2025-05-15,36.23,39.53,33.13,0.367,29.2,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-10,Botanical Parklands,2025-05-15,33.85,37.15,30.45,0.536,47.42,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-11,Lakeside Wetland Reserve,2025-05-15,34.64,37.94,31.24,0.482,41.65,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true
+VRD-12,Greenbelt Garden Suburb,2025-05-15,35.72,39.02,32.32,0.429,36.02,Synthetic Demonstration Dataset (Landsat/MODIS-style profile),Synthetic Demo (Not Live Satellite),true

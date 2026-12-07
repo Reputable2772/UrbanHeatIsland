@@ -1,0 +1,21 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: urbanheat-postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: urbanheat
+      POSTGRES_USER: urbanheat
+      POSTGRES_PASSWORD: urbanheat
+    ports:
+      - "5432:5432"
+    volumes:
+      - urbanheat_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U urbanheat -d urbanheat"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  urbanheat_pgdata:
