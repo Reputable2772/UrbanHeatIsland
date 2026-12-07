@@ -60,7 +60,14 @@ class _FakeOpenAIClient:
                 id="call_2",
                 function=SimpleNamespace(
                     name="compare_wards",
-                    arguments=json.dumps({"ward_names": ["Industrial Corridor West", "Botanical Parklands"]}),
+                    arguments=json.dumps(
+                        {
+                            "ward_names": [
+                                "Admin Ward 06 Yerawda - Sangamwadi",
+                                "Admin Ward 01 Aundh",
+                            ]
+                        }
+                    ),
                 ),
             )
             return SimpleNamespace(
@@ -103,7 +110,7 @@ class _FakeOpenAIClient:
 def test_ai_status_and_missing_key_guard():
     client, _ = _make_test_db()
     try:
-        seed_res = client.post("/api/datasets/seed-demo")
+        seed_res = client.post("/api/datasets/seed-default?city_slug=pune")
         city_id = seed_res.json()["city_id"]
 
         st = client.get("/api/ai/status")
@@ -135,7 +142,7 @@ def test_ai_status_and_missing_key_guard():
 def test_ai_tool_calling_loop_and_context_retention():
     client, SessionLocal = _make_test_db()
     try:
-        seed_res = client.post("/api/datasets/seed-demo")
+        seed_res = client.post("/api/datasets/seed-default?city_slug=pune")
         city_id = seed_res.json()["city_id"]
 
         db = SessionLocal()
@@ -150,18 +157,18 @@ def test_ai_tool_calling_loop_and_context_retention():
             openai_client=fake_client,
         )
         assert "identify_hotspots" in res1["tools_used"]
-        assert "Industrial Corridor West" in res1["ai_response"]
+        assert "Yerawda" in res1["ai_response"]
 
         # Turn 2: follow-up comparison retaining turn 1 context
         res2 = run_ai_chat(
             db=db,
             session_id="sess-ctx-1",
-            user_question="Compare it with Botanical Parklands.",
+            user_question="Compare it with Admin Ward 01 Aundh.",
             city_id=city_id,
             openai_client=fake_client,
         )
         assert "compare_wards" in res2["tools_used"]
-        assert "Botanical Parklands" in res2["ai_response"]
+        assert "Aundh" in res2["ai_response"]
 
         # Verify unknown tools are blocked
         blocked = execute_analytical_tool(db, "drop_all_tables", {}, city_id)

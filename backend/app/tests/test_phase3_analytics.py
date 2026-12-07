@@ -31,7 +31,7 @@ def _make_test_client():
 def test_hotspots_vegetation_correlation_and_ward_endpoints():
     client = _make_test_client()
     try:
-        seed_res = client.post("/api/datasets/seed-demo")
+        seed_res = client.post("/api/datasets/seed-default?city_slug=pune")
         assert seed_res.status_code == 200
         city_id = seed_res.json()["city_id"]
 
@@ -39,7 +39,8 @@ def test_hotspots_vegetation_correlation_and_ward_endpoints():
         hs_res = client.get(f"/api/analytics/{city_id}/hotspots")
         assert hs_res.status_code == 200
         hs_body = hs_res.json()
-        assert hs_body["total_wards_evaluated"] == 12
+        assert hs_body["is_demonstration"] is False
+        assert hs_body["total_wards_evaluated"] == 15
         assert hs_body["hotspot_count"] >= 1
         assert "surface skin temperature" in hs_body["scientific_caveat"].lower()
         assert len(hs_body["hotspots"][0]["reasons"]) >= 1
@@ -49,22 +50,22 @@ def test_hotspots_vegetation_correlation_and_ward_endpoints():
         assert hs_filtered.status_code == 200
         assert all(w["average_lst"] >= 43.0 for w in hs_filtered.json()["all_wards_ranked"])
 
-        # Vegetation-temperature correlation
+        # Vegetation-temperature correlation (negative correlation on real Landsat Pune data)
         corr_res = client.get(f"/api/analytics/{city_id}/vegetation-correlation")
         assert corr_res.status_code == 200
         corr_body = corr_res.json()
-        assert corr_body["relationship"]["pearson_r_vegetation_lst"] < -0.8
-        assert corr_body["vegetation_statistics"]["insufficient_vegetation_count"] >= 1
+        assert corr_body["relationship"]["pearson_r_vegetation_lst"] < -0.3
 
         # Variation endpoint
         var_res = client.get(f"/api/analytics/{city_id}/variation")
         assert var_res.status_code == 200
-        assert var_res.json()["spatial_inter_ward_range_lst"] > 5.0
+        assert var_res.json()["spatial_inter_ward_range_lst"] > 3.0
 
         # Multi-ward comparison
         wards = client.get(f"/api/cities/{city_id}/wards").json()
-        w_hot = next(w for w in wards if "Industrial" in w["ward_name"])
-        w_cool = next(w for w in wards if "Botanical" in w["ward_name"])
+        sorted_wards = sorted(wards, key=lambda w: w["latest_average_lst"], reverse=True)
+        w_hot = sorted_wards[0]
+        w_cool = sorted_wards[-1]
 
         cmp_res = client.post(
             "/api/compare-wards",
@@ -75,7 +76,7 @@ def test_hotspots_vegetation_correlation_and_ward_endpoints():
         assert cmp_body["compared_count"] == 2
         assert cmp_body["comparison_summary"]["hottest_ward"] == w_hot["ward_name"]
         assert cmp_body["comparison_summary"]["coolest_ward"] == w_cool["ward_name"]
-        assert cmp_body["comparison_summary"]["temperature_difference_celsius"] > 8.0
+        assert cmp_body["comparison_summary"]["temperature_difference_celsius"] > 3.0
 
         # Ward temperature, vegetation, history endpoints + missing_months check
         t_res = client.get(f"/api/wards/{w_hot['ward_id']}/temperature")
@@ -87,13 +88,13 @@ def test_hotspots_vegetation_correlation_and_ward_endpoints():
 
         h_res = client.get(f"/api/wards/{w_hot['ward_id']}/history")
         assert h_res.status_code == 200
-        assert "2024-08" in h_res.json()["missing_months"]
+        assert "2024-03" in h_res.json()["missing_months"]
 
         multi_hist = client.get(
             f"/api/analytics/{city_id}/history?ward_ids={w_hot['ward_id']},{w_cool['ward_id']}"
         )
         assert multi_hist.status_code == 200
         assert len(multi_hist.json()["ward_summaries"]) == 2
-        assert "2024-08" in multi_hist.json()["missing_months"]
+        assert "2024-03" in multi_hist.json()["missing_months"]
     finally:
         app.dependency_overrides.clear()

@@ -31,7 +31,7 @@ def _make_test_client():
 def test_generate_and_download_city_and_ward_pdf_reports():
     client = _make_test_client()
     try:
-        seed_res = client.post("/api/datasets/seed-demo")
+        seed_res = client.post("/api/datasets/seed-default?city_slug=pune")
         assert seed_res.status_code == 200
         city_id = seed_res.json()["city_id"]
         wards = client.get(f"/api/cities/{city_id}/wards").json()

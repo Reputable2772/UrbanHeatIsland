@@ -30,21 +30,22 @@ def _make_test_client():
     return TestClient(app)
 
 
-def test_seed_demo_and_heatmap_layers():
+def test_seed_real_world_and_heatmap_layers():
     client = _make_test_client()
     try:
-        res = client.post("/api/datasets/seed-demo")
+        res = client.post("/api/datasets/seed-default?city_slug=pune")
         assert res.status_code == 200
         body = res.json()
-        assert body["ward_count"] == 12
+        assert body["ward_count"] == 15
         city_id = body["city_id"]
 
         hm = client.get(f"/api/heatmap/{city_id}")
         assert hm.status_code == 200
         hm_data = hm.json()
-        assert hm_data["ward_count"] == 12
+        assert hm_data["city"]["is_demonstration"] is False
+        assert hm_data["ward_count"] == 15
         assert hm_data["hotspot_count"] >= 1
-        assert len(hm_data["available_dates"]) == 14
+        assert len(hm_data["available_dates"]) == 4
         assert hm_data["feature_collection"]["type"] == "FeatureCollection"
 
         # Filter hotspots only
@@ -59,7 +60,7 @@ def test_seed_demo_and_heatmap_layers():
         first_ward_id = hm_data["feature_collection"]["features"][0]["properties"]["ward_id"]
         ward_res = client.get(f"/api/wards/{first_ward_id}")
         assert ward_res.status_code == 200
-        assert len(ward_res.json()["history"]) == 14
+        assert len(ward_res.json()["history"]) == 4
     finally:
         app.dependency_overrides.clear()
 
