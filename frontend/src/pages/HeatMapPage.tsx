@@ -21,6 +21,7 @@ import {
 } from "recharts";
 
 import { apiClient } from "@/api/client";
+import { AIQuickAdvisor } from "@/components/ai/AIQuickAdvisor";
 import { UrbanHeatMap, type MapLayerMode } from "@/components/map/UrbanHeatMap";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -33,6 +34,7 @@ interface HeatMapPageProps {
   initialWardId?: number | null;
   onCompareWard?: (wardId: number) => void;
   onAskAiAboutWard?: (wardId: number) => void;
+  onAskAi?: (prompt: string, wardId?: number | null) => void;
 }
 
 const LAYER_OPTIONS: Array<{ id: MapLayerMode; label: string }> = [
@@ -48,6 +50,7 @@ export function HeatMapPage({
   initialWardId,
   onCompareWard,
   onAskAiAboutWard,
+  onAskAi,
 }: HeatMapPageProps) {
   const [heatmap, setHeatmap] = useState<HeatmapResponse | null>(null);
   const [cityWards, setCityWards] = useState<WardSummaryOut[]>([]);
@@ -217,6 +220,18 @@ export function HeatMapPage({
           </span>
         </div>
       </div>
+
+      {onAskAi && heatmap?.city && (
+        <AIQuickAdvisor
+          cityName={heatmap.city.city_name}
+          wardId={selectedWardId ?? filterWardId}
+          wardName={
+            allWardOptions.find((w) => w.ward_id === (selectedWardId ?? filterWardId))
+              ?.ward_name ?? null
+          }
+          onAskAi={onAskAi}
+        />
+      )}
 
       {/* Controls & Layer Switcher */}
       <Card>

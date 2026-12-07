@@ -13,12 +13,17 @@ import { WardAnalysisPage } from "@/pages/WardAnalysisPage";
 import type { CityOut, DashboardResponse, NavPageId, SystemStatusResponse } from "@/types/api";
 
 export function App() {
-  const [activePage, setActivePage] = useState<NavPageId>("overview");
+  const [activePage, setActivePage] = useState<NavPageId>("ai-analyst");
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
 
   const [cities, setCities] = useState<CityOut[]>([]);
   const [selectedCityId, setSelectedCityId] = useState<number | null>(null);
   const [focusedWardId, setFocusedWardId] = useState<number | null>(null);
+  const [pendingAiQuestion, setPendingAiQuestion] = useState<{
+    id: number;
+    text: string;
+    wardId?: number | null;
+  } | null>(null);
   const [dataVersion, setDataVersion] = useState(0);
 
   const [dashboard, setDashboard] = useState<DashboardResponse | null>(null);
@@ -75,6 +80,14 @@ export function App() {
     };
   }, [selectedCityId, dataVersion]);
 
+  const handleAskAi = (prompt: string, wardId?: number | null) => {
+    if (wardId !== undefined) {
+      setFocusedWardId(wardId);
+    }
+    setPendingAiQuestion({ id: Date.now(), text: prompt, wardId });
+    setActivePage("ai-analyst");
+  };
+
   const renderPage = () => {
     switch (activePage) {
       case "overview":
@@ -89,6 +102,7 @@ export function App() {
               setFocusedWardId(wardId);
               setActivePage("heatmap");
             }}
+            onAskAi={handleAskAi}
           />
         );
       case "heatmap":
@@ -104,6 +118,7 @@ export function App() {
               setFocusedWardId(wardId);
               setActivePage("ai-analyst");
             }}
+            onAskAi={handleAskAi}
           />
         );
       case "data-management":
@@ -132,6 +147,8 @@ export function App() {
           <AIAnalystPage
             city={cities.find((c) => c.city_id === selectedCityId) ?? null}
             focusedWardId={focusedWardId}
+            pendingQuestion={pendingAiQuestion}
+            onConsumePendingQuestion={() => setPendingAiQuestion(null)}
           />
         );
       case "reports":

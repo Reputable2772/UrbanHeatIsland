@@ -27,6 +27,7 @@ import {
   YAxis,
 } from "recharts";
 
+import { AIQuickAdvisor } from "@/components/ai/AIQuickAdvisor";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import {
@@ -47,6 +48,7 @@ interface OverviewPageProps {
   onGoToSettings: () => void;
   onGoToDataManagement?: () => void;
   onInspectWardOnMap?: (wardId: number) => void;
+  onAskAi?: (prompt: string, wardId?: number | null) => void;
 }
 
 const HOTSPOT_COLORS: Record<string, string> = {
@@ -63,6 +65,7 @@ export function OverviewPage({
   onGoToSettings,
   onGoToDataManagement,
   onInspectWardOnMap,
+  onAskAi,
 }: OverviewPageProps) {
   const [wardQuery, setWardQuery] = useState("");
 
@@ -202,6 +205,8 @@ export function OverviewPage({
           {stats.latest_observation_date ?? "—"})
         </div>
       </div>
+
+      {onAskAi && <AIQuickAdvisor cityName={city.city_name} onAskAi={onAskAi} />}
 
       {/* 7 Required KPI Cards */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

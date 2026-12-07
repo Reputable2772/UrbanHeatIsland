@@ -21,11 +21,11 @@ interface NavItem {
 }
 
 const NAV_ITEMS: NavItem[] = [
+  { id: "ai-analyst", label: "AI Urban Advisor", icon: Bot, phaseBadge: "Core" },
   { id: "overview", label: "Overview", icon: LayoutDashboard },
   { id: "heatmap", label: "Heat Map", icon: Map },
   { id: "wards", label: "Ward Analysis", icon: BarChart3 },
   { id: "historical", label: "Historical Trends", icon: TrendingUp },
-  { id: "ai-analyst", label: "AI Environmental Analyst", icon: Bot },
   { id: "reports", label: "Reports", icon: FileText },
   { id: "data-management", label: "Data Management", icon: Database },
   { id: "settings", label: "Settings", icon: Settings },

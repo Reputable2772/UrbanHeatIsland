@@ -26,9 +26,17 @@ import type {
   WardSummaryOut,
 } from "@/types/api";
 
+interface PendingAIQuestion {
+  id: number;
+  text: string;
+  wardId?: number | null;
+}
+
 interface AIAnalystPageProps {
   city: CityOut | null;
   focusedWardId?: number | null;
+  pendingQuestion?: PendingAIQuestion | null;
+  onConsumePendingQuestion?: () => void;
 }
 
 const SUGGESTED_QUESTIONS = [
@@ -39,7 +47,12 @@ const SUGGESTED_QUESTIONS = [
   "Suggest a tailored environmental cooling strategy for the hottest ward.",
 ];
 
-export function AIAnalystPage({ city, focusedWardId }: AIAnalystPageProps) {
+export function AIAnalystPage({
+  city,
+  focusedWardId,
+  pendingQuestion,
+  onConsumePendingQuestion,
+}: AIAnalystPageProps) {
   const [sessionId, setSessionId] = useState<string>(() => {
     const existing = localStorage.getItem("urbanheat_ai_session");
     if (existing) return existing;
@@ -63,6 +76,7 @@ export function AIAnalystPage({ city, focusedWardId }: AIAnalystPageProps) {
   const [analyzeError, setAnalyzeError] = useState<string | null>(null);
 
   const chatEndRef = useRef<HTMLDivElement | null>(null);
+  const lastConsumedQuestionIdRef = useRef<number | null>(null);
 
   useEffect(() => {
     apiClient.getAiStatus().then(setAiStatus).catch(() => setAiStatus(null));
@@ -86,27 +100,46 @@ export function AIAnalystPage({ city, focusedWardId }: AIAnalystPageProps) {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [turns, sending]);
 
-  const handleSend = async (promptText?: string) => {
+  const handleSend = async (promptText?: string, overrideWardId?: number | null) => {
     const q = (promptText ?? question).trim();
     if (!q || !city || sending) return;
     setSending(true);
     setChatError(null);
     if (!promptText) setQuestion("");
 
+    const targetWardId =
+      overrideWardId !== undefined
+        ? overrideWardId
+        : selectedWardId
+          ? Number(selectedWardId)
+          : null;
+
     try {
       const turn = await apiClient.sendAiChat({
         session_id: sessionId,
         city_id: city.city_id,
-        ward_id: selectedWardId ? Number(selectedWardId) : null,
+        ward_id: targetWardId,
         question: q,
       });
       setTurns((prev) => [...prev, turn]);
     } catch (err) {
-      setChatError(err instanceof Error ? err.message : "Failed to query AI Environmental Analyst");
+      setChatError(err instanceof Error ? err.message : "Failed to query AI Urban Advisor");
     } finally {
       setSending(false);
     }
   };
+
+  useEffect(() => {
+    if (!city || !pendingQuestion) return;
+    if (lastConsumedQuestionIdRef.current === pendingQuestion.id) return;
+    lastConsumedQuestionIdRef.current = pendingQuestion.id;
+    if (pendingQuestion.wardId) {
+      setSelectedWardId(pendingQuestion.wardId);
+    }
+    onConsumePendingQuestion?.();
+    void handleSend(pendingQuestion.text, pendingQuestion.wardId ?? null);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [city, pendingQuestion]);
 
   const handleClearSession = async () => {
     await apiClient.clearAiHistory(sessionId).catch(() => undefined);
@@ -153,7 +186,7 @@ export function AIAnalystPage({ city, focusedWardId }: AIAnalystPageProps) {
         <div>
           <div className="flex flex-wrap items-center gap-2">
             <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-              AI Environmental Analyst
+              AI Urban Advisor
             </h1>
             <Badge variant={aiStatus?.configured ? "default" : "warning"}>
               {aiStatus?.configured
