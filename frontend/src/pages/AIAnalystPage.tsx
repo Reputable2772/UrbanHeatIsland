@@ -195,7 +195,7 @@ export function AIAnalystPage({
             </h1>
             {aiStatus?.configured && (
               <Badge variant="default">
-                {aiStatus.provider ?? "Google Gemini"} ({aiStatus.model})
+                {aiStatus.provider ?? "Google Gemini"}
               </Badge>
             )}
             <Badge variant="secondary">
