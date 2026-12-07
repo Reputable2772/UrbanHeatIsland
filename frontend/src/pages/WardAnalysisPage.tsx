@@ -1,10 +1,11 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   AlertTriangle,
   BarChart3,
   Flame,
   GitCompare,
   Info,
+  Search,
   Trees,
 } from "lucide-react";
 import {
@@ -26,6 +27,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { WardMultiSelect } from "@/components/ui/WardMultiSelect";
 import {
   Table,
   TableBody,
@@ -63,6 +65,7 @@ export function WardAnalysisPage({
   const [minLstFilter, setMinLstFilter] = useState("");
   const [maxLstFilter, setMaxLstFilter] = useState("");
   const [thresholdFilter, setThresholdFilter] = useState("");
+  const [wardSearch, setWardSearch] = useState("");
 
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -143,6 +146,17 @@ export function WardAnalysisPage({
     );
   };
 
+  const filteredHotspotRows = useMemo(() => {
+    const rows = hotspots?.all_wards_ranked ?? [];
+    const q = wardSearch.trim().toLowerCase();
+    if (!q) return rows;
+    return rows.filter(
+      (r) =>
+        r.ward_name.toLowerCase().includes(q) ||
+        (r.ward_code && r.ward_code.toLowerCase().includes(q))
+    );
+  }, [hotspots?.all_wards_ranked, wardSearch]);
+
   if (!cityId) {
     return (
       <Card>
@@ -208,6 +222,18 @@ export function WardAnalysisPage({
               </CardDescription>
             </div>
             <div className="flex flex-wrap items-center gap-2 text-xs">
+              {(hotspots?.all_wards_ranked?.length ?? 0) > 16 && (
+                <div className="relative">
+                  <Search className="pointer-events-none absolute left-2.5 top-2 h-3.5 w-3.5 text-slate-400" />
+                  <Input
+                    type="text"
+                    placeholder="Filter ward..."
+                    value={wardSearch}
+                    onChange={(e) => setWardSearch(e.target.value)}
+                    className="h-8 w-[140px] pl-8 text-xs"
+                  />
+                </div>
+              )}
               <Input
                 type="date"
                 aria-label="Filter hotspot date"
@@ -261,66 +287,68 @@ export function WardAnalysisPage({
           {loading ? (
             <div className="h-48 animate-pulse rounded-lg bg-slate-100" />
           ) : (
-            <Table>
-              <TableHeader>
-                <TableRow>
-                  <TableHead>Rank</TableHead>
-                  <TableHead>Ward</TableHead>
-                  <TableHead>Mean LST</TableHead>
-                  <TableHead>Max LST</TableHead>
-                  <TableHead>Vegetation</TableHead>
-                  <TableHead>Priority Score</TableHead>
-                  <TableHead>Classification</TableHead>
-                  <TableHead>Diagnostic Explanation</TableHead>
-                </TableRow>
-              </TableHeader>
-              <TableBody>
-                {(hotspots?.all_wards_ranked ?? []).map((item) => (
-                  <TableRow key={item.ward_id}>
-                    <TableCell className="font-semibold text-slate-500">
-                      #{item.temperature_rank}
-                    </TableCell>
-                    <TableCell>
-                      <p className="font-medium text-slate-900">{item.ward_name}</p>
-                      <p className="text-[11px] text-slate-500">{item.land_use_type ?? "—"}</p>
-                    </TableCell>
-                    <TableCell className="font-semibold">
-                      {formatTemperature(item.average_lst)}
-                      <span className="block text-[11px] font-normal text-slate-500">
-                        {item.delta_vs_city_mean >= 0 ? "+" : ""}
-                        {item.delta_vs_city_mean.toFixed(1)}°C vs mean
-                      </span>
-                    </TableCell>
-                    <TableCell>{formatTemperature(item.maximum_lst)}</TableCell>
-                    <TableCell>
-                      {formatPercent(item.vegetation_percentage)}
-                      <span className="block text-[11px] text-slate-500">
-                        NDVI {item.ndvi.toFixed(3)}
-                      </span>
-                    </TableCell>
-                    <TableCell className="font-semibold text-slate-900">
-                      {item.priority_score.toFixed(1)} / 100
-                    </TableCell>
-                    <TableCell>
-                      <span
-                        className={`inline-flex rounded-full border px-2 py-0.5 text-xs font-medium ${heatCategoryBadgeClasses(
-                          item.heat_category
-                        )}`}
-                      >
-                        {item.heat_category}
-                      </span>
-                    </TableCell>
-                    <TableCell className="max-w-md text-xs text-slate-600">
-                      <ul className="list-disc space-y-0.5 pl-4">
-                        {item.reasons.slice(0, 2).map((reason, idx) => (
-                          <li key={idx}>{reason}</li>
-                        ))}
-                      </ul>
-                    </TableCell>
+            <div className="max-h-[440px] overflow-y-auto rounded-lg border border-slate-100">
+              <Table>
+                <TableHeader>
+                  <TableRow>
+                    <TableHead>Rank</TableHead>
+                    <TableHead>Ward</TableHead>
+                    <TableHead>Mean LST</TableHead>
+                    <TableHead>Max LST</TableHead>
+                    <TableHead>Vegetation</TableHead>
+                    <TableHead>Priority Score</TableHead>
+                    <TableHead>Classification</TableHead>
+                    <TableHead>Diagnostic Explanation</TableHead>
                   </TableRow>
-                ))}
-              </TableBody>
-            </Table>
+                </TableHeader>
+                <TableBody>
+                  {filteredHotspotRows.map((item) => (
+                    <TableRow key={item.ward_id}>
+                      <TableCell className="font-semibold text-slate-500">
+                        #{item.temperature_rank}
+                      </TableCell>
+                      <TableCell>
+                        <p className="font-medium text-slate-900">{item.ward_name}</p>
+                        <p className="text-[11px] text-slate-500">{item.land_use_type ?? item.ward_code ?? "—"}</p>
+                      </TableCell>
+                      <TableCell className="font-semibold">
+                        {formatTemperature(item.average_lst)}
+                        <span className="block text-[11px] font-normal text-slate-500">
+                          {item.delta_vs_city_mean >= 0 ? "+" : ""}
+                          {item.delta_vs_city_mean.toFixed(1)}°C vs mean
+                        </span>
+                      </TableCell>
+                      <TableCell>{formatTemperature(item.maximum_lst)}</TableCell>
+                      <TableCell>
+                        {formatPercent(item.vegetation_percentage)}
+                        <span className="block text-[11px] text-slate-500">
+                          NDVI {item.ndvi.toFixed(3)}
+                        </span>
+                      </TableCell>
+                      <TableCell className="font-semibold text-slate-900">
+                        {item.priority_score.toFixed(1)} / 100
+                      </TableCell>
+                      <TableCell>
+                        <span
+                          className={`inline-flex rounded-full border px-2 py-0.5 text-xs font-medium ${heatCategoryBadgeClasses(
+                            item.heat_category
+                          )}`}
+                        >
+                          {item.heat_category}
+                        </span>
+                      </TableCell>
+                      <TableCell className="max-w-md text-xs text-slate-600">
+                        <ul className="list-disc space-y-0.5 pl-4">
+                          {item.reasons.slice(0, 2).map((reason, idx) => (
+                            <li key={idx}>{reason}</li>
+                          ))}
+                        </ul>
+                      </TableCell>
+                    </TableRow>
+                  ))}
+                </TableBody>
+              </Table>
+            </div>
           )}
         </CardContent>
       </Card>
@@ -337,25 +365,13 @@ export function WardAnalysisPage({
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
-          <div className="flex flex-wrap gap-2">
-            {wards.map((w) => {
-              const active = selectedCompareIds.includes(w.ward_id);
-              return (
-                <button
-                  key={w.ward_id}
-                  type="button"
-                  onClick={() => toggleCompareWard(w.ward_id)}
-                  className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
-                    active
-                      ? "border-emerald-600 bg-emerald-600 text-white"
-                      : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
-                  }`}
-                >
-                  {w.ward_name}
-                </button>
-              );
-            })}
-          </div>
+          <WardMultiSelect
+            wards={wards}
+            selectedIds={selectedCompareIds}
+            onToggle={toggleCompareWard}
+            maxSelected={5}
+            accent="emerald"
+          />
 
           {comparison && (
             <div className="space-y-4">
@@ -503,7 +519,7 @@ export function WardAnalysisPage({
               {(correlation?.vegetation_statistics.insufficient_vegetation_wards ?? []).length === 0 ? (
                 <p className="text-slate-500">No wards below the 15% threshold.</p>
               ) : (
-                <ul className="space-y-1.5">
+                <ul className="max-h-64 space-y-1.5 overflow-y-auto pr-1">
                   {correlation?.vegetation_statistics.insufficient_vegetation_wards.map((w) => (
                     <li
                       key={w.ward_id}

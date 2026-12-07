@@ -18,6 +18,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { WardMultiSelect } from "@/components/ui/WardMultiSelect";
 import {
   Table,
   TableBody,
@@ -196,25 +197,13 @@ export function HistoricalTrendsPage({
             )}
           </div>
 
-          <div className="flex flex-wrap gap-2">
-            {wards.map((w) => {
-              const active = selectedWardIds.includes(w.ward_id);
-              return (
-                <button
-                  key={w.ward_id}
-                  type="button"
-                  onClick={() => toggleWard(w.ward_id)}
-                  className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
-                    active
-                      ? "border-sky-600 bg-sky-600 text-white"
-                      : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
-                  }`}
-                >
-                  {w.ward_name}
-                </button>
-              );
-            })}
-          </div>
+          <WardMultiSelect
+            wards={wards}
+            selectedIds={selectedWardIds}
+            onToggle={toggleWard}
+            maxSelected={5}
+            accent="sky"
+          />
         </CardContent>
       </Card>
 
@@ -389,48 +378,50 @@ export function HistoricalTrendsPage({
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <Table>
-                <TableHeader>
-                  <TableRow>
-                    <TableHead>Ward</TableHead>
-                    <TableHead>Records</TableHead>
-                    <TableHead>Earliest Obs</TableHead>
-                    <TableHead>Latest Obs</TableHead>
-                    <TableHead>LST Change</TableHead>
-                    <TableHead>Vegetation Change</TableHead>
-                  </TableRow>
-                </TableHeader>
-                <TableBody>
-                  {history.ward_summaries.map((ws) => (
-                    <TableRow key={ws.ward_id}>
-                      <TableCell className="font-medium text-slate-900">{ws.ward_name}</TableCell>
-                      <TableCell>{ws.observation_count}</TableCell>
-                      <TableCell className="text-xs">
-                        {formatTemperature(ws.earliest_lst)} ({ws.earliest_date})
-                      </TableCell>
-                      <TableCell className="text-xs">
-                        {formatTemperature(ws.latest_lst)} ({ws.latest_date})
-                      </TableCell>
-                      <TableCell
-                        className={`font-semibold ${
-                          ws.lst_change > 0 ? "text-red-600" : "text-emerald-700"
-                        }`}
-                      >
-                        {ws.lst_change >= 0 ? "+" : ""}
-                        {ws.lst_change.toFixed(2)}°C
-                      </TableCell>
-                      <TableCell
-                        className={`font-semibold ${
-                          ws.vegetation_change_pct < 0 ? "text-orange-600" : "text-emerald-700"
-                        }`}
-                      >
-                        {ws.vegetation_change_pct >= 0 ? "+" : ""}
-                        {formatPercent(ws.vegetation_change_pct)}
-                      </TableCell>
+              <div className="max-h-[380px] overflow-y-auto rounded-lg border border-slate-100">
+                <Table>
+                  <TableHeader>
+                    <TableRow>
+                      <TableHead>Ward</TableHead>
+                      <TableHead>Records</TableHead>
+                      <TableHead>Earliest Obs</TableHead>
+                      <TableHead>Latest Obs</TableHead>
+                      <TableHead>LST Change</TableHead>
+                      <TableHead>Vegetation Change</TableHead>
                     </TableRow>
-                  ))}
-                </TableBody>
-              </Table>
+                  </TableHeader>
+                  <TableBody>
+                    {history.ward_summaries.map((ws) => (
+                      <TableRow key={ws.ward_id}>
+                        <TableCell className="font-medium text-slate-900">{ws.ward_name}</TableCell>
+                        <TableCell>{ws.observation_count}</TableCell>
+                        <TableCell className="text-xs">
+                          {formatTemperature(ws.earliest_lst)} ({ws.earliest_date})
+                        </TableCell>
+                        <TableCell className="text-xs">
+                          {formatTemperature(ws.latest_lst)} ({ws.latest_date})
+                        </TableCell>
+                        <TableCell
+                          className={`font-semibold ${
+                            ws.lst_change > 0 ? "text-red-600" : "text-emerald-700"
+                          }`}
+                        >
+                          {ws.lst_change >= 0 ? "+" : ""}
+                          {ws.lst_change.toFixed(2)}°C
+                        </TableCell>
+                        <TableCell
+                          className={`font-semibold ${
+                            ws.vegetation_change_pct < 0 ? "text-orange-600" : "text-emerald-700"
+                          }`}
+                        >
+                          {ws.vegetation_change_pct >= 0 ? "+" : ""}
+                          {formatPercent(ws.vegetation_change_pct)}
+                        </TableCell>
+                      </TableRow>
+                    ))}
+                  </TableBody>
+                </Table>
+              </div>
             </CardContent>
           </Card>
         </>

@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Select } from "@/components/ui/select";
+import { WardMultiSelect } from "@/components/ui/WardMultiSelect";
 import {
   Table,
   TableBody,
@@ -222,25 +223,13 @@ export function ReportsPage({ city, globalStartDate, globalEndDate }: ReportsPag
                   <label className="mb-1.5 block font-medium text-slate-700">
                     {reportType === "single_ward" ? "Select Ward" : "Select Wards (2+ recommended)"}
                   </label>
-                  <div className="flex flex-wrap gap-2">
-                    {wards.map((w) => {
-                      const active = selectedWardIds.includes(w.ward_id);
-                      return (
-                        <button
-                          key={w.ward_id}
-                          type="button"
-                          onClick={() => toggleWard(w.ward_id)}
-                          className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
-                            active
-                              ? "border-emerald-600 bg-emerald-600 text-white"
-                              : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
-                          }`}
-                        >
-                          {w.ward_name}
-                        </button>
-                      );
-                    })}
-                  </div>
+                  <WardMultiSelect
+                    wards={wards}
+                    selectedIds={selectedWardIds}
+                    onToggle={toggleWard}
+                    maxSelected={reportType === "single_ward" ? 1 : undefined}
+                    accent="emerald"
+                  />
                 </div>
               )}
 

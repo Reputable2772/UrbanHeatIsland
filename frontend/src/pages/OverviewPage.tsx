@@ -1,9 +1,11 @@
+import { useMemo, useState } from "react";
 import {
   AlertTriangle,
   CalendarClock,
   Flame,
   Info,
   Layers,
+  Search,
   Thermometer,
   ThermometerSnowflake,
   ThermometerSun,
@@ -27,6 +29,7 @@ import {
 
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
 import {
   Table,
   TableBody,
@@ -62,6 +65,21 @@ export function OverviewPage({
   onGoToDataManagement,
   onResetDates,
 }: OverviewPageProps) {
+  const [wardQuery, setWardQuery] = useState("");
+
+  const vegetationBarData = useMemo(() => {
+    const items = dashboard?.vegetation_chart ?? [];
+    if (items.length <= 24) return items;
+    return [...items.slice(0, 12), ...items.slice(-12)];
+  }, [dashboard?.vegetation_chart]);
+
+  const filteredRanking = useMemo(() => {
+    const rows = dashboard?.ward_ranking ?? [];
+    const q = wardQuery.trim().toLowerCase();
+    if (!q) return rows;
+    return rows.filter((w) => w.ward_name.toLowerCase().includes(q));
+  }, [dashboard?.ward_ranking, wardQuery]);
+
   if (loading) {
     return (
       <div className="space-y-4">
@@ -115,7 +133,7 @@ export function OverviewPage({
                 <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-600">
                   {isFilteredOut && dashboard
                     ? `${dashboard.city.city_name} has ${dashboard.city.observation_count} stored observations (latest observation date: ${dashboard.city.latest_observation_date ?? "—"}), but none fall within ${dashboard.date_filter_start ?? "earliest"} to ${dashboard.date_filter_end ?? "latest"}. Clear the top-bar date filter to inspect all records.`
-                    : "Upload ward GeoJSON boundaries and CSV observations in Data Management, or reset the synthetic demonstration dataset."}
+                    : "Upload ward GeoJSON boundaries and CSV observations in Data Management, or reload the default real-world cities."}
                 </p>
               </div>
             </div>
@@ -376,11 +394,15 @@ export function OverviewPage({
         <Card>
           <CardHeader>
             <CardTitle>Vegetation Coverage by Ward</CardTitle>
-            <CardDescription>Canopy &amp; green cover percentage alongside mean LST</CardDescription>
+            <CardDescription>
+              {dashboard.vegetation_chart.length > 24
+                ? `Showing 12 highest & 12 lowest vegetation wards of ${dashboard.vegetation_chart.length}`
+                : "Canopy & green cover percentage alongside mean LST"}
+            </CardDescription>
           </CardHeader>
           <CardContent className="h-80">
             <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={dashboard.vegetation_chart} margin={{ bottom: 24 }}>
+              <BarChart data={vegetationBarData} margin={{ bottom: 24 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                 <XAxis
                   dataKey="ward_name"
@@ -448,45 +470,64 @@ export function OverviewPage({
       {/* Ward Ranking & Insights */}
       <div className="grid gap-6 lg:grid-cols-3">
         <Card className="lg:col-span-2">
-          <CardHeader>
-            <CardTitle>Ward Temperature Ranking</CardTitle>
-            <CardDescription>Ordered from highest to lowest mean Land Surface Temperature</CardDescription>
+          <CardHeader className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <CardTitle>Ward Temperature Ranking</CardTitle>
+              <CardDescription>
+                Ordered from highest to lowest mean LST ({filteredRanking.length} of{" "}
+                {dashboard.ward_ranking.length} wards)
+              </CardDescription>
+            </div>
+            {dashboard.ward_ranking.length > 16 && (
+              <div className="relative w-full sm:w-56">
+                <Search className="pointer-events-none absolute left-2.5 top-2.5 h-3.5 w-3.5 text-slate-400" />
+                <Input
+                  type="text"
+                  value={wardQuery}
+                  onChange={(e) => setWardQuery(e.target.value)}
+                  placeholder="Filter wards..."
+                  className="h-8 pl-8 text-xs"
+                />
+              </div>
+            )}
           </CardHeader>
           <CardContent>
-            <Table>
-              <TableHeader>
-                <TableRow>
-                  <TableHead>Rank</TableHead>
-                  <TableHead>Ward</TableHead>
-                  <TableHead>Mean LST</TableHead>
-                  <TableHead>Max LST</TableHead>
-                  <TableHead>Vegetation</TableHead>
-                  <TableHead>NDVI</TableHead>
-                  <TableHead>Category</TableHead>
-                </TableRow>
-              </TableHeader>
-              <TableBody>
-                {dashboard.ward_ranking.map((ward, idx) => (
-                  <TableRow key={ward.ward_id}>
-                    <TableCell className="font-medium text-slate-500">#{idx + 1}</TableCell>
-                    <TableCell className="font-medium text-slate-900">{ward.ward_name}</TableCell>
-                    <TableCell className="font-semibold">{formatTemperature(ward.average_lst)}</TableCell>
-                    <TableCell>{formatTemperature(ward.maximum_lst)}</TableCell>
-                    <TableCell>{formatPercent(ward.vegetation_percentage)}</TableCell>
-                    <TableCell>{ward.ndvi.toFixed(3)}</TableCell>
-                    <TableCell>
-                      <span
-                        className={`inline-flex rounded-full border px-2 py-0.5 text-xs font-medium ${heatCategoryBadgeClasses(
-                          ward.heat_category
-                        )}`}
-                      >
-                        {ward.heat_category}
-                      </span>
-                    </TableCell>
+            <div className="max-h-[420px] overflow-y-auto rounded-lg border border-slate-100">
+              <Table>
+                <TableHeader>
+                  <TableRow>
+                    <TableHead>Rank</TableHead>
+                    <TableHead>Ward</TableHead>
+                    <TableHead>Mean LST</TableHead>
+                    <TableHead>Max LST</TableHead>
+                    <TableHead>Vegetation</TableHead>
+                    <TableHead>NDVI</TableHead>
+                    <TableHead>Category</TableHead>
                   </TableRow>
-                ))}
-              </TableBody>
-            </Table>
+                </TableHeader>
+                <TableBody>
+                  {filteredRanking.map((ward, idx) => (
+                    <TableRow key={ward.ward_id}>
+                      <TableCell className="font-medium text-slate-500">#{idx + 1}</TableCell>
+                      <TableCell className="font-medium text-slate-900">{ward.ward_name}</TableCell>
+                      <TableCell className="font-semibold">{formatTemperature(ward.average_lst)}</TableCell>
+                      <TableCell>{formatTemperature(ward.maximum_lst)}</TableCell>
+                      <TableCell>{formatPercent(ward.vegetation_percentage)}</TableCell>
+                      <TableCell>{ward.ndvi.toFixed(3)}</TableCell>
+                      <TableCell>
+                        <span
+                          className={`inline-flex rounded-full border px-2 py-0.5 text-xs font-medium ${heatCategoryBadgeClasses(
+                            ward.heat_category
+                          )}`}
+                        >
+                          {ward.heat_category}
+                        </span>
+                      </TableCell>
+                    </TableRow>
+                  ))}
+                </TableBody>
+              </Table>
+            </div>
           </CardContent>
         </Card>
 
