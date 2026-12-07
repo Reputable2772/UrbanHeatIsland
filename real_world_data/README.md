@@ -11,7 +11,15 @@ This folder contains **real, non-synthetic municipal ward boundaries and satelli
      * **Bengaluru**: `Bangalore/BBMP.geojson` (243 BBMP wards)
    * Geometries were normalized to valid WGS84 (`EPSG:4326`) `Polygon`/`MultiPolygon` features with unique `ward_name` and `ward_code` properties.
 
-2. **Satellite Land Surface Temperature & Vegetation (`*_environmental_observations.csv`)**
+2. **Population Density (`population_density`)**
+   * **Source**: [WorldPop 2020 1 km India Population Density](https://hub.worldpop.org/geodata/summary?id=41746) (`ind_pd_2020_1km.tif`, people per $\text{km}^2$, CC BY 4.0).
+   * Computed via zonal mean over each ward polygon (`all_touched=True` across valid non-nodata pixels).
+
+3. **Dominant Land Cover (`land_use_type`)**
+   * **Source**: [ESA WorldCover 10m 2021 v200](https://esa-worldcover.org/) (`esa-worldcover` via Microsoft Planetary Computer STAC, CC BY 4.0).
+   * Computed per ward polygon from the top 1–2 land-cover classes (e.g., `Built-Up`, `Tree Cover`, `Grassland`, `Cropland`, `Water`).
+
+4. **Satellite Land Surface Temperature & Vegetation (`*_environmental_observations.csv`)**
    * **Source**: USGS **Landsat 8 & Landsat 9 Collection 2 Level-2** (`landsat-c2-l2`), queried via the [Microsoft Planetary Computer STAC API](https://planetarycomputer.microsoft.com/api/stac/v1) using cloud-free (< 1% scene cloud cover) full-coverage acquisitions from **2023–2025** (winter and pre-monsoon summer passes).
    * **Cloud & Quality Masking**: Masked using `QA_PIXEL` bits 0–4 (excluding Fill, Dilated Cloud, Cirrus, Cloud, and Cloud Shadow).
    * **Land Surface Temperature (LST)**: Computed from 30m thermal band `lwir11` (`ST_B10`) via official Collection 2 Level-2 scaling:
