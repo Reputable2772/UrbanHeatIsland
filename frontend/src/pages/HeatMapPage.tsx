@@ -155,7 +155,7 @@ export function HeatMapPage({ cityId, globalStartDate, globalEndDate }: HeatMapP
             </h1>
             {heatmap?.city && (
               <Badge variant={heatmap.city.is_demonstration ? "warning" : "info"}>
-                {heatmap.city.is_demonstration ? "Synthetic Demo" : "Uploaded Dataset"}
+                {heatmap.city.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"}
               </Badge>
             )}
           </div>

@@ -58,6 +58,7 @@ export function AIAnalystPage({ city }: AIAnalystPageProps) {
 
   const [analysis, setAnalysis] = useState<AIAnalyzeResponse | null>(null);
   const [analyzing, setAnalyzing] = useState(false);
+  const [analyzeError, setAnalyzeError] = useState<string | null>(null);
 
   const chatEndRef = useRef<HTMLDivElement | null>(null);
 
@@ -112,12 +113,17 @@ export function AIAnalystPage({ city }: AIAnalystPageProps) {
   const handleRunStructuredAnalysis = async () => {
     if (!city || analyzing) return;
     setAnalyzing(true);
+    setAnalyzeError(null);
     try {
       const res = await apiClient.runAiAnalyze({
         city_id: city.city_id,
         ward_id: selectedWardId ? Number(selectedWardId) : null,
       });
       setAnalysis(res);
+    } catch (err) {
+      setAnalyzeError(
+        err instanceof Error ? err.message : "Failed to compute ward recommendations"
+      );
     } finally {
       setAnalyzing(false);
     }
@@ -183,9 +189,10 @@ export function AIAnalystPage({ city }: AIAnalystPageProps) {
           <CardContent className="flex items-start gap-3 p-4 text-xs text-amber-900">
             <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
             <div>
-              <p className="font-semibold">OpenAI API Key Required for Conversational Chat</p>
+              <p className="font-semibold">LLM Provider Required for Conversational Chat</p>
               <p className="mt-0.5">
-                Add <code className="rounded bg-amber-100 px-1 py-0.5">OPENAI_API_KEY=...</code> to{" "}
+                Set <code className="rounded bg-amber-100 px-1 py-0.5">OPENAI_API_KEY</code> or{" "}
+                <code className="rounded bg-amber-100 px-1 py-0.5">OPENAI_BASE_URL</code> (e.g. Ollama) in{" "}
                 <code className="rounded bg-amber-100 px-1 py-0.5">.env</code> and restart the backend server to enable live natural-language Q&amp;A. Meanwhile, you can inspect deterministic data-grounded mitigation priorities on the right.
               </p>
             </div>
@@ -202,7 +209,7 @@ export function AIAnalystPage({ city }: AIAnalystPageProps) {
               Conversational Analytical Workspace
             </CardTitle>
             <CardDescription>
-              Maintains session memory across follow-up questions (e.g., &ldquo;Compare it with Botanical Parklands&rdquo;).
+              Maintains session memory across follow-up questions (e.g., &ldquo;Compare it with the coolest ward&rdquo;).
             </CardDescription>
           </CardHeader>
 
@@ -310,7 +317,7 @@ export function AIAnalystPage({ city }: AIAnalystPageProps) {
               className="mt-3 flex gap-2 border-t border-slate-100 pt-3"
             >
               <Input
-                placeholder={`Ask anything about ${city.city_name} (e.g., "Compare Ward 1 and Ward 10")...`}
+                placeholder={`Ask anything about ${city.city_name} (e.g., "Compare the hottest and coolest wards")...`}
                 value={question}
                 onChange={(e) => setQuestion(e.target.value)}
                 disabled={sending}
@@ -345,6 +352,12 @@ export function AIAnalystPage({ city }: AIAnalystPageProps) {
               >
                 {analyzing ? "Computing..." : "Generate Ward Recommendations"}
               </Button>
+
+              {analyzeError && (
+                <div className="rounded-lg border border-red-200 bg-red-50 p-2.5 text-xs text-red-800">
+                  {analyzeError}
+                </div>
+              )}
 
               {analysis && (
                 <div className="space-y-2.5 text-xs">

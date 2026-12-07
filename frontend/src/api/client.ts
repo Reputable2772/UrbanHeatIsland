@@ -169,8 +169,13 @@ export const apiClient = {
   listDatasets: (cityId?: number): Promise<DatasetUploadOut[]> =>
     fetchJson<DatasetUploadOut[]>(`/datasets${cityId ? `?city_id=${cityId}` : ""}`),
 
-  seedDemoDataset: (reset = false): Promise<Record<string, unknown>> =>
-    fetchJson<Record<string, unknown>>(`/datasets/seed-demo?reset=${reset}`, {
+  seedDefaultCities: (reset = false): Promise<{
+    status: string;
+    city_count: number;
+    total_wards: number;
+    total_observations: number;
+  }> =>
+    fetchJson(`/datasets/seed-default?reset=${reset}`, {
       method: "POST",
     }),
 

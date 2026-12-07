@@ -177,7 +177,7 @@ export function WardAnalysisPage({
             </h1>
             {hotspots && (
               <Badge variant={hotspots.is_demonstration ? "warning" : "info"}>
-                {hotspots.is_demonstration ? "Synthetic Demo" : "Uploaded Dataset"}
+                {hotspots.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"}
               </Badge>
             )}
           </div>

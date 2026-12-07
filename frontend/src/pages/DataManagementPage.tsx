@@ -107,19 +107,19 @@ export function DataManagementPage({
     refreshLists();
   }, []);
 
-  const handleSeedDemo = async (reset: boolean) => {
+  const handleSeedDefault = async (reset: boolean) => {
     setSeeding(true);
     setActionErr(null);
     setActionMsg(null);
     try {
-      const res = await apiClient.seedDemoDataset(reset);
+      const res = await apiClient.seedDefaultCities(reset);
       setActionMsg(
-        `Synthetic demonstration dataset ${res.status}: ${res.city_name} (${res.ward_count} wards).`
+        `Default real-world cities ${res.status}: ${res.city_count} cities (${res.total_wards} wards, ${res.total_observations} observations).`
       );
       await onDataUpdated();
       await refreshLists();
     } catch (err) {
-      setActionErr(err instanceof Error ? err.message : "Failed to seed demonstration dataset");
+      setActionErr(err instanceof Error ? err.message : "Failed to reload default real-world cities");
     } finally {
       setSeeding(false);
     }
@@ -236,10 +236,10 @@ export function DataManagementPage({
             variant="outline"
             size="sm"
             disabled={seeding}
-            onClick={() => handleSeedDemo(true)}
+            onClick={() => handleSeedDefault(true)}
           >
             <RefreshCw className={`h-3.5 w-3.5 ${seeding ? "animate-spin" : ""}`} />
-            Reset Synthetic Demo City
+            Reload Default Cities
           </Button>
           <a
             href="/api/datasets/template-csv"
@@ -284,7 +284,7 @@ export function DataManagementPage({
               <option value="">-- Select Target City --</option>
               {cities.map((c) => (
                 <option key={c.city_id} value={c.city_id}>
-                  {c.city_name} ({c.ward_count} wards · {c.is_demonstration ? "Synthetic Demo" : "Uploaded"})
+                  {c.city_name} ({c.ward_count} wards · {c.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"})
                 </option>
               ))}
             </Select>
@@ -528,7 +528,7 @@ export function DataManagementPage({
                     <TableCell className="text-xs">{u.data_source}</TableCell>
                     <TableCell>
                       <Badge variant={u.is_demonstration ? "warning" : "info"}>
-                        {u.is_demonstration ? "Synthetic Demo" : "Uploaded Data"}
+                        {u.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"}
                       </Badge>
                     </TableCell>
                     <TableCell>{u.record_count}</TableCell>

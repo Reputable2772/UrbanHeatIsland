@@ -78,7 +78,7 @@ export function Topbar({
             </Select>
             {activeCity && (
               <Badge variant={activeCity.is_demonstration ? "warning" : "info"}>
-                {activeCity.is_demonstration ? "Synthetic Demo" : "Uploaded Dataset"}
+                {activeCity.is_demonstration ? "Synthetic Demo" : "Satellite / Uploaded"}
               </Badge>
             )}
           </div>
