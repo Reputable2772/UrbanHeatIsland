@@ -2,7 +2,7 @@
   description = "UrbanHeat - AI-Powered Urban Heat Island Analysis devShell";
 
   inputs = {
-    nixpkgs.url = "nixpkgs";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
   };
 
   outputs = { self, nixpkgs }:
@@ -41,6 +41,7 @@
             matplotlib
             httpx
             pytest
+            python-pptx
           ]);
         in
         {
